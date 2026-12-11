@@ -1,0 +1,64 @@
+{
+  "packId": "whale_musume",
+  "fallback": "idle.png",
+  "states": {
+    "idle": "idle.png",
+    "drag": "drag.png",
+    "happy": "happy.png",
+    "proud": "proud.png",
+    "shy": "shy.png",
+    "sad": "sad.png",
+    "sleepy": "sleepy.png",
+    "curious": "curious.png",
+    "thinking": "curious.png",
+    "talking": "idle.png",
+    "excited": "happy.png",
+    "wronged": "sad.png",
+    "victory": "happy.png",
+    "defeat": "sad.png"
+  },
+  "animations": {
+    "idle": [
+      "idle-01.png",
+      "idle-02.png",
+      "idle-03.png",
+      "idle-04.png",
+      "idle-05.png",
+      "idle-06.png",
+      "idle-07.png",
+      "idle-08.png",
+      "idle-09.png",
+      "idle-10.png",
+      "idle-11.png",
+      "idle-12.png"
+    ],
+    "drag": [
+      "drag-01.png",
+      "drag-02.png",
+      "drag-03.png",
+      "drag-04.png",
+      "drag-05.png",
+      "drag-06.png",
+      "drag-07.png",
+      "drag-08.png",
+      "drag-09.png",
+      "drag-10.png",
+      "drag-11.png",
+      "drag-12.png"
+    ],
+    "happy": [
+      "happy-01.png",
+      "happy-02.png",
+      "happy-03.png",
+      "happy-04.png",
+      "happy-05.png",
+      "happy-06.png",
+      "happy-07.png",
+      "happy-08.png",
+      "happy-09.png",
+      "happy-10.png",
+      "happy-11.png",
+      "happy-12.png"
+    ]
+  }
+}

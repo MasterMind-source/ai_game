@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tank Trouble AI Arena — 本地评测可视化战场</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body data-ai-count="2">
+  <div class="app-shell">
+    <!-- Top Header & Broadcast Scoreboard -->
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <h1>Tank Trouble Arena</h1>
+        <span class="badge" id="ruleset-badge">60Hz · 15Hz AI · 经典无道具</span>
+      </div>
+
+      <div class="scoreboard">
+        <div class="score-pill p1 slot-1" id="pill-p1">
+          <span class="swatch" id="swatch-p1"></span>
+          <span class="status-dot alive" id="hud-p1-alive" title="本回合存活状态"></span>
+          <span class="name" id="hud-p1-name">P1</span>
+          <strong class="score" id="hud-p1-score">0</strong>
+        </div>
+        <div class="score-pill p2 slot-2" id="pill-p2">
+          <span class="swatch" id="swatch-p2"></span>
+          <span class="status-dot alive" id="hud-p2-alive" title="本回合存活状态"></span>
+          <span class="name" id="hud-p2-name">P2</span>
+          <strong class="score" id="hud-p2-score">0</strong>
+        </div>
+        <div class="score-center">
+          <div class="round-label">
+            第 <span id="hud-round">1</span> 局
+            <span class="first-to-chip" id="hud-end-chip">抢 <span id="hud-first-to">8</span> 分</span>
+          </div>
+          <div class="timer-track" title="本局剩余时间（45秒超时平局）">
+            <div class="timer-fill" id="hud-timer-fill"></div>
+          </div>
+          <div class="frame-label">
+            <span id="hud-time-left">45.0s</span> · F<span id="hud-frame">0</span>
+          </div>
+        </div>
+        <div class="score-pill p3 slot-3" id="pill-p3">
+          <span class="swatch" id="swatch-p3"></span>
+          <span class="status-dot alive" id="hud-p3-alive" title="本回合存活状态"></span>
+          <span class="name" id="hud-p3-name">P3</span>
+          <strong class="score" id="hud-p3-score">0</strong>
+        </div>
+        <div class="score-pill p4 slot-4" id="pill-p4">
+          <span class="swatch" id="swatch-p4"></span>
+          <span class="status-dot alive" id="hud-p4-alive" title="本回合存活状态"></span>
+          <span class="name" id="hud-p4-name">P4</span>
+          <strong class="score" id="hud-p4-score">0</strong>
+        </div>
+      </div>
+
+      <div class="top-actions">
+        <button type="button" id="btn-theme-toggle" class="btn btn-sm" title="切换到浅色主题 (T)">☀ 浅色</button>
+        <button id="btn-open-bracket" class="btn btn-bracket btn-sm" title="打开 NBA 风格赛制对阵图与总决赛战果大屏 (快捷键 B)">
+          🗺️ 对阵图
+        </button>
+        <button id="btn-ledger" class="btn btn-ledger btn-sm" title="展开/收起隐藏积分榜与详细对局数据 (快捷键 L)">
+          📊 积分榜 <span id="ledger-count-badge" class="count-badge">0</span>
+        </button>
+        <button id="btn-export" class="btn btn-ghost btn-sm" title="导出本场对战 JSON 日志">导出 JSON</button>
+      </div>
+    </header>
+
+    <!-- Main Workspace: Large Left Arena + Right Config/Score/Broadcast Sidebar -->
+    <main class="main-grid">
+      <!-- Left: Hero Arena Canvas + Compact Playback Controls -->
+      <section class="arena-section">
+        <div class="canvas-wrapper" id="arena-stage">
+          <!-- Fullscreen-only Floating Scoreboard & Controls -->
+          <div id="fs-stats-bar" class="fs-stats-bar">
+            <div class="fs-pills" id="fs-pills"></div>
+            <div class="fs-round-meta">
+              <span id="fs-round-label">R1</span>
+              <div class="fs-timer-track"><div class="fs-timer-fill" id="fs-timer-fill"></div></div>
+              <span id="fs-time-left">45.0s</span>
+            </div>
+          </div>
+
+          <div id="fs-toolbar" class="fs-toolbar">
+            <button id="btn-fs-play" class="btn btn-xs btn-primary" title="开始 / 暂停 (Space)">▶ 开始</button>
+            <button id="btn-fs-toggle-stats" class="btn btn-xs" title="全屏时显示 / 隐藏战绩栏 (H)">📊 隐藏战绩</button>
+            <button type="button" id="btn-fs-theme" class="btn btn-xs" title="切换到浅色主题 (T)" aria-label="切换到浅色主题">☀</button>
+            <button id="btn-fs-exit" class="btn btn-xs btn-danger" title="退出全屏 (F / Esc)">✕ 退出全屏</button>
+          </div>
+
+          <canvas id="arena-canvas" width="720" height="480"></canvas>
+          <div id="kill-toast" class="kill-toast hidden"></div>
+          <div id="round-banner" class="round-banner hidden"></div>
+        </div>
+
+        <!-- Playback, Speed & Audio Bar -->
+        <div class="controls-bar">
+          <div class="btn-group">
+            <button id="btn-play" class="btn btn-primary" title="开始 / 暂停模拟 (Space)">▶ 开始</button>
+            <button id="btn-step1" class="btn btn-sm" title="单步前进 1 物理帧 (.)">+1f</button>
+            <button id="btn-step4" class="btn btn-sm" title="单步前进 4 物理帧 / 1 次 AI 决策 (])">+4f</button>
+            <button id="btn-next-round" class="btn btn-sm" title="立即进入下一局 (N)">下一局</button>
+            <button id="btn-restart" class="btn btn-danger btn-sm" title="重置当前对局 (R)">重开</button>
+          </div>
+
+          <div class="speed-group" role="group" aria-label="Playback Speed">
+            <span class="control-label">倍速</span>
+            <button class="btn btn-speed" data-speed="0.5">0.5x</button>
+            <button class="btn btn-speed active" data-speed="1">1x</button>
+            <button class="btn btn-speed" data-speed="2">2x</button>
+            <button class="btn btn-speed" data-speed="4">4x</button>
+            <button class="btn btn-speed" data-speed="8">8x</button>
+            <button class="btn btn-speed" data-speed="30">MAX</button>
+          </div>
+
+          <div class="sfx-group" role="group" aria-label="Sound Effects">
+            <button id="btn-sfx-mute" class="btn btn-sm" title="开关平台音效 (M)">🔊</button>
+            <input type="range" id="inp-sfx-vol" min="0" max="100" value="70" title="音效音量" aria-label="音效音量" />
+          </div>
+
+          <div class="toggles-group">
+            <label class="toggle-inline" title="在战场坦克上方显示简称与剩余弹药点">
+              <input type="checkbox" id="chk-labels" checked />
+              <span>车顶标签</span>
+            </label>
+            <label class="toggle-inline" title="切换粗大高清名牌（适合手机端与视频录屏）">
+              <input type="checkbox" id="chk-big-labels" />
+              <span>粗大名牌</span>
+            </label>
+            <label class="toggle-inline" title="显示 9px 碰撞圆、速度向量与安全期环">
+              <input type="checkbox" id="chk-debug" />
+              <span>调试层</span>
+            </label>
+            <button id="btn-toggle-sidebar" class="btn btn-sm" title="收起 / 展开右侧配置栏，让战场占据全宽 (快捷键 S)">◫ 收起侧栏</button>
+            <button id="btn-fullscreen" class="btn btn-sm" title="全屏播放对局内容 (快捷键 F)">⛶ 全屏</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Sidebar: Mode Tabs + Live Tournament Card + Config/Tournament Panel + Scores + Broadcast -->
+      <aside class="sidebar">
+        <!-- 0. Top Mode Switcher: Free Config vs Tournament Center -->
+        <div class="sidebar-mode-tabs" role="tablist" aria-label="右侧栏控制模式">
+          <button type="button" class="mode-tab active" id="tab-free-config" data-sidebar-tab="free" role="tab" aria-selected="true">
+            ⚙️ 自由配置
+          </button>
+          <button type="button" class="mode-tab" id="tab-tournament-center" data-sidebar-tab="tournament" role="tab" aria-selected="false">
+            🏟️ 赛制中心
+            <span class="tab-live-dot hidden" id="t-tab-live-dot" title="系列赛进行中"></span>
+          </button>
+        </div>
+
+        <!-- 0.5 Active Series Live Status Card (pinned at top while tournament is active/completed) -->
+        <section class="card t-live-card hidden" id="tournament-live-card" aria-label="系列赛实时战况">
+          <div class="t-live-head">
+            <div class="t-live-title-wrap">
+              <span class="t-status-pill" id="t-live-status">进行中</span>
+              <strong class="t-live-title" id="t-live-title">四大家族族长争霸</strong>
+            </div>
+            <div class="t-live-head-btns">
+              <button type="button" class="btn btn-xs btn-bracket" id="btn-t-live-bracket" title="打开 NBA 风格完整对阵图与赛果大屏 (B)">🗺️ 对阵图</button>
+              <button type="button" class="btn btn-xs" id="btn-t-toggle-setup" title="展开/收起赛制配置">⚙ 赛制配置</button>
+            </div>
+          </div>
+
+          <div class="t-live-meta" id="t-live-meta">阶段 1/5 · 第 1/3 局 · 抢 5 · Seed 20261130</div>
+
+          <!-- Stage Progression Pills (click any stage to inspect standings/bracket) -->
+          <div class="t-stage-pills" id="t-stage-pills" role="group" aria-label="阶段进度与晋级树"></div>
+          <div class="t-bracket-panel hidden" id="t-bracket-panel"></div>
+
+          <!-- Special Banner (F3 KOTH streak / F4 Cross-Gen Factions / F5 Halftime) -->
+          <div class="t-special-banner hidden" id="t-special-banner"></div>
+
+          <!-- Compact Live Standings Table -->
+          <div class="t-standings-wrap" id="t-standings-wrap"></div>
+
+          <!-- Series Playback & Control Actions -->
+          <div class="t-live-actions">
+            <button type="button" class="btn btn-xs btn-primary" id="btn-t-next" disabled title="进入赛制下一轮">▶ 下一轮</button>
+            <div class="t-quick-speed" role="group" aria-label="快捷倍速">
+              <button type="button" class="btn btn-xs t-spd-btn" data-t-speed="1" title="切换 1x 细看">1x</button>
+              <button type="button" class="btn btn-xs t-spd-btn" data-t-speed="8" title="切换 8x 快进">8x</button>
+              <button type="button" class="btn btn-xs t-spd-btn" data-t-speed="30" title="切换 MAX 极速">MAX</button>
+            </div>
+            <button type="button" class="btn btn-xs" id="btn-t-rerun" title="重跑当前这一轮">🔁 重跑</button>
+            <button type="button" class="btn btn-xs" id="btn-t-export" title="导出整套赛制 JSON 战报">📥 战报</button>
+            <button type="button" class="btn btn-xs btn-danger" id="btn-t-stop" title="终止当前系列赛">⏹ 终止</button>
+            <button type="button" class="btn btn-xs btn-ghost" id="btn-t-reset" title="清除当前系列赛进度">↺ 重置</button>
+          </div>
+
+          <div class="t-live-footer">
+            <label class="toggle-inline" title="单轮完赛后自动倒计时进入下一轮">
+              <input type="checkbox" id="chk-t-live-auto" />
+              <span>自动连播 (2s)</span>
+            </label>
+            <span class="t-live-note" id="t-live-note"></span>
+          </div>
+        </section>
+
+        <!-- 1. Collapsible Match Configuration Panel (Free Config Tab) -->
+        <details class="card config-card" id="config-details" open>
+          <summary class="config-summary">
+            <span>⚙️ 对局与赛制配置</span>
+            <span class="summary-hint">展开/收起</span>
+          </summary>
+
+          <div class="setup-panel">
+            <div class="ruleset-row">
+              <div class="segmented-control" role="group" aria-label="赛制切换">
+                <button type="button" class="seg-btn active" id="btn-ruleset-classic" data-ruleset="classic">⚔️ 经典无道具</button>
+                <button type="button" class="seg-btn" id="btn-ruleset-powerup" data-ruleset="powerup">⚡ 道具战</button>
+              </div>
+
+              <label class="toggle-inline cross-gen-toggle" title="允许在当前模式下自由混选经典 V1 与道具 V2 算法">
+                <input type="checkbox" id="chk-cross-gen" />
+                <span>混选 V1/V2</span>
+              </label>
+
+              <div class="powerup-pool-group hidden" id="powerup-pool-group" role="group" aria-label="道具池配置">
+                <label class="pu-chip active" data-pu="laser" title="反射激光（最多4次镜面反射）">
+                  <input type="checkbox" value="laser" checked />
+                  <span>🔫 激光</span>
+                </label>
+                <label class="pu-chip active" data-pu="frag" title="子母破片弹（二段引爆8向破片）">
+                  <input type="checkbox" value="frag" checked />
+                  <span>💣 破片</span>
+                </label>
+                <label class="pu-chip active" data-pu="homing" title="迷宫追踪导弹（0.6s后BFS寻路）">
+                  <input type="checkbox" value="homing" checked />
+                  <span>🎯 追踪</span>
+                </label>
+                <label class="pu-chip active" data-pu="shotgun" title="五连扇形散弹（确定性对称散布）">
+                  <input type="checkbox" value="shotgun" checked />
+                  <span>💥 散弹</span>
+                </label>
+                <label class="pu-chip" data-pu="shield" title="一次性护盾（可选，默认关闭）">
+                  <input type="checkbox" value="shield" />
+                  <span>🛡️ 护盾</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="preset-row">
+              <span class="preset-label">快捷</span>
+              <button class="btn btn-chip" id="preset-top-3p" title="顶级三强：Claude Fable vs GPT Astra vs Gemini Carbon">👑 顶级三强</button>
+              <button class="btn btn-chip" id="preset-4p-full" title="旗舰四强：DS V4 Pro + Gemini Neon + Claude Opus + GPT Sol">⭐ 旗舰 4P</button>
+              <button class="btn btn-chip" id="preset-std-3p" title="普通模型：Claude Sonnet vs GPT Terra vs Gemini Hydrogen">🔹 普通三车</button>
+              <button class="btn btn-chip" id="preset-china-4p" title="国产四强：DS Flash + GLM 5.3 + Kimi K3 + Doubao 2.1">🇨🇳 国模 4P</button>
+              <button class="btn btn-chip" id="preset-doubao-4p" title="豆包家族 4P 内战：Doubao Evo + Doubao 2.1 Pro + Doubao Turbo + Doubao Lite">🫘 豆包 4P</button>
+              <button class="btn btn-chip" id="btn-rotate-seats" title="顺时针轮换当前 AI 席位">🔄 轮换</button>
+              <button class="btn btn-chip" id="btn-reset-colors" title="恢复当前各 AI 的默认品牌配色">🎨 默认色</button>
+            </div>
+
+            <div class="setup-bar">
+              <div class="field">
+                <label for="sel-ai-count">AI 人数</label>
+                <select id="sel-ai-count" title="设置同场竞技 AI 数量（1~4，纯 AI 对照不含人类）">
+                  <option value="1">1 AI (单车)</option>
+                  <option value="2" selected>2 AI (1v1)</option>
+                  <option value="3">3 AI (混战)</option>
+                  <option value="4">4 AI (满员)</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="sel-map">迷宫通道宽度</label>
+                <select id="sel-map" title="调整迷宫网格与通道净宽（env.cell）">
+                  <option value="40">40px · 极窄 (18×12)</option>
+                  <option value="48">48px · 偏窄 (15×10)</option>
+                  <option value="60">60px · 中等 (12×8)</option>
+                  <option value="80" selected>80px · 标准宽 (9×6)</option>
+                  <option value="120">120px · 超宽 (6×4)</option>
+                  <option value="240">240px · 大厅 (3×2)</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="sel-free-end-mode">一轮胜负方式</label>
+                <select id="sel-free-end-mode" title="决定这一轮如何分出胜负">
+                  <option value="first_to" selected>抢分制 (先到 X 分)</option>
+                  <option value="fixed_rounds">定局制 (共 X 局 · 平局加赛)</option>
+                </select>
+              </div>
+
+              <div class="field field-compact-row">
+                <div class="field">
+                  <label for="inp-first-to" id="lbl-free-target">抢到几分</label>
+                  <input type="number" id="inp-first-to" value="8" min="1" max="99" />
+                </div>
+                <div class="field">
+                  <label for="sel-free-round-scoring">每局积分策略</label>
+                  <select id="sel-free-round-scoring" title="决定每一局内如何给坦克加分">
+                    <option value="survival" selected>A · 存活分 (+1)</option>
+                    <option value="combat">B · 战斗分 (杀+1 存+2 自-1)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field field-seed">
+                <label for="inp-seed">迷宫种子 (Seed)</label>
+                <div class="inline-input">
+                  <button id="btn-seed-prev" class="btn btn-xs" title="种子 -1">−</button>
+                  <input type="text" id="inp-seed" value="20261129" />
+                  <button id="btn-seed-next" class="btn btn-xs" title="种子 +1">+</button>
+                  <button id="btn-rand-seed" class="btn btn-xs" title="生成随机种子">🎲</button>
+                </div>
+              </div>
+
+              <div class="field">
+                <label>导入算法</label>
+                <label class="btn btn-sm file-btn">
+                  + .js 脚本
+                  <input type="file" id="inp-load-ai" accept=".js,.mjs,.txt" multiple hidden />
+                </label>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <!-- 1.5 Tournament Center Setup Panel (Tournament Tab) -->
+        <section class="card t-setup-card hidden" id="tournament-setup-card" aria-label="赛制中心配置">
+          <div class="t-setup-head">
+            <span>🏟️ 选择标准赛制 (F1–F8)</span>
+            <button type="button" class="btn btn-xs btn-ghost" id="btn-t-defaults" title="恢复赛制默认参数">恢复默认</button>
+          </div>
+
+          <div class="t-format-grid" id="t-format-grid" role="radiogroup" aria-label="标准赛制模板"></div>
+          <div class="t-format-desc" id="t-format-desc"></div>
+
+          <!-- Dynamic Format-Specific Controls -->
+          <div class="t-format-specific" id="t-format-specific"></div>
+
+          <!-- 3 Orthogonal Core Controls: ① Rounds per stage ② Win Condition (X) ③ Per-Game Scoring (A/B) -->
+          <div class="t-rules-box">
+            <div class="t-rules-row">
+              <div class="field">
+                <label for="t-rounds-per-stage">① 每阶段进行几轮 <span class="t-total-chip" id="t-total-rounds-badge">共 5 轮</span></label>
+                <input type="number" id="t-rounds-per-stage" value="1" min="1" max="20" title="每个小组/对阵打几轮（1=一轮定胜负，多轮自动顺时针轮换座次）" />
+              </div>
+              <div class="field">
+                <label for="t-scoring" id="lbl-t-series-scoring">多轮汇总方式</label>
+                <select id="t-scoring" title="当每阶段打多轮时如何汇总总分；1 轮时直接按本轮得分排名">
+                  <option value="cumulative" selected>直接累计得分 (推荐)</option>
+                  <option value="win_count">按胜轮数 (NBA大比分)</option>
+                  <option value="f1_rank">F1 名次分 (5/3/2/1)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="t-rules-row">
+              <div class="field">
+                <label for="t-end-mode">② 一轮胜负方式</label>
+                <select id="t-end-mode" title="决定一轮内打若干局后如何分出胜负">
+                  <option value="first_to" selected>抢分制 (先到 X 分)</option>
+                  <option value="fixed_rounds">定局制 (共 X 局 · 平局加赛)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="t-target-value" id="lbl-t-target-value">抢到几分 (X)</label>
+                <input type="number" id="t-target-value" value="5" min="1" max="99" title="抢分制=先到X分胜；定局制=固定打X局，平分加赛1局" />
+              </div>
+            </div>
+
+            <div class="t-rules-row single">
+              <div class="field">
+                <label for="t-round-scoring">③ 每局积分策略 (A / B)</label>
+                <select id="t-round-scoring" title="决定一轮内每一局如何给坦克积分">
+                  <option value="survival" selected>策略 A · 经典存活分（每局最后存活 +1 分）</option>
+                  <option value="combat">策略 B · 战斗积分制（击杀 +1 · 存活 +2 · 自杀 -1）</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Map, PowerUp Pool, Seed & Options -->
+          <div class="t-modifiers-grid">
+            <div class="field">
+              <label for="t-map-mode">迷宫轮换</label>
+              <select id="t-map-mode">
+                <option value="wide" selected>标准宽图 (80px)</option>
+                <option value="narrow">极窄地狱图 (40px)</option>
+                <option value="alternate">宽窄交替 (80↔40)</option>
+                <option value="random_pool">全尺寸随机池 (48/60/80/120)</option>
+              </select>
+            </div>
+            <div class="field" id="t-pu-pool-field">
+              <label for="t-pu-pool">道具专场池</label>
+              <select id="t-pu-pool">
+                <option value="standard" selected>标准四武器 (L/F/H/SG)</option>
+                <option value="with_shield">全五件含护盾 (+Shield)</option>
+                <option value="laser_only">纯激光狙击专场</option>
+                <option value="frag_only">纯破片爆破专场</option>
+                <option value="homing_only">纯追踪弹大逃杀</option>
+                <option value="shotgun_only">纯散弹巷战</option>
+              </select>
+            </div>
+            <div class="field t-seed-field">
+              <label for="t-base-seed">基础种子 (Base Seed)</label>
+              <div class="inline-input">
+                <input type="text" id="t-base-seed" value="20261130" />
+                <button type="button" class="btn btn-xs" id="btn-t-rand-seed" title="随机基础种子">🎲</button>
+              </div>
+            </div>
+            <div class="field t-checks-field">
+              <label>系列赛选项</label>
+              <div class="t-inline-checks">
+                <label class="toggle-inline" title="每轮顺时针轮换出生位 P1→P2→P3→P4→P1">
+                  <input type="checkbox" id="chk-t-rotate" checked />
+                  <span>座次轮换</span>
+                </label>
+                <label class="toggle-inline" title="单轮完赛自动 2s 倒计时进入下一轮">
+                  <input type="checkbox" id="chk-t-auto" />
+                  <span>自动连播</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="t-launch-row">
+            <button type="button" class="btn btn-bracket t-preview-btn" id="btn-t-preview-bracket" title="先以 NBA 季后赛对阵图形式预览完整分组与晋级树 (快捷键 B)">🗺️ 查看对阵图</button>
+            <button type="button" class="btn btn-primary t-launch-btn" id="btn-t-start">🚀 启动系列赛</button>
+          </div>
+        </section>
+
+        <!-- 2. Live Scores & Active AI Cards (1~4) -->
+        <div class="sidebar-section-head">
+          <span>🏆 参赛 AI 与实时积分</span>
+          <button id="btn-sidebar-ledger" class="btn btn-xs btn-ledger" title="查看模拟累计积分榜与历史对局明细 (快捷键 L)">📊 累计总榜</button>
+        </div>
+
+        <!-- AI 1 Card -->
+        <div class="card player-card p1-card slot-1" id="card-p1">
+          <div class="card-head">
+            <input type="color" id="col-p1" class="color-picker" value="#2563eb" title="点击自定义 AI 1 颜色" />
+            <span class="player-tag p1" id="tag-p1">AI 1</span>
+            <span class="ver-badge v1" id="ver-p1">V1</span>
+            <select id="sel-p1" class="ai-select" aria-label="AI 1 算法"></select>
+            <strong class="card-score" id="card-score-p1" title="本场当前积分">0</strong>
+            <button class="btn btn-xs" id="btn-edit-p1" title="查看或编辑 AI 1 代码">代码</button>
+          </div>
+          <div class="weapon-bar hidden" id="weapon-p1"></div>
+          <div class="metrics-grid" id="stats-p1"></div>
+          <div class="score-bar"><div class="score-bar-fill p1" id="bar-p1"></div></div>
+        </div>
+
+        <!-- AI 2 Card -->
+        <div class="card player-card p2-card slot-2" id="card-p2">
+          <div class="card-head">
+            <input type="color" id="col-p2" class="color-picker" value="#9333ea" title="点击自定义 AI 2 颜色" />
+            <span class="player-tag p2" id="tag-p2">AI 2</span>
+            <span class="ver-badge v1" id="ver-p2">V1</span>
+            <select id="sel-p2" class="ai-select" aria-label="AI 2 算法"></select>
+            <strong class="card-score" id="card-score-p2" title="本场当前积分">0</strong>
+            <button class="btn btn-xs" id="btn-edit-p2" title="查看或编辑 AI 2 代码">代码</button>
+          </div>
+          <div class="weapon-bar hidden" id="weapon-p2"></div>
+          <div class="metrics-grid" id="stats-p2"></div>
+          <div class="score-bar"><div class="score-bar-fill p2" id="bar-p2"></div></div>
+        </div>
+
+        <!-- AI 3 Card -->
+        <div class="card player-card p3-card slot-3" id="card-p3">
+          <div class="card-head">
+            <input type="color" id="col-p3" class="color-picker" value="#f97316" title="点击自定义 AI 3 颜色" />
+            <span class="player-tag p3" id="tag-p3">AI 3</span>
+            <span class="ver-badge v1" id="ver-p3">V1</span>
+            <select id="sel-p3" class="ai-select" aria-label="AI 3 算法"></select>
+            <strong class="card-score" id="card-score-p3" title="本场当前积分">0</strong>
+            <button class="btn btn-xs" id="btn-edit-p3" title="查看或编辑 AI 3 代码">代码</button>
+          </div>
+          <div class="weapon-bar hidden" id="weapon-p3"></div>
+          <div class="metrics-grid" id="stats-p3"></div>
+          <div class="score-bar"><div class="score-bar-fill p3" id="bar-p3"></div></div>
+        </div>
+
+        <!-- AI 4 Card -->
+        <div class="card player-card p4-card slot-4" id="card-p4">
+          <div class="card-head">
+            <input type="color" id="col-p4" class="color-picker" value="#10b981" title="点击自定义 AI 4 颜色" />
+            <span class="player-tag p4" id="tag-p4">AI 4</span>
+            <span class="ver-badge v1" id="ver-p4">V1</span>
+            <select id="sel-p4" class="ai-select" aria-label="AI 4 算法"></select>
+            <strong class="card-score" id="card-score-p4" title="本场当前积分">0</strong>
+            <button class="btn btn-xs" id="btn-edit-p4" title="查看或编辑 AI 4 代码">代码</button>
+          </div>
+          <div class="weapon-bar hidden" id="weapon-p4"></div>
+          <div class="metrics-grid" id="stats-p4"></div>
+          <div class="score-bar"><div class="score-bar-fill p4" id="bar-p4"></div></div>
+        </div>
+
+        <!-- 3. Live Event Broadcast -->
+        <div class="card log-card">
+          <div class="card-head">
+            <span>📡 实时战况播报</span>
+            <button id="btn-clear-log" class="btn btn-xs">清空</button>
+          </div>
+          <ul id="event-log" class="event-log"></ul>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <!-- Hidden Collapsible Scoreboard & Match Details Drawer -->
+  <div id="ledger-drawer" class="drawer hidden" role="dialog" aria-modal="true" aria-label="模拟累计积分榜与详细对局数据">
+    <div class="drawer-backdrop" id="ledger-backdrop"></div>
+    <aside class="drawer-panel">
+      <div class="drawer-header">
+        <div class="drawer-title-block">
+          <h2>🏆 模拟累计积分榜</h2>
+          <span id="ledger-meta-summary" class="drawer-sub">已记录 0 局 · 0 回合（纯 AI 对照）</span>
+        </div>
+        <div class="drawer-actions">
+          <label class="toggle-inline" title="整局比赛结束时自动记入积分榜">
+            <input type="checkbox" id="chk-auto-record" checked />
+            <span>完赛自动记分</span>
+          </label>
+          <button id="btn-record-now" class="btn btn-sm btn-primary" title="将当前对局实时比分与数据手动记入积分榜">+ 记入当前局</button>
+          <button id="btn-ledger-export" class="btn btn-sm" title="导出累计积分与全部对局详细 JSON">导出积分</button>
+          <button id="btn-ledger-reset" class="btn btn-sm btn-danger" title="清空所有累计积分与历史对局记录">重置积分</button>
+          <button id="btn-ledger-close" class="btn btn-sm" title="收起积分栏 (Esc)">✕</button>
+        </div>
+      </div>
+
+      <div class="drawer-body">
+        <!-- Ruleset Filter Tabs -->
+        <div class="ledger-tabs" id="ledger-tabs" role="tablist" aria-label="积分榜赛制筛选">
+          <button type="button" class="ledger-tab" data-ledger-tab="all">📋 全部赛制</button>
+          <button type="button" class="ledger-tab active" data-ledger-tab="classic">⚔️ 经典无道具</button>
+          <button type="button" class="ledger-tab" data-ledger-tab="powerup">⚡ 道具战</button>
+        </div>
+
+        <!-- Section 1: Cumulative AI Leaderboard -->
+        <section class="ledger-section">
+          <div class="ledger-sec-head">
+            <h3>1. 累计积分总榜（按 AI 算法汇总）</h3>
+          </div>
+          <div class="table-wrap" id="ledger-standings-wrap"></div>
+        </section>
+
+        <!-- Section 2: Current Live Match Snapshot -->
+        <section class="ledger-section">
+          <div class="ledger-sec-head">
+            <h3>2. 当前模拟实时数据</h3>
+            <button id="btn-toggle-live-detail" class="btn btn-xs">展开逐回合 ▾</button>
+          </div>
+          <div id="ledger-live-match"></div>
+        </section>
+
+        <!-- Section 3: Recorded Match History with Expandable Details -->
+        <section class="ledger-section">
+          <div class="ledger-sec-head">
+            <h3>3. 已记录对局明细（点击任意一局展开完整数据）</h3>
+            <button id="btn-expand-all-matches" class="btn btn-xs">全部展开</button>
+          </div>
+          <div id="ledger-match-list" class="match-history-list"></div>
+        </section>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Inline AI Code Editor Modal -->
+  <div id="code-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 id="modal-title">编辑 AI 脚本</h2>
+        <button id="btn-modal-close" class="btn btn-sm">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-meta">
+          <input type="text" id="modal-ai-name" placeholder="AI 名称" />
+          <span class="hint">同步函数 <code>function ai(state) { return { up, down, left, right, fire }; }</code></span>
+        </div>
+        <textarea id="modal-code" spellcheck="false"></textarea>
+        <div id="modal-error" class="modal-error hidden"></div>
+      </div>
+      <div class="modal-footer">
+        <button id="btn-modal-cancel" class="btn">取消</button>
+        <button id="btn-modal-apply" class="btn btn-primary">编译并应用（重开本场）</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- NBA Playoff-Style Visual Tournament Bracket & Championship Finale Modal -->
+  <div id="bracket-modal" class="modal bracket-modal hidden" role="dialog" aria-modal="true" aria-label="赛制对阵图与总决赛战果">
+    <div class="modal-backdrop" id="bracket-backdrop"></div>
+    <div class="bracket-modal-content">
+      <div class="bracket-modal-header">
+        <div class="bracket-head-left">
+          <span class="bk-mode-pill" id="bracket-mode-pill">赛前预览</span>
+          <h2 id="bracket-modal-title">🏟️ 赛制对阵图</h2>
+          <span class="bracket-head-meta" id="bracket-modal-meta"></span>
+        </div>
+        <button type="button" class="btn btn-sm" id="btn-bracket-close" title="关闭对阵图 (Esc / B)">✕</button>
+      </div>
+      <div class="bracket-modal-body" id="bracket-modal-body"></div>
+      <div class="bracket-modal-footer">
+        <div class="bracket-footer-hint" id="bracket-footer-hint">点击任意赛制模板即可实时预览对阵结构 · 快捷键 B 随时开关</div>
+        <div class="bracket-footer-actions">
+          <button type="button" class="btn btn-primary hidden" id="btn-bracket-start">🚀 按此对阵图开赛</button>
+          <button type="button" class="btn btn-primary hidden" id="btn-bracket-next">▶ 进入下一轮</button>
+          <button type="button" class="btn hidden" id="btn-bracket-export">📥 导出完整赛报 JSON</button>
+          <button type="button" class="btn btn-bracket hidden" id="btn-bracket-rematch">🔄 再来一届（新种子）</button>
+          <button type="button" class="btn" id="btn-bracket-dismiss">关闭</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

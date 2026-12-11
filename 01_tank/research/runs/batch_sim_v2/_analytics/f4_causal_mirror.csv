@@ -1,0 +1,4 @@
+suiteId,desc,editions,v1FactionWins,v2FactionWins,ties,v1FactionWinRate,v2FactionWinRate,avgV1Points,avgV2Points,avgV1Kills,avgV2Kills,v1SuicideRate,v2SuicideRate,v1WeaponKills,v2WeaponKills,v2Pickups
+S13,F4 经典跨代 · Gemini V1 vs GPT V2,50,48,1,1,0.9600,0.0200,14.3000,5.9000,38.2600,38.1000,0.0880,0.1246,104,657,1100
+S14,F4 镜像因果① · Gemini V1 vs Gemini V2,40,39,0,1,0.9750,0,14,5.8000,33.4000,21.6800,0.1149,0.2319,81,295,569
+S15,F4 镜像因果② · GPT V1 vs GPT V2,40,1,39,0,0.0250,0.9750,4.6800,13.2800,27.4000,60.4800,0.1107,0.1299,25,405,721

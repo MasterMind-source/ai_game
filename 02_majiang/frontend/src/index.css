@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: "Noto Serif SC", "Songti SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    background-color: #f6f0e4;
+    color: #2b2118;
+  }
+}
+
+/* Bright sunlit Chinese Mahjong parlor backdrop (warm rice-paper & soft jade aura) */
+.hall-backdrop {
+  background:
+    radial-gradient(circle at 50% 22%, rgba(46, 149, 107, 0.11) 0%, rgba(246, 240, 228, 0.4) 52%, rgba(236, 226, 207, 0.85) 100%),
+    linear-gradient(180deg, #fcf9f2 0%, #f3ead8 60%, #ece0ca 100%);
+}
+
+/* Bright sunlit emerald-jade Mahjong baize table */
+.mahjong-felt {
+  background:
+    radial-gradient(ellipse at center, #2f966c 0%, #237c58 58%, #196446 100%);
+  box-shadow:
+    inset 0 0 64px rgba(10, 46, 31, 0.3),
+    inset 0 0 0 2px rgba(245, 217, 152, 0.52);
+}
+
+/* Warm honey-teak / rosewood outer rail */
+.walnut-frame {
+  background: linear-gradient(145deg, #ab7444 0%, #89562d 50%, #6d4220 100%);
+  box-shadow:
+    0 18px 42px rgba(68, 44, 21, 0.24),
+    0 4px 12px rgba(68, 44, 21, 0.14),
+    inset 0 1px 0 rgba(255, 234, 186, 0.48),
+    inset 0 -2px 4px rgba(58, 32, 13, 0.45);
+}
+
+/* Bright ivory & antique-gold Chinese plaque */
+.gilt-panel {
+  background: linear-gradient(180deg, rgba(255, 253, 248, 0.97) 0%, rgba(249, 242, 229, 0.98) 100%);
+  border: 1px solid rgba(193, 150, 74, 0.45);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.72),
+    0 10px 28px rgba(79, 56, 28, 0.11);
+}
+
+/* Cinnabar seal primary button */
+.seal-button {
+  background: linear-gradient(180deg, #d62d2d 0%, #ab1b1b 100%);
+  border: 1px solid #e6be6a;
+  box-shadow:
+    0 6px 18px rgba(171, 27, 27, 0.28),
+    inset 0 1px 0 rgba(255, 236, 196, 0.42);
+}
+.seal-button:hover {
+  background: linear-gradient(180deg, #e03535 0%, #bc2020 100%);
+}
+
+/* Ivory Mahjong tile face */
+.mahjong-tile-face {
+  background: linear-gradient(180deg, #fffefb 0%, #f8f0df 84%, #e5d7ba 100%);
+  box-shadow:
+    0 3px 0 #a99573,
+    0 4px 8px rgba(22, 42, 31, 0.34),
+    inset 0 1px 0 rgba(255, 255, 255, 0.96);
+}
+
+/* Bright jade tile back */
+.mahjong-tile-back {
+  background: linear-gradient(145deg, #22aa7c 0%, #147f5b 70%, #0d6245 100%);
+  box-shadow:
+    0 2px 0 #08402d,
+    0 3px 6px rgba(12, 42, 30, 0.32),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+/* Stacked wall tile brick (3D double layer illusion) */
+.wall-brick-h {
+  background: linear-gradient(180deg, #25b384 0%, #137d59 65%, #f3e8d2 66%, #d5c4a3 100%);
+  box-shadow: 0 2px 0 #08402d, 0 3px 5px rgba(12, 42, 30, 0.32);
+}
+
+.wall-brick-v {
+  background: linear-gradient(90deg, #25b384 0%, #137d59 68%, #f3e8d2 69%, #d5c4a3 100%);
+  box-shadow: 1px 2px 0 #08402d, 0 2px 4px rgba(12, 42, 30, 0.32);
+}

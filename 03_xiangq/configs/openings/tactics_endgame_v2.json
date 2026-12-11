@@ -1,0 +1,684 @@
+[
+  {
+    "id": "tac_01",
+    "name": "白脸将杀（铁门栓）",
+    "difficulty": "基础1步杀",
+    "mate_in": 1,
+    "fen": "3ak4/4a4/9/9/9/9/9/9/3R5/4K4 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [
+      "d1f1"
+    ],
+    "all_winning_first_moves": [
+      "d1f1"
+    ],
+    "description": "红车直下底线借帅力绝杀"
+  },
+  {
+    "id": "tac_02",
+    "name": "重炮绝杀",
+    "difficulty": "基础1步杀",
+    "mate_in": 1,
+    "fen": "3pkp3/9/9/9/9/9/9/4C4/3C5/3K5 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [
+      "d1e1"
+    ],
+    "all_winning_first_moves": [
+      "d1e1"
+    ],
+    "description": "红炮平中组成双炮重炮绝杀"
+  },
+  {
+    "id": "tac_03",
+    "name": "马后炮绝杀",
+    "difficulty": "基础1步杀",
+    "mate_in": 1,
+    "fen": "3k5/4a4/3N5/9/9/9/9/9/2C6/4K4 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [
+      "c1d1"
+    ],
+    "all_winning_first_moves": [
+      "c1d1"
+    ],
+    "description": "马控将位红炮平四路绝杀"
+  },
+  {
+    "id": "tac_04",
+    "name": "双车错底杀",
+    "difficulty": "基础1步杀",
+    "mate_in": 1,
+    "fen": "4k4/3R5/9/9/9/9/9/9/5R3/3K5 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [
+      "d8f8"
+    ],
+    "all_winning_first_moves": [
+      "d8f8",
+      "d8g8",
+      "d8h8",
+      "d8i8",
+      "d8c8",
+      "d8b8",
+      "d8a8",
+      "f1f0",
+      "f1f2",
+      "f1f3",
+      "f1f4",
+      "f1f5",
+      "f1f6",
+      "f1f7",
+      "f1f8",
+      "d0d1"
+    ],
+    "description": "双车交替封线底线绝杀"
+  },
+  {
+    "id": "tac_05",
+    "name": "闷宫杀",
+    "difficulty": "基础1步杀",
+    "mate_in": 1,
+    "fen": "3aka3/4a4/9/9/9/9/9/3C5/9/3K5 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [
+      "d0e0"
+    ],
+    "all_winning_first_moves": [
+      "d0e0"
+    ],
+    "description": "平中炮借敌士象闷杀底将"
+  },
+  {
+    "id": "tac_06",
+    "name": "卧槽马绝杀",
+    "difficulty": "基础1步杀",
+    "mate_in": 1,
+    "fen": "3aka3/3R5/9/5N3/9/9/9/9/9/3K5 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [
+      "f6g8"
+    ],
+    "all_winning_first_moves": [
+      "d8d9",
+      "f6g8"
+    ],
+    "description": "红车封二路配合跃马卧槽绝杀"
+  },
+  {
+    "id": "tac_07",
+    "name": "挂角马绝杀",
+    "difficulty": "基础1步杀",
+    "mate_in": 1,
+    "fen": "3aka3/3R5/9/9/4N4/9/9/9/9/3K5 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [
+      "e5f7"
+    ],
+    "all_winning_first_moves": [
+      "e5f7"
+    ],
+    "description": "车封二路配合马跳挂角绝杀"
+  },
+  {
+    "id": "tac_08",
+    "name": "钓鱼马绝杀",
+    "difficulty": "基础1步杀",
+    "mate_in": 1,
+    "fen": "3k5/9/5N3/9/9/9/9/9/2R6/4K4 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [
+      "c1c9"
+    ],
+    "all_winning_first_moves": [
+      "c1c0",
+      "c1c2",
+      "c1c3",
+      "c1c4",
+      "c1c5",
+      "c1c6",
+      "c1c7",
+      "c1c8",
+      "c1c9",
+      "c1d1",
+      "c1e1",
+      "c1f1",
+      "c1g1",
+      "c1h1",
+      "c1i1",
+      "c1b1",
+      "c1a1",
+      "e0e1",
+      "e0f0"
+    ],
+    "description": "钓鱼马封将眼车沉底线绝杀"
+  },
+  {
+    "id": "tac_09",
+    "name": "大胆穿心杀",
+    "difficulty": "基础1步杀",
+    "mate_in": 1,
+    "fen": "3ak4/4a4/9/9/9/9/9/4R4/4C4/4K4 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [
+      "e0f0"
+    ],
+    "all_winning_first_moves": [
+      "e0f0"
+    ],
+    "description": "红车直斩中士借炮力穿心绝杀"
+  },
+  {
+    "id": "tac_10",
+    "name": "天地炮绝杀",
+    "difficulty": "基础1步杀",
+    "mate_in": 1,
+    "fen": "3ak4/4a4/4b4/9/9/9/9/4C4/9/2C1K4 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [
+      "c0c9"
+    ],
+    "all_winning_first_moves": [
+      "c0c9",
+      "e0f0"
+    ],
+    "description": "中炮牵制底炮沉底天地炮绝杀"
+  },
+  {
+    "id": "tac_11",
+    "name": "夹车炮绝杀",
+    "difficulty": "基础1步杀",
+    "mate_in": 1,
+    "fen": "3k5/3C5/9/9/9/9/9/2R6/9/4K4 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [
+      "c2c8"
+    ],
+    "all_winning_first_moves": [
+      "c2c8",
+      "c2d2"
+    ],
+    "description": "炮控四路车沉底线夹车炮杀"
+  },
+  {
+    "id": "tac_12",
+    "name": "三兵花心绝杀",
+    "difficulty": "基础1步杀",
+    "mate_in": 1,
+    "fen": "4k4/3P1P3/4P4/9/9/9/9/9/9/3K5 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [
+      "e7e8"
+    ],
+    "all_winning_first_moves": [
+      "d8d9",
+      "d8c8",
+      "d8e8",
+      "e7e8",
+      "e7d7",
+      "e7f7",
+      "d0d1",
+      "d0e0"
+    ],
+    "description": "高兵直捣花心绝杀"
+  },
+  {
+    "id": "tac_13",
+    "name": "车炮铁门栓绝杀",
+    "difficulty": "基础1步杀",
+    "mate_in": 1,
+    "fen": "3ak4/4a4/3R5/9/9/9/9/4b4/4C4/3K5 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [
+      "d7d9"
+    ],
+    "all_winning_first_moves": [
+      "d7d9",
+      "d7f7"
+    ],
+    "description": "中炮锁中路车砍底士绝杀"
+  },
+  {
+    "id": "tac_14",
+    "name": "侧面虎绝杀",
+    "difficulty": "基础1步杀",
+    "mate_in": 1,
+    "fen": "3k5/2R6/9/9/5N3/9/9/9/9/4K4 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [
+      "c8e8"
+    ],
+    "all_winning_first_moves": [
+      "c8e8",
+      "c8f8",
+      "c8g8",
+      "c8h8",
+      "c8i8",
+      "c8b8",
+      "c8a8",
+      "f5g3",
+      "f5g7",
+      "f5h4",
+      "f5h6",
+      "f5d4",
+      "f5d6",
+      "e0e1"
+    ],
+    "description": "车锁二路跃马侧面虎绝杀"
+  },
+  {
+    "id": "tac_15",
+    "name": "黑方底车铁门栓",
+    "difficulty": "基础1步杀",
+    "mate_in": 1,
+    "fen": "4k4/5r3/9/9/9/9/9/9/4A4/4KA3 b - - 0 1",
+    "side_to_move": "BLACK",
+    "solution_ucci": [
+      "f8d8"
+    ],
+    "all_winning_first_moves": [
+      "f8d8"
+    ],
+    "description": "黑方先手底车借将力绝杀"
+  },
+  {
+    "id": "tac_16",
+    "name": "双车错连杀（2步）",
+    "difficulty": "进阶2步杀",
+    "mate_in": 2,
+    "fen": "4k4/9/9/9/9/9/9/3R5/2R6/3K5 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [
+      "d2d8"
+    ],
+    "all_winning_first_moves": [
+      "d2d8",
+      "d2e2",
+      "d2f2",
+      "c1c8",
+      "c1e1",
+      "c1f1"
+    ],
+    "description": "一车沉底逼将上二楼，另一车再杀"
+  },
+  {
+    "id": "tac_17",
+    "name": "双车夹击底杀（2步）",
+    "difficulty": "进阶2步杀",
+    "mate_in": 2,
+    "fen": "3k5/9/9/9/9/9/9/5R3/6R2/4K4 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [
+      "f2f9"
+    ],
+    "all_winning_first_moves": [
+      "f2f1",
+      "f2f0",
+      "f2f3",
+      "f2f4",
+      "f2f5",
+      "f2f6",
+      "f2f7",
+      "f2f9",
+      "f2g2",
+      "f2h2",
+      "f2i2",
+      "f2e2",
+      "f2c2",
+      "f2b2",
+      "f2a2",
+      "g1g0",
+      "g1g2",
+      "g1g3",
+      "g1g4",
+      "g1g5",
+      "g1g6",
+      "g1g7",
+      "g1g9",
+      "g1h1",
+      "g1i1",
+      "g1f1",
+      "g1e1",
+      "g1c1",
+      "g1b1",
+      "g1a1",
+      "e0e1"
+    ],
+    "description": "先沉底逼将再错车绝杀"
+  },
+  {
+    "id": "tac_18",
+    "name": "弃车引离重炮杀（2步）",
+    "difficulty": "进阶2步杀",
+    "mate_in": 2,
+    "fen": "3ak4/4a4/4b4/9/9/9/9/4R4/4C4/3K1C3 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [
+      "e2e7"
+    ],
+    "all_winning_first_moves": [
+      "e2e7"
+    ],
+    "description": "先砍中士再平炮重炮连杀"
+  },
+  {
+    "id": "tac_19",
+    "name": "双车左右夹攻（2步）",
+    "difficulty": "进阶2步杀",
+    "mate_in": 2,
+    "fen": "4k4/9/9/9/9/9/9/1R7/7R1/3K5 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [
+      "b2b8"
+    ],
+    "all_winning_first_moves": [
+      "b2b8",
+      "b2e2",
+      "b2f2",
+      "h1h8",
+      "h1f1",
+      "h1e1"
+    ],
+    "description": "双车从两翼沉底连杀"
+  },
+  {
+    "id": "tac_20",
+    "name": "双车肋道绝杀（2步）",
+    "difficulty": "进阶2步杀",
+    "mate_in": 2,
+    "fen": "3k5/9/9/9/9/9/9/5R3/2R6/5K3 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [
+      "f2f8"
+    ],
+    "all_winning_first_moves": [
+      "f2f8",
+      "f2e2",
+      "f2d2",
+      "c1c8",
+      "c1d1",
+      "c1e1",
+      "f0e0"
+    ],
+    "description": "先占底线逼将再肋道绝杀"
+  },
+  {
+    "id": "tac_21",
+    "name": "车兵连杀（2步）",
+    "difficulty": "进阶2步杀",
+    "mate_in": 2,
+    "fen": "3k5/2P6/9/9/9/9/9/9/5R3/4K4 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [
+      "c8c9"
+    ],
+    "all_winning_first_moves": [
+      "c8c9",
+      "c8b8",
+      "c8d8",
+      "e0f0"
+    ],
+    "description": "高兵控宫底车连将绝杀"
+  },
+  {
+    "id": "tac_22",
+    "name": "双车高钓（2步）",
+    "difficulty": "进阶2步杀",
+    "mate_in": 2,
+    "fen": "5k3/9/9/9/9/9/9/3R5/4R4/4K4 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [
+      "d2d9"
+    ],
+    "all_winning_first_moves": [
+      "d2d1",
+      "d2d0",
+      "d2d3",
+      "d2d4",
+      "d2d5",
+      "d2d6",
+      "d2d7",
+      "d2d9",
+      "d2e2",
+      "d2g2",
+      "d2h2",
+      "d2i2",
+      "d2c2",
+      "d2b2",
+      "d2a2",
+      "e1e2",
+      "e1e3",
+      "e1e4",
+      "e1e5",
+      "e1e6",
+      "e1e7",
+      "e1e9",
+      "e1g1",
+      "e1h1",
+      "e1i1",
+      "e1d1",
+      "e1c1",
+      "e1b1",
+      "e1a1",
+      "e0d0"
+    ],
+    "description": "红车先沉底逼将再双车错杀"
+  },
+  {
+    "id": "tac_23",
+    "name": "双车夹击中宫（2步）",
+    "difficulty": "进阶2步杀",
+    "mate_in": 2,
+    "fen": "4k4/9/9/9/9/9/9/5R3/6R2/3K5 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [
+      "f2f0"
+    ],
+    "all_winning_first_moves": [
+      "f2f0",
+      "f2f3",
+      "f2f4",
+      "f2f5",
+      "f2f6",
+      "f2f7",
+      "f2e2",
+      "g1g0",
+      "g1g3",
+      "g1g4",
+      "g1g5",
+      "g1g6",
+      "g1g7",
+      "g1g9",
+      "g1h1",
+      "g1i1",
+      "g1f1",
+      "g1d1",
+      "g1c1",
+      "g1b1",
+      "g1a1",
+      "d0d1"
+    ],
+    "description": "双车错位封锁九宫两步绝杀"
+  },
+  {
+    "id": "tac_24",
+    "name": "双车破士连杀（2步）",
+    "difficulty": "进阶2步杀",
+    "mate_in": 2,
+    "fen": "3k5/4a4/9/9/9/9/9/5R3/6R2/4K4 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [
+      "f2f8"
+    ],
+    "all_winning_first_moves": [
+      "f2f8",
+      "f2d2",
+      "g1g8",
+      "g1d1"
+    ],
+    "description": "双车沉底破单士两步绝杀"
+  },
+  {
+    "id": "tac_25",
+    "name": "双车错破单士（2步）",
+    "difficulty": "进阶2步杀",
+    "mate_in": 2,
+    "fen": "4k4/4a4/9/9/9/9/9/3R5/6R2/3K5 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [
+      "d2d8"
+    ],
+    "all_winning_first_moves": [
+      "d2d8",
+      "d2e2",
+      "g1g9",
+      "g1e1"
+    ],
+    "description": "双车错破单士两步绝杀"
+  },
+  {
+    "id": "tac_26",
+    "name": "车双兵归边杀（2步）",
+    "difficulty": "进阶2步杀",
+    "mate_in": 2,
+    "fen": "3k5/4a4/2PP5/9/9/9/9/9/5R3/4K4 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [
+      "c7c8"
+    ],
+    "all_winning_first_moves": [
+      "c7c8",
+      "f1f0",
+      "f1f2",
+      "f1f3",
+      "f1f4",
+      "f1f5",
+      "f1f6",
+      "f1f8",
+      "f1g1",
+      "f1h1",
+      "f1i1",
+      "f1b1",
+      "f1a1",
+      "e0e1"
+    ],
+    "description": "双高兵锁宫车沉底绝杀"
+  },
+  {
+    "id": "tac_27",
+    "name": "黑方双车错（2步）",
+    "difficulty": "进阶2步杀",
+    "mate_in": 2,
+    "fen": "3k5/5r3/6r2/9/9/9/9/9/9/4K4 b - - 0 1",
+    "side_to_move": "BLACK",
+    "solution_ucci": [
+      "d9d8"
+    ],
+    "all_winning_first_moves": [
+      "d9d8",
+      "f8f6",
+      "f8f5",
+      "f8f4",
+      "f8f3",
+      "f8f2",
+      "f8f9",
+      "f8e8",
+      "g7g6",
+      "g7g5",
+      "g7g4",
+      "g7g3",
+      "g7g2",
+      "g7g0",
+      "g7g9",
+      "g7h7",
+      "g7i7",
+      "g7f7",
+      "g7d7",
+      "g7c7",
+      "g7b7",
+      "g7a7"
+    ],
+    "description": "黑方双车交替沉底两步绝杀"
+  },
+  {
+    "id": "tac_28",
+    "name": "黑方双车破单士（2步）",
+    "difficulty": "进阶2步杀",
+    "mate_in": 2,
+    "fen": "3k5/3r5/6r2/9/9/9/9/9/4A4/4K4 b - - 0 1",
+    "side_to_move": "BLACK",
+    "solution_ucci": [
+      "d8d1"
+    ],
+    "all_winning_first_moves": [
+      "d8d1",
+      "d8e8",
+      "g7g0",
+      "g7e7"
+    ],
+    "description": "黑方双车夹攻破单士两步绝杀"
+  },
+  {
+    "id": "tac_29",
+    "name": "双车底线逼宫（2步）",
+    "difficulty": "进阶2步杀",
+    "mate_in": 2,
+    "fen": "4k4/4a4/9/9/9/9/9/2R6/5R3/4K4 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [
+      "c2c8"
+    ],
+    "all_winning_first_moves": [
+      "c2c8",
+      "c2e2",
+      "f1f8",
+      "f1e1"
+    ],
+    "description": "双车左右夹攻两步绝杀"
+  },
+  {
+    "id": "tac_30",
+    "name": "黑方双车夹击（2步）",
+    "difficulty": "进阶2步杀",
+    "mate_in": 2,
+    "fen": "4k4/3r5/2r6/9/9/9/9/9/9/5K3 b - - 0 1",
+    "side_to_move": "BLACK",
+    "solution_ucci": [
+      "d8d0"
+    ],
+    "all_winning_first_moves": [
+      "e9e8",
+      "d8d7",
+      "d8d6",
+      "d8d5",
+      "d8d4",
+      "d8d3",
+      "d8d2",
+      "d8d0",
+      "d8d9",
+      "d8e8",
+      "d8g8",
+      "d8h8",
+      "d8i8",
+      "d8c8",
+      "d8b8",
+      "d8a8",
+      "c7c6",
+      "c7c5",
+      "c7c4",
+      "c7c3",
+      "c7c2",
+      "c7c0",
+      "c7c8",
+      "c7c9",
+      "c7d7",
+      "c7e7",
+      "c7g7",
+      "c7h7",
+      "c7i7",
+      "c7b7",
+      "c7a7"
+    ],
+    "description": "黑方双车错位底线两步绝杀"
+  }
+]

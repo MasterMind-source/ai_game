@@ -1,0 +1,9 @@
+{
+  "id": "ninefold.sim",
+  "name": "Ninefold Sim",
+  "author": "local-re",
+  "version": "0.4.4",
+  "has_dll": true,
+  "min_game_version": "0.114.0",
+  "display_name": "Ninefold Sim Host"
+}

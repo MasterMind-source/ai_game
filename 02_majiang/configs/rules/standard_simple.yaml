@@ -1,0 +1,14 @@
+rule_id: standard_simple
+display_name: "大众推倒胡（136张标准）"
+description: "多玩法切换验证预设（Phase 2 装配）：136张无花牌，支持吃/碰/明暗补杠/自摸/点炮，一胡即止，基础番型计分。"
+tile_set: tiles_136_standard
+setup_phases: []
+action_rules: standard_chi_peng_gang
+win_validator: standard_3n2_and_seven_pairs
+scoring: simple_fan_scoring
+round_flow: single_win_ends_round
+options:
+  allow_chi: true
+  allow_multi_hu: false
+  base_score: 1
+  initial_points: 100

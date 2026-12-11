@@ -1,0 +1,8 @@
+{
+  "id": "sts2unlock",
+  "name": "STS2 Unlock",
+  "author": "local-re",
+  "version": "0.1.0",
+  "has_dll": true,
+  "min_game_version": "0.114.0"
+}

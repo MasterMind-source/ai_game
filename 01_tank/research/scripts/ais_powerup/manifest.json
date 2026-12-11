@@ -1,0 +1,24 @@
+{
+  "updated_at": "2026-11-30T10:54:50.439Z",
+  "count": 18,
+  "files": [
+    "baseline_pu_collector.js",
+    "claude_fable_5_2_4p_pu.js",
+    "claude_opus_5_5_high_4p_pu.js",
+    "claude_sonnet_5_5_4p_pu.js",
+    "doubao_seed_2_1_lite_4p_pu.js",
+    "doubao_seed_2_1_pro_4p_pu.js",
+    "doubao_seed_2_1_turbo_4p_pu.js",
+    "doubao_seed_evolving_4p_pu.js",
+    "ds_flash_4p_pu.js",
+    "ds_v4_pro_4p_pu.js",
+    "gemini_4_carbon_4p_pu.js",
+    "gemini_4_hydrogen_4p_pu.js",
+    "gemini_4_neon_4p_pu.js",
+    "glm_5_3_4p_pu.js",
+    "gpt_6_1_terra_4p_pu.js",
+    "gpt_6_2_astra_4p_pu.js",
+    "gpt_6_2_sol_4p_pu.js",
+    "kimi_k3_4p_pu.js"
+  ]
+}

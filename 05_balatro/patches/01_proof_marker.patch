@@ -1,0 +1,21 @@
+--- src/main.lua	2025-02-21 12:11:30.000000000 +0800
++++ /tmp/src_demo/main.lua	2026-12-10 16:35:08.700943909 +0800
+@@ -84,6 +84,7 @@
+ end
+ 
+ function love.load() 
++	love.filesystem.write('REA_PROOF.txt', 'patched-source build executed; VERSION='..tostring(G.VERSION)..'; time='..os.date('!%Y-%m-%dT%H:%M:%SZ'))
+ 	G:start_up()
+ 	--Steam integration
+ 	local os = love.system.getOS()
+--- src/conf.lua	2025-02-21 12:11:30.000000000 +0800
++++ /tmp/src_demo/conf.lua	2026-12-10 16:38:42.292020027 +0800
+@@ -3,7 +3,7 @@
+ 
+ function love.conf(t)
+ 	t.console = not _RELEASE_MODE
+-	t.title = 'Balatro'
++	t.title = 'Balatro-REA-PROOF'
+ 	t.window.width = 0
+     t.window.height = 0
+ 	t.window.minwidth = 100

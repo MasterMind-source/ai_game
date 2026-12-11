@@ -1,0 +1,72 @@
+{
+  "provider": "volcengine-doubao-tts-2.0",
+  "packs": {
+    "sichuan": {
+      "label": "川味女声 (豆包2.0)",
+      "speaker": "zh_female_xiaohe_uranus_bigtts",
+      "resource_id": "seed-tts-2.0",
+      "count": 47
+    },
+    "mandarin_f": {
+      "label": "普通话女声 (豆包2.0)",
+      "speaker": "zh_female_shuangkuaisisi_uranus_bigtts",
+      "resource_id": "seed-tts-2.0",
+      "count": 47
+    },
+    "mandarin_m": {
+      "label": "普通话男声 (豆包2.0)",
+      "speaker": "zh_male_taocheng_uranus_bigtts",
+      "resource_id": "seed-tts-2.0",
+      "count": 47
+    }
+  },
+  "keys": [
+    "1W",
+    "2W",
+    "3W",
+    "4W",
+    "5W",
+    "6W",
+    "7W",
+    "8W",
+    "9W",
+    "1T",
+    "2T",
+    "3T",
+    "4T",
+    "5T",
+    "6T",
+    "7T",
+    "8T",
+    "9T",
+    "1B",
+    "2B",
+    "3B",
+    "4B",
+    "5B",
+    "6B",
+    "7B",
+    "8B",
+    "9B",
+    "EW",
+    "SW",
+    "WW",
+    "NW",
+    "RD",
+    "GD",
+    "WD",
+    "peng",
+    "chi",
+    "gang",
+    "gang_ming",
+    "gang_an",
+    "gang_bu",
+    "hu",
+    "zimo",
+    "gang_shang_hua",
+    "rob_gang",
+    "haidi",
+    "swap_three",
+    "ding_que"
+  ]
+}

@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <AssemblyName>ninefold.sim</AssemblyName>
+    <RootNamespace>Ninefold.Sim</RootNamespace>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <DebugType>none</DebugType>
+    <NoWarn>CS0436</NoWarn>
+    <WarningsAsErrors>$(WarningsAsErrors);CS8785</WarningsAsErrors>
+    <GameAssembly>$(MSBuildProjectDirectory)/../../../runtime/sts2.dll</GameAssembly>
+    <SpireReferenceTool>$(MSBuildProjectDirectory)/../../../tools/SpireReference</SpireReferenceTool>
+    <SpireReference>$(MSBuildProjectDirectory)/obj/$(Configuration)/spire-reference/sts2.dll</SpireReference>
+    <GodotProjectDir>$(MSBuildProjectDirectory)</GodotProjectDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Godot.SourceGenerators" Version="4.7.2" OutputItemType="Analyzer" ReferenceOutputAssembly="false" />
+    <EmbeddedResource Include="../../../../data/spirenet/vocab/*.json" LogicalName="vocab/%(Filename)%(Extension)" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="sts2"><HintPath>$(SpireReference)</HintPath><Private>false</Private></Reference>
+    <Reference Include="GodotSharp"><HintPath>../../../runtime/GodotSharp.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>../../../runtime/0Harmony.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+  <Target Name="PublicizeSpireReference" BeforeTargets="ResolveAssemblyReferences"
+          Inputs="$(GameAssembly);$(SpireReferenceTool)/Program.cs;$(SpireReferenceTool)/SpireReference.csproj"
+          Outputs="$(SpireReference)">
+    <MakeDir Directories="$(MSBuildProjectDirectory)/obj/$(Configuration)/spire-reference" />
+    <Exec Command="&quot;$(DOTNET_HOST_PATH)&quot; run --project &quot;$(SpireReferenceTool)/SpireReference.csproj&quot; -c Release -- &quot;$(GameAssembly)&quot; &quot;$(SpireReference).tmp&quot;" />
+    <Move SourceFiles="$(SpireReference).tmp" DestinationFiles="$(SpireReference)" />
+  </Target>
+</Project>

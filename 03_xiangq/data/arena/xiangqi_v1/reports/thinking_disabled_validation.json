@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-12-02T09:32:45.162116+00:00",
+  "ruff": "PASS",
+  "pytest_passed": 60,
+  "pytest_warnings": 1,
+  "http_summary_status": 200,
+  "summary_contract": "PASS",
+  "prompt_sha256": "993e9b034ff19de47fdbbe8f4e9b8531822fd02255998425640d4ab571d78dce",
+  "protected_files_unchanged": 10023,
+  "pass_strategy_hashes_verified": 15,
+  "old_attempts_preserved": true,
+  "old_games_reused": 420,
+  "old_tactics_reused": 15,
+  "total_games": 480,
+  "new_games": 60,
+  "qualified_new_models": [
+    "qwen_3_8_max"
+  ],
+  "credential_scan_files": 110,
+  "credential_hits": 0
+}

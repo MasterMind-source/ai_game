@@ -1,0 +1,33 @@
+# Python / uv
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Node / frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# Secrets (NEVER commit)
+configs/llm_secrets.local.yaml
+*.env
+!.env.example
+
+# Runtime heavy data
+data/replays/*.jsonl
+data/replays/*.jsonl.gz
+data/arena/*/replaced_buggy/
+data/arena/*/multi_format_standard/
+data/reports/
+codex/*.log
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+/data/arena/*/.generation.lock

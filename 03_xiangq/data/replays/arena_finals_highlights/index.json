@@ -1,0 +1,57 @@
+{
+  "updated_at": "2026-12-02T10:03:32.863567+00:00",
+  "highlights": [
+    {
+      "rank": 1,
+      "replay_id": "hl_01_gemini_4_hydrogen_vs_gpt_6_2_astra_op_01",
+      "path": "data/replays/arena_finals_highlights/hl_01_gemini_4_hydrogen_vs_gpt_6_2_astra_op_01.jsonl",
+      "red": "gemini_4_hydrogen",
+      "black": "gpt_6_2_astra",
+      "opening_id": "op_01",
+      "winner": "RED",
+      "reason_code": "CHECKMATE",
+      "total_plies": 73,
+      "tension_score": 87.5,
+      "title": "gemini_4_hydrogen vs gpt_6_2_astra (RED · 73步)"
+    },
+    {
+      "rank": 2,
+      "replay_id": "hl_02_gemini_4_neon_vs_gpt_6_2_astra_op_01",
+      "path": "data/replays/arena_finals_highlights/hl_02_gemini_4_neon_vs_gpt_6_2_astra_op_01.jsonl",
+      "red": "gemini_4_neon",
+      "black": "gpt_6_2_astra",
+      "opening_id": "op_01",
+      "winner": "RED",
+      "reason_code": "CHECKMATE",
+      "total_plies": 73,
+      "tension_score": 80.0,
+      "title": "gemini_4_neon vs gpt_6_2_astra (RED · 73步)"
+    },
+    {
+      "rank": 3,
+      "replay_id": "hl_03_gpt_6_2_sol_vs_gpt_6_2_astra_op_01",
+      "path": "data/replays/arena_finals_highlights/hl_03_gpt_6_2_sol_vs_gpt_6_2_astra_op_01.jsonl",
+      "red": "gpt_6_2_sol",
+      "black": "gpt_6_2_astra",
+      "opening_id": "op_01",
+      "winner": "BLACK",
+      "reason_code": "CHECKMATE",
+      "total_plies": 72,
+      "tension_score": 77.5,
+      "title": "gpt_6_2_sol vs gpt_6_2_astra (BLACK · 72步)"
+    },
+    {
+      "rank": 4,
+      "replay_id": "hl_04_gpt_6_2_sol_vs_gemini_4_hydrogen_op_01",
+      "path": "data/replays/arena_finals_highlights/hl_04_gpt_6_2_sol_vs_gemini_4_hydrogen_op_01.jsonl",
+      "red": "gpt_6_2_sol",
+      "black": "gemini_4_hydrogen",
+      "opening_id": "op_01",
+      "winner": "BLACK",
+      "reason_code": "CHECKMATE",
+      "total_plies": 74,
+      "tension_score": 77.5,
+      "title": "gpt_6_2_sol vs gemini_4_hydrogen (BLACK · 74步)"
+    }
+  ]
+}

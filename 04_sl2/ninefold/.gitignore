@@ -1,0 +1,14 @@
+# 构建产物
+bin/
+obj/
+build/
+*.user
+
+# 运行期数据
+dist/ninefold/userdata/
+dist/ninefold/runs/
+*.log
+!evidence/*.log
+
+# 系统
+.DS_Store

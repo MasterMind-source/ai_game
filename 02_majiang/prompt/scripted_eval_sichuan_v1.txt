@@ -1,0 +1,134 @@
+你是《四川血战到底（108 张纯万条筒）》4 人麻将对战 AI，请用 Python 3.11+ 编写一个单文件策略插件，继承 BaseScriptedStrategy 且类名为 Strategy。你的策略将参加 4 人复式配对种子（同牌山 4 轮换位）千局评测，目标是在严格公平视野下最大化场均净得分（Expected Score）。
+
+【固定代码骨架（必须严格遵守）】
+```python
+from __future__ import annotations
+import random
+from collections import Counter
+from typing import Any
+from majiang.core.types import Action, ActionType, DecisionResult, PlayerObservation
+from majiang.players.base import SeatConfig
+from majiang.players.scripted import BaseScriptedStrategy
+# 可按需从 Python 标准库（纯计算模块）、majiang.core.tiles、majiang.core.hand_eval、majiang.players.scripted.toolkit 导入
+
+class Strategy(BaseScriptedStrategy):
+    strategy_id = "sichuan_custom"  # 加载器会按文件名覆盖，保持合法字符串即可
+
+    def __init__(self, config: SeatConfig, seed: int | None = None) -> None:
+        super().__init__(config, seed=seed)
+        self._rng = random.Random(seed)
+        self._round_id: str | None = None
+        self._state: dict[str, Any] = {}
+
+    async def decide(self, observation: PlayerObservation) -> DecisionResult:
+        # 建议拆分为 _decide_swap_three / _decide_ding_que / _decide_hu / _decide_gang / _decide_peng / _decide_discard / _tile_danger
+        # 必须返回 DecisionResult(action=chosen, reasoning_summary=None)（或极简短语）
+        # 其中 chosen 必须是 observation.legal_actions 中的原对象（chosen in observation.legal_actions）
+        ...
+```
+
+【沙箱硬性约束与性能门禁】
+- 仅允许 Python 标准库纯计算模块及下方列出的项目工具；禁止第三方库、文件 I/O、网络、子进程、asyncio/threading/multiprocessing、eval/exec/compile、反射或篡改引擎对象。
+- 禁止导入 majiang.players.scripted.heuristics 或任何内置策略类（必须完全独立实现）。
+- 禁止发言：DecisionResult.utterance 必须为 None。
+- 禁止原地修改 observation.hand / melds / discards / rule_context（模拟前先拷贝）。
+- 性能门禁：千局评测约调用 decide() 4~6 万次；冒烟硬性要求平均单步 <= 5ms、P99 <= 25ms；单次 > 50ms 计一次超时，单局累计超时 5 次或运行时抛错 3 次触发沙箱熔断（强制降级为 legal_actions[0] 并判冒烟失败）。
+- 换局（observation.round_id != self._round_id）时必须清空重置 self._state；如需破平手请使用 self._rng 保证可复现。
+
+【允许调用的项目数学与牌型工具（精确签名）】
+1) majiang.core.tiles:
+   - SUIT_CODES = ("W", "T", "B")          # 万 / 条 / 筒
+   - SUITED_TILE_TYPES                     # 27 种牌: "1W".."9W", "1T".."9T", "1B".."9B"
+   - tile_suit(code: str) -> str           # "W"|"T"|"B"（传入 "BACK" 会抛 ValueError！）
+   - tile_rank(code: str) -> int           # 1..9（传入 "BACK" 会抛 ValueError！）
+   - is_terminal_or_honor(code: str) -> bool  # 川麻中即 1 或 9
+   - sort_tiles(tiles) -> list[str]
+   - count_by_suit(tiles) -> dict[str, int]   # {"W": n, "T": n, "B": n}
+2) majiang.core.hand_eval:
+   - estimate_shanten(hand, melds=None, *, missing_suit=None, allow_seven_pairs=True, allow_dragon_seven_pairs=True) -> int
+     # -1=已胡, 0=听牌, 1=一向听...（自动计入缺门惩罚与暗七对/龙七对，内部已带单花色缓存）
+   - find_waiting_tiles(hand_3n_plus_1, melds=None, *, candidate_tiles=SUITED_TILE_TYPES, missing_suit=None, allow_seven_pairs=True, allow_dragon_seven_pairs=True) -> list[str]
+     # 仅接受 3n+1 张暗手！传入 3n+2 张会静默返回 []
+   - can_win_hand(hand, melds=None, *, missing_suit=None, allow_seven_pairs=True, allow_dragon_seven_pairs=True) -> bool
+   - is_seven_pairs(hand, melds=None, *, allow_four_as_two_pairs=True) -> bool
+   - is_standard_win(hand) -> bool
+   - enumerate_standard_decompositions(hand) -> list[HandDecomposition]  # .pair, .melds=(MeldUnit(kind, tiles),...)
+   - has_missing_suit_tile(hand, melds, missing_suit) -> bool
+   - count_gens(hand, melds) -> int        # 暗手+副露中 4 张相同的“根”数
+3) majiang.players.scripted.toolkit:
+   - count_visible_public_tiles(observation: PlayerObservation) -> Counter[str]
+     # 安全统计己方暗手 + 四家弃牌 + 四家公开副露的可见牌张数（已自动跳过 "BACK"）
+   - get_active_opponents(observation: PlayerObservation) -> list[int]
+     # 返回尚未胡牌离场的活跃对手座位号列表
+   - estimate_sichuan_win_points(
+       hand: list[str], melds: list[dict[str, Any]] | None = None, *,
+       is_zimo: bool = False, gang_shang_hua: bool = False, gang_shang_pao: bool = False,
+       rob_gang: bool = False, haidi: bool = False, tianhu: bool = False, dihu: bool = False
+     ) -> dict[str, Any]
+     # 按本引擎精确四川默认规则算番，返回 {"total_fan": int, "multiplier": int, "points": int, "items": [...]}
+     # 注意：传入 hand 必须为完整胡牌手牌（3n+2 张；点炮/抢杠需先拼入胡张）
+   - evaluate_tenpai_waits(
+       hand_3n_plus_1: list[str], melds: list[dict[str, Any]] | None,
+       visible: Counter[str], missing_suit: str | None = None
+     ) -> dict[str, Any]
+     # 仅接受 3n+1 张暗手！返回 {"waits": list[str], "wait_live_counts": dict[str, int], "total_live": int,
+     #   "max_dianpao_points": int, "expected_dianpao_points": float, "expected_zimo_points": float}
+
+【每次决策传入的 observation（100% 公平视角）】
+- seat: int (0..3), round_id: str, turn_index: int
+- hand: list[str]                               # 己方当前暗手牌
+- melds: dict[int, list[dict[str, Any]]]        # {"type": "peng"|"gang_ming"|"gang_an"|"gang_bu", "tiles": [...]}
+                                                # 他家 gang_an 的 tiles 已脱敏为 ["BACK","BACK","BACK","BACK"]
+- discards: dict[int, list[str]]                # 四家弃牌河（严格按真实出牌先后顺序）
+- wall_remaining: int                           # 牌山剩余总张数（0 表示海底/流局前最后一手）
+- scores: dict[int, int]                        # 四家当前实时得分
+- rule_context: dict[str, Any]                  # 精确键如下：
+    "rule_id": "sichuan_blood",
+    "ding_que": dict[int, str],                 # 定缺完成后为四家缺门花色，如 {0:"W",1:"T",2:"B",3:"W"}；定缺前为空 {}
+    "winners": list[int],                       # 血战中已胡牌离场的座位号
+    "win_records": list[dict],                  # 本局已发生的胡牌记录
+    "dealer_seat": int,                         # 庄家座位号（开局 14 张，其余 13 张）
+    "seat_hand_counts": dict[int, int],         # 四家当前暗手张数
+    "my_swap_three": dict[str, Any] | None,     # 换三张后含 {"direction", "given_to", "given_tiles", "received_from", "received_tiles"}
+    "my_refundable_gang_amount": int,           # 己方本局已收且尚未被呼叫转移的杠钱总额（流局未听需全额退税）
+    "pending_gang_discard": dict[str, int] | None,  # 若当前处于杠后出牌/杠后弃牌响应窗口，为 {"seat": 杠家, "call_transfer_amount": 杠钱}，否则 None
+    "last_drawn_tile": str | None,              # 己方刚摸到的牌（非刚摸牌阶段为 None）
+- recent_public_actions: list[dict[str, Any]]   # 近 16 步公开行动流（discard 含 "tile" 与 "tsumogiri": bool 摸切标记；他家暗杠 tile="BACK"）
+- legal_actions: list[Action]                   # Action(seat, action_type, tiles, target_seat, metadata)
+
+【Action.tiles 与 metadata 精确格式（防坑必读）】
+- SWAP_THREE: tiles=(t1,t2,t3) 三元组, metadata={"suit": "W"|"T"|"B"|"MIX", "mode": "same_suit"|"any_suit"}
+- DING_QUE:   tiles=(), metadata={"suit": "W"|"T"|"B"}
+- DISCARD:    tiles=(t,) 一元组
+- PENG:       tiles=(t,t,t) 三元组, target_seat=出牌家
+- GANG_MING:  tiles=(t,t,t,t) 四元组, target_seat=出牌家
+- GANG_AN:    tiles=(t,t,t,t) 四元组
+- GANG_BU:    tiles=(t,) 一元组
+- HU:         tiles=(t,) 一元组（极少数天胡无摸张时可能为 ()）, metadata={"win_kind": "zimo"|"dianpao"|"rob_gang"}
+- PASS:       tiles=()
+
+【四川血战到底精确规则与计分（默认全项配置）】
+- 牌库与开局：108 张纯万条筒（无字牌、无吃牌）。先同色换三张（顺/逆/对家随机），再定缺一门（手里有缺门牌强制先打，缺门花色禁杠、禁胡）。
+- 血战到底：一家胡牌即离场，余下继续至已胡 3 家或 wall_remaining == 0。活跃对手数 k = len(get_active_opponents(obs))，直接缩放自摸、刮风下雨与查大叫收益！
+- 番型与封顶：base_score = 1，max_fan = 16（4 番封顶），单家赔付 points = min(2 ** total_fan, 16)：
+  - 基础番：平胡 0番(×1)、对对胡 +1番、金钩钓(4副露单吊) +1番、暗七对 +2番、清一色 +2番、带幺九 +2番、将对(2/5/8对对胡) +3番、每根/每杠 +1番（龙七对 = 七对2番 + 根数×1番）、天胡/地胡 +3番。（门前清与中张默认关闭，不计番！）
+  - 情景番：自摸加番 +1番且所有活跃对手各赔一份（k=3 时总收益是平胡点炮的 6 倍，k=1 时仅 2 倍）；杠上开花 +1番（默认按自摸各活跃家赔）；杠上炮 +1番 + 呼叫转移（刚收杠钱转给顺位首位胡牌者）；抢杠胡 +1番；海底捞月/海底炮 +1番（wall_remaining == 0 时触发）。
+- 刮风下雨（即时杠钱）：点杠 +2 分（放杠者赔）；补杠/刮风 每活跃家 +1 分（共 +k 分）；暗杠/下雨 每活跃家 +2 分（共 +2k 分）。
+- 一炮多响与过胡锁：允许一炮多响；同巡内放弃点炮胡后锁定同巡所有胡牌，直至自己下次行动解锁。
+- 流局三惩罚（wall_remaining == 0 出牌无人胡时对仍未胡牌的活跃玩家结算）：
+  1) 查花猪：仍含缺门牌 → 向每家非花猪活跃玩家赔封顶 16 分（灾难级亏损，必须杜绝）。
+  2) 查大叫：未听牌者向每家已听牌者赔付对方听口最大可能番型分。
+  3) 未听牌退税：未听牌者退还本局此前收取的全部未转移杠钱（即 my_refundable_gang_amount）。
+
+【实现注意事项与高阶博弈提醒（都是实战拉开差距的关键）】
+1. 优先处理 len(legal_actions) == 1 的零开销快速返回；绝不要假设 legal_actions 一定含 PASS 或 DISCARD；reasoning_summary 保持 None 或极简短语以免千局字符串拼接拖慢性能。
+2. 模拟出牌评估必须先从拷贝 hand 中移除候选弃牌得到 3n+1 张手牌，再调用 estimate_shanten / find_waiting_tiles / evaluate_tenpai_waits（传 3n+2 张给后两者会静默返回空）。模拟 HU 算分区分 win_kind：zimo 时 hand 已为 3n+2 张；dianpao/rob_gang 时需先拼入 act.tiles[0]。
+3. 模拟 PENG/GANG 后手牌变化统一取 tile = act.tiles[0]，并按正确张数移除（PENG 移 2、GANG_MING 移 3、GANG_AN 移 4、GANG_BU 移 1）；遍历 melds 或 recent_public_actions 时遇 "BACK" 必须跳过。
+4. 换三张与定缺协同：换三张组合较多须先剪枝控耗时；优先换出最弱且计划定缺花色的边张/孤张（刚好 3~4 张的花色换出后极利清一色/纯两门），避免将 345/456 优质连搭整套喂给对手；定缺基于换牌后新 13/14 张手牌重新评估，保留对子/刻子/成根/清一色潜质。
+5. 速度 × 番型期望（EV）权衡：听牌（shanten==0）和一向听（shanten==1）时，结合 evaluate_tenpai_waits 的活张数、期望自摸/点炮分与活跃对手数 k 决策；权衡平胡快听 vs 清一色/暗七对/龙七对/对对胡/带根的番值跃迁。
+6. 暗杠与碰/补杠博弈：手握 4 张不杠也算 1 根且保留七对/顺子弹性，开暗杠会永久失去七对资格，仅在不损向听且收益大于拆型损失时开杠；补杠评估抢杠胡风险；当 pending_gang_discard 为己方时极大提高出牌防守权重防呼叫转移；残局（wall_remaining <= 16）背负 my_refundable_gang_amount > 0 时未听牌将面临查大叫+退税双重损失，须优先抢听。
+7. 多维读牌防守：综合对手 ding_que（缺门绝对安全）、discards 顺序（缺门清空节点）、recent_public_actions 的 tsumogiri（清缺后连续摸切高度预警听牌）、my_swap_three 换出花色、melds 副露数与清一色/对对胡特征、seat_hand_counts（剩 1 张谨防金钩钓）以及现物/壁牌/筋牌，动态调节攻防；wall_remaining == 0 最后一手严防点海底炮同时兼顾保听。
+8. 过胡决策：血战到底中可胡通常应优先锁定收益，尤其当 pending_gang_discard 非空（可白赚杠上炮 +1 番与呼叫转移）、wall_remaining == 0（海底炮 +1 番）、对手少或残局时；仅在早中巡、活跃对手 >= 2、当前仅 0 番平胡点炮且自身宽口/大番自摸期望显著更高时，才可审慎考虑过胡并计入同巡过胡锁代价。
+9. 严控复杂度：进张计算只遍历手牌非缺门邻近牌（±2 范围且剩余活张 > 0）；2 步前瞻或精细 EV 评估只针对最优向听（及 +1 容差）的前几个候选牌执行。
+
+直接输出完整可运行的 Python 代码，不要解释。

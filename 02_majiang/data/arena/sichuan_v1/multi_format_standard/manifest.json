@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-01T07:13:17.860133+00:00",
+  "preset": "standard",
+  "format": "all",
+  "workers": 6,
+  "total_rounds": 71432,
+  "elapsed_seconds": 824.4,
+  "rounds_per_second": 86.6,
+  "global_health": {
+    "errors": 0,
+    "timeouts": 658,
+    "tripped_rounds": 4
+  },
+  "champions": {
+    "01_baseline": "claude_sonnet_5_5",
+    "02A_pg23_league": "claude_sonnet_5_5",
+    "02B_grand_finals": "claude_sonnet_5_5",
+    "03_tier_ladder": "minimax_m3",
+    "04_survival_royale": "claude_sonnet_5_5",
+    "05_overseas": "claude_sonnet_5_5",
+    "05_domestic": "ds_v4_pro",
+    "05_2v2_faction": "overseas",
+    "05_claude_family": "claude_sonnet_5_5",
+    "05_gemini_family": "gemini_4_neon",
+    "06A_boss_top_slayer": "minimax_m3",
+    "07A_uncapped_top4": "ds_v4_pro",
+    "07A_uncapped_challenger": "claude_sonnet_5_5",
+    "07B_single_win": "claude_fable_5_2",
+    "07C_bankroll_hanchan": "ds_v4_pro"
+  },
+  "strategy_sha256": {
+    "claude_fable_5_2.py": "250c549b5c3ad8e734a5341491d92a7f33b21b9013b5d1d9055ce790a3bc422a",
+    "claude_opus_5_5.py": "0745a7835f1cbd35cd255d8a2d2098c12d049c384915676ddcee97a910d1ab41",
+    "claude_sonnet_5_5.py": "2cac050412b3c25bc6d14c433965031b18fafb6e2e6604f627c7c0745a489659",
+    "ds_flash.py": "31882ffc62a72858f6b238a5509ba1906f21047141e42adea9ca817cc6b6dd0a",
+    "ds_v4_pro.py": "0c2932677fd3b9fa654bee8c32d3f1eb7fc4c550b4ea2a2be1834a2ce9b3cae1",
+    "gemini_4_carbon.py": "4ddb4eff7837aa01fb2cb9653aefa49d7350bf0931fd59b4b149309dc5c3d03d",
+    "gemini_4_hydrogen.py": "2c720f6711c90efc57d869ca5b1eaa9937658aef1c1a0959b56cc752929270b7",
+    "gemini_4_neon.py": "95b2d0b579b6b715684dc52bece15762d25e83da6b49421456be2efcd5c09ed2",
+    "glm_5_3.py": "194f15c2538f7a58d33d8d230a90a241dbeb69ce6e502843132b1ce46b434f23",
+    "gpt_6_1_sol.py": "0e50f364fc7eff7e9f81430ebe5587bff279c259e02a6e4dd85ce272ae8b562e",
+    "kimi_k3.py": "effa25924a5541ac5ee737908c40d4e2952a0ebe2c33dcd04b7cbf07d7ef7a05",
+    "minimax_m3.py": "2e20445f76470eb36117f771f0b4268d42a25a0ac66c93095b880be1e7de6d4e",
+    "qwen_3_8_max.py": "8b5c37e056174b6aaa5b22d99de37731a9d73b80fa17c42cb486715deff6c32f"
+  },
+  "python": "3.13.13",
+  "host_cpu_count": 32
+}

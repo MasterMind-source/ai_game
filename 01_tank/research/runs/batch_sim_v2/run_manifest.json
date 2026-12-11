@@ -1,0 +1,1746 @@
+{
+  "updatedAt": "2026-12-01T07:05:12.928Z",
+  "completedCount": 28,
+  "groups": {
+    "S01": {
+      "slug": "F1_direct_v2",
+      "overview": {
+        "editions": 50,
+        "totalMatches": 500,
+        "totalRounds": 2690,
+        "totalFrames": 1877868,
+        "total1xSec": 31297.8,
+        "avgEditionMatches": 10,
+        "avgEditionRounds": 53.8,
+        "avgEdition1xSec": 625.96,
+        "stdEdition1xSec": 43.95,
+        "minEdition1xSec": 504.22,
+        "maxEdition1xSec": 760.53,
+        "avgMatch1xSec": 62.6,
+        "avgMatchRounds": 5.38,
+        "avgRound1xSec": 11.63,
+        "overtimeMatches": 126,
+        "overtimeMatchRate": 0.252,
+        "totalOvertimeRounds": 190,
+        "editionsWithOvertime": 46,
+        "suddenDeathCount": 0,
+        "editionsWithSuddenDeath": 0,
+        "closeMatches": 307,
+        "closeMatchRate": 0.614,
+        "comebackMatches": 13,
+        "comebackMatchRate": 0.026,
+        "all4FiredMatches": 28,
+        "all4KilledMatches": 5,
+        "championEntropy": 1.6938,
+        "distinctChampions": 6,
+        "topChampionRate": 0.48,
+        "wallTimeMs": 1265607.8,
+        "simSpeedX": 24.7
+      },
+      "health": {
+        "totalTimeouts": 271,
+        "totalErrors": 0,
+        "totalCircuitBreaks": 0,
+        "compileErrors": 0,
+        "zeroCrashVerified": true
+      },
+      "champions": [
+        {
+          "key": "gemini_4_neon",
+          "label": "Gemini Neon",
+          "count": 24,
+          "rate": 0.48
+        },
+        {
+          "key": "gpt_6_2_sol",
+          "label": "GPT Sol",
+          "count": 19,
+          "rate": 0.38
+        },
+        {
+          "key": "gemini_4_carbon",
+          "label": "Gemini Carbon",
+          "count": 3,
+          "rate": 0.06
+        }
+      ]
+    },
+    "S02": {
+      "slug": "F1_wildcard_v2",
+      "overview": {
+        "editions": 50,
+        "totalMatches": 600,
+        "totalRounds": 3242,
+        "totalFrames": 2360135,
+        "total1xSec": 39335.58,
+        "avgEditionMatches": 12,
+        "avgEditionRounds": 64.84,
+        "avgEdition1xSec": 786.71,
+        "stdEdition1xSec": 51.05,
+        "minEdition1xSec": 661.48,
+        "maxEdition1xSec": 901.02,
+        "avgMatch1xSec": 65.56,
+        "avgMatchRounds": 5.4,
+        "avgRound1xSec": 12.13,
+        "overtimeMatches": 142,
+        "overtimeMatchRate": 0.2367,
+        "totalOvertimeRounds": 242,
+        "editionsWithOvertime": 48,
+        "suddenDeathCount": 0,
+        "editionsWithSuddenDeath": 0,
+        "closeMatches": 380,
+        "closeMatchRate": 0.6333,
+        "comebackMatches": 10,
+        "comebackMatchRate": 0.0167,
+        "all4FiredMatches": 40,
+        "all4KilledMatches": 6,
+        "championEntropy": 1.5117,
+        "distinctChampions": 5,
+        "topChampionRate": 0.56,
+        "wallTimeMs": 1622062.9,
+        "simSpeedX": 24.3
+      },
+      "health": {
+        "totalTimeouts": 200,
+        "totalErrors": 0,
+        "totalCircuitBreaks": 0,
+        "compileErrors": 0,
+        "zeroCrashVerified": true
+      },
+      "champions": [
+        {
+          "key": "gemini_4_neon",
+          "label": "Gemini Neon",
+          "count": 28,
+          "rate": 0.56
+        },
+        {
+          "key": "gpt_6_2_sol",
+          "label": "GPT Sol",
+          "count": 16,
+          "rate": 0.32
+        },
+        {
+          "key": "gpt_6_2_astra",
+          "label": "GPT Astra",
+          "count": 4,
+          "rate": 0.08
+        }
+      ]
+    },
+    "S03": {
+      "slug": "F1_wildcard_v1",
+      "overview": {
+        "editions": 30,
+        "totalMatches": 360,
+        "totalRounds": 1880,
+        "totalFrames": 1642868,
+        "total1xSec": 27381.13,
+        "avgEditionMatches": 12,
+        "avgEditionRounds": 62.67,
+        "avgEdition1xSec": 912.7,
+        "stdEdition1xSec": 62.54,
+        "minEdition1xSec": 798.12,
+        "maxEdition1xSec": 1024.85,
+        "avgMatch1xSec": 76.06,
+        "avgMatchRounds": 5.22,
+        "avgRound1xSec": 14.56,
+        "overtimeMatches": 54,
+        "overtimeMatchRate": 0.15,
+        "totalOvertimeRounds": 80,
+        "editionsWithOvertime": 27,
+        "suddenDeathCount": 0,
+        "editionsWithSuddenDeath": 0,
+        "closeMatches": 164,
+        "closeMatchRate": 0.4556,
+        "comebackMatches": 10,
+        "comebackMatchRate": 0.0278,
+        "all4FiredMatches": 0,
+        "all4KilledMatches": 0,
+        "championEntropy": 1.2121,
+        "distinctChampions": 3,
+        "topChampionRate": 0.6667,
+        "wallTimeMs": 542820.6,
+        "simSpeedX": 50.4
+      },
+      "health": {
+        "totalTimeouts": 12795,
+        "totalErrors": 0,
+        "totalCircuitBreaks": 4,
+        "compileErrors": 0,
+        "zeroCrashVerified": false
+      },
+      "champions": [
+        {
+          "key": "gemini_4_carbon",
+          "label": "Gemini Carbon",
+          "count": 20,
+          "rate": 0.6667
+        },
+        {
+          "key": "gemini_4_neon",
+          "label": "Gemini Neon",
+          "count": 7,
+          "rate": 0.2333
+        },
+        {
+          "key": "gemini_4_hydrogen",
+          "label": "Gemini Hydro",
+          "count": 3,
+          "rate": 0.1
+        }
+      ]
+    },
+    "S04": {
+      "slug": "F2_v2_fixed5_surv",
+      "overview": {
+        "editions": 60,
+        "totalMatches": 600,
+        "totalRounds": 3202,
+        "totalFrames": 2045320,
+        "total1xSec": 34088.67,
+        "avgEditionMatches": 10,
+        "avgEditionRounds": 53.37,
+        "avgEdition1xSec": 568.14,
+        "stdEdition1xSec": 44.55,
+        "minEdition1xSec": 487.12,
+        "maxEdition1xSec": 718.7,
+        "avgMatch1xSec": 56.81,
+        "avgMatchRounds": 5.34,
+        "avgRound1xSec": 10.65,
+        "overtimeMatches": 132,
+        "overtimeMatchRate": 0.22,
+        "totalOvertimeRounds": 202,
+        "editionsWithOvertime": 53,
+        "suddenDeathCount": 0,
+        "editionsWithSuddenDeath": 0,
+        "closeMatches": 338,
+        "closeMatchRate": 0.5633,
+        "comebackMatches": 17,
+        "comebackMatchRate": 0.0283,
+        "all4FiredMatches": 14,
+        "all4KilledMatches": 4,
+        "championEntropy": 1.5952,
+        "distinctChampions": 6,
+        "topChampionRate": 0.4667,
+        "wallTimeMs": 403562.4,
+        "simSpeedX": 84.5
+      },
+      "health": {
+        "totalTimeouts": 1944,
+        "totalErrors": 0,
+        "totalCircuitBreaks": 0,
+        "compileErrors": 0,
+        "zeroCrashVerified": true
+      },
+      "champions": [
+        {
+          "key": "gemini_4_neon",
+          "label": "Gemini Neon",
+          "count": 28,
+          "rate": 0.4667
+        },
+        {
+          "key": "gpt_6_2_sol",
+          "label": "GPT Sol",
+          "count": 25,
+          "rate": 0.4167
+        },
+        {
+          "key": "gpt_6_2_astra",
+          "label": "GPT Astra",
+          "count": 4,
+          "rate": 0.0667
+        }
+      ]
+    },
+    "S05": {
+      "slug": "F2_v2_fixed5_combat",
+      "overview": {
+        "editions": 60,
+        "totalMatches": 600,
+        "totalRounds": 3059,
+        "totalFrames": 1947940,
+        "total1xSec": 32465.67,
+        "avgEditionMatches": 10,
+        "avgEditionRounds": 50.98,
+        "avgEdition1xSec": 541.09,
+        "stdEdition1xSec": 33.75,
+        "minEdition1xSec": 466.53,
+        "maxEdition1xSec": 622.82,
+        "avgMatch1xSec": 54.11,
+        "avgMatchRounds": 5.1,
+        "avgRound1xSec": 10.61,
+        "overtimeMatches": 51,
+        "overtimeMatchRate": 0.085,
+        "totalOvertimeRounds": 59,
+        "editionsWithOvertime": 42,
+        "suddenDeathCount": 0,
+        "editionsWithSuddenDeath": 0,
+        "closeMatches": 100,
+        "closeMatchRate": 0.1667,
+        "comebackMatches": 214,
+        "comebackMatchRate": 0.3567,
+        "all4FiredMatches": 17,
+        "all4KilledMatches": 5,
+        "championEntropy": 1.4973,
+        "distinctChampions": 4,
+        "topChampionRate": 0.4833,
+        "wallTimeMs": 364567.4,
+        "simSpeedX": 89.1
+      },
+      "health": {
+        "totalTimeouts": 548,
+        "totalErrors": 0,
+        "totalCircuitBreaks": 0,
+        "compileErrors": 0,
+        "zeroCrashVerified": true
+      },
+      "champions": [
+        {
+          "key": "gemini_4_neon",
+          "label": "Gemini Neon",
+          "count": 29,
+          "rate": 0.4833
+        },
+        {
+          "key": "gpt_6_2_sol",
+          "label": "GPT Sol",
+          "count": 23,
+          "rate": 0.3833
+        },
+        {
+          "key": "gpt_6_2_astra",
+          "label": "GPT Astra",
+          "count": 7,
+          "rate": 0.1167
+        }
+      ]
+    },
+    "S06": {
+      "slug": "F2_v2_firstto5_surv",
+      "overview": {
+        "editions": 40,
+        "totalMatches": 400,
+        "totalRounds": 4371,
+        "totalFrames": 2824592,
+        "total1xSec": 47076.53,
+        "avgEditionMatches": 10,
+        "avgEditionRounds": 109.28,
+        "avgEdition1xSec": 1176.91,
+        "stdEdition1xSec": 149.22,
+        "minEdition1xSec": 882.53,
+        "maxEdition1xSec": 1493.1,
+        "avgMatch1xSec": 117.69,
+        "avgMatchRounds": 10.93,
+        "avgRound1xSec": 10.77,
+        "overtimeMatches": 0,
+        "overtimeMatchRate": 0,
+        "totalOvertimeRounds": 0,
+        "editionsWithOvertime": 0,
+        "suddenDeathCount": 0,
+        "editionsWithSuddenDeath": 0,
+        "closeMatches": 87,
+        "closeMatchRate": 0.2175,
+        "comebackMatches": 69,
+        "comebackMatchRate": 0.1725,
+        "all4FiredMatches": 73,
+        "all4KilledMatches": 27,
+        "championEntropy": 1.1884,
+        "distinctChampions": 3,
+        "topChampionRate": 0.6,
+        "wallTimeMs": 552635.5,
+        "simSpeedX": 85.2
+      },
+      "health": {
+        "totalTimeouts": 864,
+        "totalErrors": 0,
+        "totalCircuitBreaks": 0,
+        "compileErrors": 0,
+        "zeroCrashVerified": true
+      },
+      "champions": [
+        {
+          "key": "gemini_4_neon",
+          "label": "Gemini Neon",
+          "count": 24,
+          "rate": 0.6
+        },
+        {
+          "key": "gpt_6_2_sol",
+          "label": "GPT Sol",
+          "count": 14,
+          "rate": 0.35
+        },
+        {
+          "key": "gpt_6_2_astra",
+          "label": "GPT Astra",
+          "count": 2,
+          "rate": 0.05
+        }
+      ]
+    },
+    "S07": {
+      "slug": "F2_v1_fixed5_surv",
+      "overview": {
+        "editions": 30,
+        "totalMatches": 300,
+        "totalRounds": 1589,
+        "totalFrames": 1285964,
+        "total1xSec": 21432.73,
+        "avgEditionMatches": 10,
+        "avgEditionRounds": 52.97,
+        "avgEdition1xSec": 714.43,
+        "stdEdition1xSec": 56.49,
+        "minEdition1xSec": 610.83,
+        "maxEdition1xSec": 819.12,
+        "avgMatch1xSec": 71.44,
+        "avgMatchRounds": 5.3,
+        "avgRound1xSec": 13.49,
+        "overtimeMatches": 55,
+        "overtimeMatchRate": 0.1833,
+        "totalOvertimeRounds": 89,
+        "editionsWithOvertime": 26,
+        "suddenDeathCount": 0,
+        "editionsWithSuddenDeath": 0,
+        "closeMatches": 159,
+        "closeMatchRate": 0.53,
+        "comebackMatches": 12,
+        "comebackMatchRate": 0.04,
+        "all4FiredMatches": 0,
+        "all4KilledMatches": 0,
+        "championEntropy": 1.8138,
+        "distinctChampions": 5,
+        "topChampionRate": 0.4,
+        "wallTimeMs": 383428.2,
+        "simSpeedX": 55.9
+      },
+      "health": {
+        "totalTimeouts": 10080,
+        "totalErrors": 0,
+        "totalCircuitBreaks": 0,
+        "compileErrors": 0,
+        "zeroCrashVerified": true
+      },
+      "champions": [
+        {
+          "key": "gemini_4_carbon",
+          "label": "Gemini Carbon",
+          "count": 12,
+          "rate": 0.4
+        },
+        {
+          "key": "gemini_4_neon",
+          "label": "Gemini Neon",
+          "count": 12,
+          "rate": 0.4
+        },
+        {
+          "key": "claude_opus_5_5_high",
+          "label": "Claude Opus",
+          "count": 3,
+          "rate": 0.1
+        }
+      ]
+    },
+    "S08": {
+      "slug": "F2_v2_doubao_fixed5",
+      "overview": {
+        "editions": 40,
+        "totalMatches": 400,
+        "totalRounds": 2137,
+        "totalFrames": 1398036,
+        "total1xSec": 23300.6,
+        "avgEditionMatches": 10,
+        "avgEditionRounds": 53.43,
+        "avgEdition1xSec": 582.52,
+        "stdEdition1xSec": 47.97,
+        "minEdition1xSec": 497.88,
+        "maxEdition1xSec": 721.23,
+        "avgMatch1xSec": 58.25,
+        "avgMatchRounds": 5.34,
+        "avgRound1xSec": 10.9,
+        "overtimeMatches": 92,
+        "overtimeMatchRate": 0.23,
+        "totalOvertimeRounds": 137,
+        "editionsWithOvertime": 38,
+        "suddenDeathCount": 0,
+        "editionsWithSuddenDeath": 0,
+        "closeMatches": 231,
+        "closeMatchRate": 0.5775,
+        "comebackMatches": 7,
+        "comebackMatchRate": 0.0175,
+        "all4FiredMatches": 7,
+        "all4KilledMatches": 1,
+        "championEntropy": 1.7583,
+        "distinctChampions": 6,
+        "topChampionRate": 0.5,
+        "wallTimeMs": 317910.7,
+        "simSpeedX": 73.3
+      },
+      "health": {
+        "totalTimeouts": 558,
+        "totalErrors": 0,
+        "totalCircuitBreaks": 0,
+        "compileErrors": 0,
+        "zeroCrashVerified": true
+      },
+      "champions": [
+        {
+          "key": "gemini_4_neon",
+          "label": "Gemini Neon",
+          "count": 20,
+          "rate": 0.5
+        },
+        {
+          "key": "gpt_6_2_sol",
+          "label": "GPT Sol",
+          "count": 13,
+          "rate": 0.325
+        },
+        {
+          "key": "gpt_6_2_astra",
+          "label": "GPT Astra",
+          "count": 4,
+          "rate": 0.1
+        }
+      ]
+    },
+    "S09": {
+      "slug": "F3_cup_v2_top4",
+      "overview": {
+        "editions": 50,
+        "totalMatches": 411,
+        "totalRounds": 3720,
+        "totalFrames": 2377739,
+        "total1xSec": 39628.98,
+        "avgEditionMatches": 8.22,
+        "avgEditionRounds": 74.4,
+        "avgEdition1xSec": 792.58,
+        "stdEdition1xSec": 72.37,
+        "minEdition1xSec": 611,
+        "maxEdition1xSec": 923.53,
+        "avgMatch1xSec": 96.42,
+        "avgMatchRounds": 9.05,
+        "avgRound1xSec": 10.65,
+        "overtimeMatches": 0,
+        "overtimeMatchRate": 0,
+        "totalOvertimeRounds": 0,
+        "editionsWithOvertime": 0,
+        "suddenDeathCount": 11,
+        "editionsWithSuddenDeath": 9,
+        "closeMatches": 88,
+        "closeMatchRate": 0.2141,
+        "comebackMatches": 57,
+        "comebackMatchRate": 0.1387,
+        "all4FiredMatches": 51,
+        "all4KilledMatches": 10,
+        "championEntropy": 1.344,
+        "distinctChampions": 3,
+        "topChampionRate": 0.58,
+        "wallTimeMs": 1187988.9,
+        "simSpeedX": 33.4
+      },
+      "health": {
+        "totalTimeouts": 2,
+        "totalErrors": 0,
+        "totalCircuitBreaks": 0,
+        "compileErrors": 0,
+        "zeroCrashVerified": true
+      },
+      "champions": [
+        {
+          "key": "gemini_4_neon",
+          "label": "Gemini Neon",
+          "count": 29,
+          "rate": 0.58
+        },
+        {
+          "key": "gpt_6_2_sol",
+          "label": "GPT Sol",
+          "count": 15,
+          "rate": 0.3
+        },
+        {
+          "key": "gemini_4_carbon",
+          "label": "Gemini Carbon",
+          "count": 6,
+          "rate": 0.12
+        }
+      ]
+    },
+    "S10": {
+      "slug": "F3_cup_v1_top4",
+      "overview": {
+        "editions": 40,
+        "totalMatches": 327,
+        "totalRounds": 2854,
+        "totalFrames": 2017336,
+        "total1xSec": 33622.27,
+        "avgEditionMatches": 8.18,
+        "avgEditionRounds": 71.35,
+        "avgEdition1xSec": 840.56,
+        "stdEdition1xSec": 100.93,
+        "minEdition1xSec": 640.33,
+        "maxEdition1xSec": 1100.35,
+        "avgMatch1xSec": 102.82,
+        "avgMatchRounds": 8.73,
+        "avgRound1xSec": 11.78,
+        "overtimeMatches": 0,
+        "overtimeMatchRate": 0,
+        "totalOvertimeRounds": 0,
+        "editionsWithOvertime": 0,
+        "suddenDeathCount": 7,
+        "editionsWithSuddenDeath": 7,
+        "closeMatches": 54,
+        "closeMatchRate": 0.1651,
+        "comebackMatches": 35,
+        "comebackMatchRate": 0.107,
+        "all4FiredMatches": 0,
+        "all4KilledMatches": 0,
+        "championEntropy": 1.4646,
+        "distinctChampions": 3,
+        "topChampionRate": 0.525,
+        "wallTimeMs": 1254596.8,
+        "simSpeedX": 26.8
+      },
+      "health": {
+        "totalTimeouts": 0,
+        "totalErrors": 0,
+        "totalCircuitBreaks": 0,
+        "compileErrors": 0,
+        "zeroCrashVerified": true
+      },
+      "champions": [
+        {
+          "key": "gemini_4_carbon",
+          "label": "Gemini Carbon",
+          "count": 21,
+          "rate": 0.525
+        },
+        {
+          "key": "claude_opus_5_5_high",
+          "label": "Claude Opus",
+          "count": 11,
+          "rate": 0.275
+        },
+        {
+          "key": "gemini_4_neon",
+          "label": "Gemini Neon",
+          "count": 8,
+          "rate": 0.2
+        }
+      ]
+    },
+    "S11": {
+      "slug": "F3_koth_v2_sol",
+      "overview": {
+        "editions": 40,
+        "totalMatches": 406,
+        "totalRounds": 3314,
+        "totalFrames": 1226575,
+        "total1xSec": 20442.92,
+        "avgEditionMatches": 10.15,
+        "avgEditionRounds": 82.85,
+        "avgEdition1xSec": 511.07,
+        "stdEdition1xSec": 47.2,
+        "minEdition1xSec": 416,
+        "maxEdition1xSec": 616.48,
+        "avgMatch1xSec": 50.35,
+        "avgMatchRounds": 8.16,
+        "avgRound1xSec": 6.17,
+        "overtimeMatches": 0,
+        "overtimeMatchRate": 0,
+        "totalOvertimeRounds": 0,
+        "editionsWithOvertime": 0,
+        "suddenDeathCount": 6,
+        "editionsWithSuddenDeath": 6,
+        "closeMatches": 20,
+        "closeMatchRate": 0.0493,
+        "comebackMatches": 16,
+        "comebackMatchRate": 0.0394,
+        "all4FiredMatches": 3,
+        "all4KilledMatches": 0,
+        "championEntropy": 0.9097,
+        "distinctChampions": 2,
+        "topChampionRate": 0.675,
+        "wallTimeMs": 240055.5,
+        "simSpeedX": 85.2
+      },
+      "health": {
+        "totalTimeouts": 239,
+        "totalErrors": 0,
+        "totalCircuitBreaks": 0,
+        "compileErrors": 0,
+        "zeroCrashVerified": true
+      },
+      "champions": [
+        {
+          "key": "gpt_6_2_sol",
+          "label": "GPT Sol",
+          "count": 27,
+          "rate": 0.675
+        },
+        {
+          "key": "gemini_4_hydrogen",
+          "label": "Gemini Hydro",
+          "count": 13,
+          "rate": 0.325
+        }
+      ]
+    },
+    "S12": {
+      "slug": "F3_koth_v2_neon",
+      "overview": {
+        "editions": 40,
+        "totalMatches": 402,
+        "totalRounds": 2526,
+        "totalFrames": 1069469,
+        "total1xSec": 17824.48,
+        "avgEditionMatches": 10.05,
+        "avgEditionRounds": 63.15,
+        "avgEdition1xSec": 445.61,
+        "stdEdition1xSec": 40.98,
+        "minEdition1xSec": 379.5,
+        "maxEdition1xSec": 553.05,
+        "avgMatch1xSec": 44.34,
+        "avgMatchRounds": 6.28,
+        "avgRound1xSec": 7.06,
+        "overtimeMatches": 0,
+        "overtimeMatchRate": 0,
+        "totalOvertimeRounds": 0,
+        "editionsWithOvertime": 0,
+        "suddenDeathCount": 2,
+        "editionsWithSuddenDeath": 2,
+        "closeMatches": 18,
+        "closeMatchRate": 0.0448,
+        "comebackMatches": 17,
+        "comebackMatchRate": 0.0423,
+        "all4FiredMatches": 2,
+        "all4KilledMatches": 0,
+        "championEntropy": 0.2864,
+        "distinctChampions": 2,
+        "topChampionRate": 0.95,
+        "wallTimeMs": 221797.3,
+        "simSpeedX": 80.4
+      },
+      "health": {
+        "totalTimeouts": 161,
+        "totalErrors": 0,
+        "totalCircuitBreaks": 0,
+        "compileErrors": 0,
+        "zeroCrashVerified": true
+      },
+      "champions": [
+        {
+          "key": "gemini_4_neon",
+          "label": "Gemini Neon",
+          "count": 38,
+          "rate": 0.95
+        },
+        {
+          "key": "gemini_4_hydrogen",
+          "label": "Gemini Hydro",
+          "count": 2,
+          "rate": 0.05
+        }
+      ]
+    },
+    "S13": {
+      "slug": "F4_crossgen_classic",
+      "overview": {
+        "editions": 50,
+        "totalMatches": 100,
+        "totalRounds": 1366,
+        "totalFrames": 1866499,
+        "total1xSec": 31108.32,
+        "avgEditionMatches": 2,
+        "avgEditionRounds": 27.32,
+        "avgEdition1xSec": 622.17,
+        "stdEdition1xSec": 138.71,
+        "minEdition1xSec": 336.38,
+        "maxEdition1xSec": 964.48,
+        "avgMatch1xSec": 311.08,
+        "avgMatchRounds": 13.66,
+        "avgRound1xSec": 22.77,
+        "overtimeMatches": 0,
+        "overtimeMatchRate": 0,
+        "totalOvertimeRounds": 0,
+        "editionsWithOvertime": 0,
+        "suddenDeathCount": 0,
+        "editionsWithSuddenDeath": 0,
+        "closeMatches": 34,
+        "closeMatchRate": 0.34,
+        "comebackMatches": 28,
+        "comebackMatchRate": 0.28,
+        "all4FiredMatches": 72,
+        "all4KilledMatches": 39,
+        "championEntropy": 1.2733,
+        "distinctChampions": 3,
+        "topChampionRate": 0.64,
+        "wallTimeMs": 318668.9,
+        "simSpeedX": 97.6
+      },
+      "health": {
+        "totalTimeouts": 0,
+        "totalErrors": 0,
+        "totalCircuitBreaks": 0,
+        "compileErrors": 0,
+        "zeroCrashVerified": true
+      },
+      "champions": [
+        {
+          "key": "gemini_4_carbon",
+          "label": "Gemini Carbon",
+          "count": 32,
+          "rate": 0.64
+        },
+        {
+          "key": "gemini_4_neon",
+          "label": "Gemini Neon",
+          "count": 12,
+          "rate": 0.24
+        },
+        {
+          "key": "gpt_6_2_sol",
+          "label": "GPT Sol",
+          "count": 6,
+          "rate": 0.12
+        }
+      ]
+    },
+    "S14": {
+      "slug": "F4_mirror_gemini",
+      "overview": {
+        "editions": 40,
+        "totalMatches": 80,
+        "totalRounds": 914,
+        "totalFrames": 1368946,
+        "total1xSec": 22815.77,
+        "avgEditionMatches": 2,
+        "avgEditionRounds": 22.85,
+        "avgEdition1xSec": 570.39,
+        "stdEdition1xSec": 95.85,
+        "minEdition1xSec": 403.23,
+        "maxEdition1xSec": 752.93,
+        "avgMatch1xSec": 285.2,
+        "avgMatchRounds": 11.43,
+        "avgRound1xSec": 24.96,
+        "overtimeMatches": 0,
+        "overtimeMatchRate": 0,
+        "totalOvertimeRounds": 0,
+        "editionsWithOvertime": 0,
+        "suddenDeathCount": 0,
+        "editionsWithSuddenDeath": 0,
+        "closeMatches": 29,
+        "closeMatchRate": 0.3625,
+        "comebackMatches": 12,
+        "comebackMatchRate": 0.15,
+        "all4FiredMatches": 50,
+        "all4KilledMatches": 12,
+        "championEntropy": 1.3509,
+        "distinctChampions": 3,
+        "topChampionRate": 0.525,
+        "wallTimeMs": 279425.7,
+        "simSpeedX": 81.7
+      },
+      "health": {
+        "totalTimeouts": 27,
+        "totalErrors": 0,
+        "totalCircuitBreaks": 0,
+        "compileErrors": 0,
+        "zeroCrashVerified": true
+      },
+      "champions": [
+        {
+          "key": "gemini_4_carbon@V1",
+          "label": "Gemini Carbon",
+          "count": 21,
+          "rate": 0.525
+        },
+        {
+          "key": "gemini_4_neon@V1",
+          "label": "Gemini Neon",
+          "count": 15,
+          "rate": 0.375
+        },
+        {
+          "key": "gemini_4_neon@V2",
+          "label": "Gemini Neon",
+          "count": 4,
+          "rate": 0.1
+        }
+      ]
+    },
+    "S15": {
+      "slug": "F4_mirror_gpt",
+      "overview": {
+        "editions": 40,
+        "totalMatches": 80,
+        "totalRounds": 1178,
+        "totalFrames": 909947,
+        "total1xSec": 15165.78,
+        "avgEditionMatches": 2,
+        "avgEditionRounds": 29.45,
+        "avgEdition1xSec": 379.14,
+        "stdEdition1xSec": 77.63,
+        "minEdition1xSec": 212.02,
+        "maxEdition1xSec": 573.58,
+        "avgMatch1xSec": 189.57,
+        "avgMatchRounds": 14.73,
+        "avgRound1xSec": 12.87,
+        "overtimeMatches": 0,
+        "overtimeMatchRate": 0,
+        "totalOvertimeRounds": 0,
+        "editionsWithOvertime": 0,
+        "suddenDeathCount": 0,
+        "editionsWithSuddenDeath": 0,
+        "closeMatches": 19,
+        "closeMatchRate": 0.2375,
+        "comebackMatches": 13,
+        "comebackMatchRate": 0.1625,
+        "all4FiredMatches": 44,
+        "all4KilledMatches": 18,
+        "championEntropy": 0.4532,
+        "distinctChampions": 3,
+        "topChampionRate": 0.925,
+        "wallTimeMs": 605624.8,
+        "simSpeedX": 25
+      },
+      "health": {
+        "totalTimeouts": 15921,
+        "totalErrors": 0,
+        "totalCircuitBreaks": 0,
+        "compileErrors": 0,
+        "zeroCrashVerified": true
+      },
+      "champions": [
+        {
+          "key": "gpt_6_2_sol@V2",
+          "label": "GPT Sol",
+          "count": 37,
+          "rate": 0.925
+        },
+        {
+          "key": "gpt_6_2_sol@V1",
+          "label": "GPT Sol",
+          "count": 2,
+          "rate": 0.05
+        },
+        {
+          "key": "gpt_6_2_astra@V2",
+          "label": "GPT Astra",
+          "count": 1,
+          "rate": 0.025
+        }
+      ]
+    },
+    "S16": {
+      "slug": "F5_ironman_apex",
+      "overview": {
+        "editions": 50,
+        "totalMatches": 200,
+        "totalRounds": 1078,
+        "totalFrames": 1273444,
+        "total1xSec": 21224.07,
+        "avgEditionMatches": 4,
+        "avgEditionRounds": 21.56,
+        "avgEdition1xSec": 424.48,
+        "stdEdition1xSec": 41.78,
+        "minEdition1xSec": 341.73,
+        "maxEdition1xSec": 520.5,
+        "avgMatch1xSec": 106.12,
+        "avgMatchRounds": 5.39,
+        "avgRound1xSec": 19.69,
+        "overtimeMatches": 53,
+        "overtimeMatchRate": 0.265,
+        "totalOvertimeRounds": 78,
+        "editionsWithOvertime": 34,
+        "suddenDeathCount": 0,
+        "editionsWithSuddenDeath": 0,
+        "closeMatches": 124,
+        "closeMatchRate": 0.62,
+        "comebackMatches": 11,
+        "comebackMatchRate": 0.055,
+        "all4FiredMatches": 22,
+        "all4KilledMatches": 6,
+        "championEntropy": 1.1313,
+        "distinctChampions": 3,
+        "topChampionRate": 0.72,
+        "wallTimeMs": 357961,
+        "simSpeedX": 59.3
+      },
+      "health": {
+        "totalTimeouts": 17,
+        "totalErrors": 0,
+        "totalCircuitBreaks": 0,
+        "compileErrors": 0,
+        "zeroCrashVerified": true
+      },
+      "champions": [
+        {
+          "key": "gemini_4_neon",
+          "label": "Gemini Neon",
+          "count": 36,
+          "rate": 0.72
+        },
+        {
+          "key": "gemini_4_carbon",
+          "label": "Gemini Carbon",
+          "count": 8,
+          "rate": 0.16
+        },
+        {
+          "key": "gpt_6_2_sol",
+          "label": "GPT Sol",
+          "count": 6,
+          "rate": 0.12
+        }
+      ]
+    },
+    "S17": {
+      "slug": "F7_series_v2",
+      "overview": {
+        "editions": 40,
+        "totalMatches": 160,
+        "totalRounds": 889,
+        "totalFrames": 599981,
+        "total1xSec": 9999.68,
+        "avgEditionMatches": 4,
+        "avgEditionRounds": 22.23,
+        "avgEdition1xSec": 249.99,
+        "stdEdition1xSec": 37.37,
+        "minEdition1xSec": 180.37,
+        "maxEdition1xSec": 339.35,
+        "avgMatch1xSec": 62.5,
+        "avgMatchRounds": 5.56,
+        "avgRound1xSec": 11.25,
+        "overtimeMatches": 55,
+        "overtimeMatchRate": 0.3438,
+        "totalOvertimeRounds": 89,
+        "editionsWithOvertime": 32,
+        "suddenDeathCount": 0,
+        "editionsWithSuddenDeath": 0,
+        "closeMatches": 114,
+        "closeMatchRate": 0.7125,
+        "comebackMatches": 5,
+        "comebackMatchRate": 0.0313,
+        "all4FiredMatches": 1,
+        "all4KilledMatches": 0,
+        "championEntropy": 0.8842,
+        "distinctChampions": 3,
+        "topChampionRate": 0.8,
+        "wallTimeMs": 931154.4,
+        "simSpeedX": 10.7
+      },
+      "health": {
+        "totalTimeouts": 317,
+        "totalErrors": 0,
+        "totalCircuitBreaks": 0,
+        "compileErrors": 0,
+        "zeroCrashVerified": true
+      },
+      "champions": [
+        {
+          "key": "doubao_seed_2_1_turbo",
+          "label": "Doubao Turbo",
+          "count": 32,
+          "rate": 0.8
+        },
+        {
+          "key": "doubao_seed_evolving",
+          "label": "Doubao Evo",
+          "count": 6,
+          "rate": 0.15
+        },
+        {
+          "key": "doubao_seed_2_1_lite",
+          "label": "Doubao Lite",
+          "count": 2,
+          "rate": 0.05
+        }
+      ]
+    },
+    "S18": {
+      "slug": "F7_series_v1",
+      "overview": {
+        "editions": 20,
+        "totalMatches": 40,
+        "totalRounds": 223,
+        "totalFrames": 110995,
+        "total1xSec": 1849.92,
+        "avgEditionMatches": 2,
+        "avgEditionRounds": 11.15,
+        "avgEdition1xSec": 92.5,
+        "stdEdition1xSec": 22.23,
+        "minEdition1xSec": 66.82,
+        "maxEdition1xSec": 155.48,
+        "avgMatch1xSec": 46.25,
+        "avgMatchRounds": 5.58,
+        "avgRound1xSec": 8.3,
+        "overtimeMatches": 14,
+        "overtimeMatchRate": 0.35,
+        "totalOvertimeRounds": 23,
+        "editionsWithOvertime": 11,
+        "suddenDeathCount": 0,
+        "editionsWithSuddenDeath": 0,
+        "closeMatches": 36,
+        "closeMatchRate": 0.9,
+        "comebackMatches": 0,
+        "comebackMatchRate": 0,
+        "all4FiredMatches": 0,
+        "all4KilledMatches": 0,
+        "championEntropy": 1.5332,
+        "distinctChampions": 4,
+        "topChampionRate": 0.6,
+        "wallTimeMs": 361038.2,
+        "simSpeedX": 5.1
+      },
+      "health": {
+        "totalTimeouts": 6747,
+        "totalErrors": 0,
+        "totalCircuitBreaks": 37,
+        "compileErrors": 0,
+        "zeroCrashVerified": false
+      },
+      "champions": [
+        {
+          "key": "doubao_seed_2_1_pro",
+          "label": "Doubao 2.1",
+          "count": 12,
+          "rate": 0.6
+        },
+        {
+          "key": "doubao_seed_evolving",
+          "label": "Doubao Evo",
+          "count": 4,
+          "rate": 0.2
+        },
+        {
+          "key": "doubao_seed_2_1_turbo",
+          "label": "Doubao Turbo",
+          "count": 3,
+          "rate": 0.15
+        }
+      ]
+    },
+    "S19": {
+      "slug": "F7_cup_v2",
+      "overview": {
+        "editions": 40,
+        "totalMatches": 327,
+        "totalRounds": 2885,
+        "totalFrames": 2001933,
+        "total1xSec": 33365.55,
+        "avgEditionMatches": 8.18,
+        "avgEditionRounds": 72.13,
+        "avgEdition1xSec": 834.14,
+        "stdEdition1xSec": 160.33,
+        "minEdition1xSec": 466.1,
+        "maxEdition1xSec": 1279.6,
+        "avgMatch1xSec": 102.04,
+        "avgMatchRounds": 8.82,
+        "avgRound1xSec": 11.57,
+        "overtimeMatches": 0,
+        "overtimeMatchRate": 0,
+        "totalOvertimeRounds": 0,
+        "editionsWithOvertime": 0,
+        "suddenDeathCount": 7,
+        "editionsWithSuddenDeath": 7,
+        "closeMatches": 45,
+        "closeMatchRate": 0.1376,
+        "comebackMatches": 32,
+        "comebackMatchRate": 0.0979,
+        "all4FiredMatches": 6,
+        "all4KilledMatches": 0,
+        "championEntropy": 0.469,
+        "distinctChampions": 2,
+        "topChampionRate": 0.9,
+        "wallTimeMs": 746114.2,
+        "simSpeedX": 44.7
+      },
+      "health": {
+        "totalTimeouts": 133,
+        "totalErrors": 0,
+        "totalCircuitBreaks": 0,
+        "compileErrors": 0,
+        "zeroCrashVerified": true
+      },
+      "champions": [
+        {
+          "key": "doubao_seed_2_1_turbo",
+          "label": "Doubao Turbo",
+          "count": 36,
+          "rate": 0.9
+        },
+        {
+          "key": "doubao_seed_evolving",
+          "label": "Doubao Evo",
+          "count": 4,
+          "rate": 0.1
+        }
+      ]
+    },
+    "S20": {
+      "slug": "F7_ironman",
+      "overview": {
+        "editions": 25,
+        "totalMatches": 100,
+        "totalRounds": 549,
+        "totalFrames": 320228,
+        "total1xSec": 5337.13,
+        "avgEditionMatches": 4,
+        "avgEditionRounds": 21.96,
+        "avgEdition1xSec": 213.48,
+        "stdEdition1xSec": 39.81,
+        "minEdition1xSec": 147.5,
+        "maxEdition1xSec": 306.68,
+        "avgMatch1xSec": 53.37,
+        "avgMatchRounds": 5.49,
+        "avgRound1xSec": 9.72,
+        "overtimeMatches": 28,
+        "overtimeMatchRate": 0.28,
+        "totalOvertimeRounds": 49,
+        "editionsWithOvertime": 18,
+        "suddenDeathCount": 0,
+        "editionsWithSuddenDeath": 0,
+        "closeMatches": 77,
+        "closeMatchRate": 0.77,
+        "comebackMatches": 2,
+        "comebackMatchRate": 0.02,
+        "all4FiredMatches": 0,
+        "all4KilledMatches": 0,
+        "championEntropy": 1.5694,
+        "distinctChampions": 4,
+        "topChampionRate": 0.52,
+        "wallTimeMs": 230150.6,
+        "simSpeedX": 23.2
+      },
+      "health": {
+        "totalTimeouts": 9730,
+        "totalErrors": 0,
+        "totalCircuitBreaks": 41,
+        "compileErrors": 0,
+        "zeroCrashVerified": false
+      },
+      "champions": [
+        {
+          "key": "doubao_seed_2_1_turbo",
+          "label": "Doubao Turbo",
+          "count": 13,
+          "rate": 0.52
+        },
+        {
+          "key": "doubao_seed_evolving",
+          "label": "Doubao Evo",
+          "count": 8,
+          "rate": 0.32
+        },
+        {
+          "key": "doubao_seed_2_1_pro",
+          "label": "Doubao 2.1",
+          "count": 3,
+          "rate": 0.12
+        }
+      ]
+    },
+    "S21": {
+      "slug": "F8_gauntlet_v2_std",
+      "overview": {
+        "editions": 40,
+        "totalMatches": 240,
+        "totalRounds": 1301,
+        "totalFrames": 908619,
+        "total1xSec": 15143.65,
+        "avgEditionMatches": 6,
+        "avgEditionRounds": 32.53,
+        "avgEdition1xSec": 378.59,
+        "stdEdition1xSec": 44.96,
+        "minEdition1xSec": 309.3,
+        "maxEdition1xSec": 527,
+        "avgMatch1xSec": 63.1,
+        "avgMatchRounds": 5.42,
+        "avgRound1xSec": 11.64,
+        "overtimeMatches": 63,
+        "overtimeMatchRate": 0.2625,
+        "totalOvertimeRounds": 101,
+        "editionsWithOvertime": 34,
+        "suddenDeathCount": 0,
+        "editionsWithSuddenDeath": 0,
+        "closeMatches": 158,
+        "closeMatchRate": 0.6583,
+        "comebackMatches": 8,
+        "comebackMatchRate": 0.0333,
+        "all4FiredMatches": 4,
+        "all4KilledMatches": 2,
+        "championEntropy": 0.5501,
+        "distinctChampions": 3,
+        "topChampionRate": 0.9,
+        "wallTimeMs": 234563.2,
+        "simSpeedX": 64.6
+      },
+      "health": {
+        "totalTimeouts": 1034,
+        "totalErrors": 0,
+        "totalCircuitBreaks": 0,
+        "compileErrors": 0,
+        "zeroCrashVerified": true
+      },
+      "champions": [
+        {
+          "key": "gpt_6_2_sol",
+          "label": "GPT Sol",
+          "count": 36,
+          "rate": 0.9
+        },
+        {
+          "key": "ds_flash",
+          "label": "DS Flash",
+          "count": 3,
+          "rate": 0.075
+        },
+        {
+          "key": "doubao_seed_2_1_turbo",
+          "label": "Doubao Turbo",
+          "count": 1,
+          "rate": 0.025
+        }
+      ]
+    },
+    "S22": {
+      "slug": "F8_gauntlet_v2_hell",
+      "overview": {
+        "editions": 40,
+        "totalMatches": 240,
+        "totalRounds": 1325,
+        "totalFrames": 1068731,
+        "total1xSec": 17812.18,
+        "avgEditionMatches": 6,
+        "avgEditionRounds": 33.13,
+        "avgEdition1xSec": 445.3,
+        "stdEdition1xSec": 59.21,
+        "minEdition1xSec": 343.12,
+        "maxEdition1xSec": 616.98,
+        "avgMatch1xSec": 74.22,
+        "avgMatchRounds": 5.52,
+        "avgRound1xSec": 13.44,
+        "overtimeMatches": 68,
+        "overtimeMatchRate": 0.2833,
+        "totalOvertimeRounds": 125,
+        "editionsWithOvertime": 34,
+        "suddenDeathCount": 0,
+        "editionsWithSuddenDeath": 0,
+        "closeMatches": 183,
+        "closeMatchRate": 0.7625,
+        "comebackMatches": 4,
+        "comebackMatchRate": 0.0167,
+        "all4FiredMatches": 13,
+        "all4KilledMatches": 2,
+        "championEntropy": 1.2288,
+        "distinctChampions": 3,
+        "topChampionRate": 0.525,
+        "wallTimeMs": 326406.3,
+        "simSpeedX": 54.6
+      },
+      "health": {
+        "totalTimeouts": 1556,
+        "totalErrors": 0,
+        "totalCircuitBreaks": 0,
+        "compileErrors": 0,
+        "zeroCrashVerified": true
+      },
+      "champions": [
+        {
+          "key": "gpt_6_2_sol",
+          "label": "GPT Sol",
+          "count": 21,
+          "rate": 0.525
+        },
+        {
+          "key": "gemini_4_neon",
+          "label": "Gemini Neon",
+          "count": 17,
+          "rate": 0.425
+        },
+        {
+          "key": "ds_flash",
+          "label": "DS Flash",
+          "count": 2,
+          "rate": 0.05
+        }
+      ]
+    },
+    "S23": {
+      "slug": "F6_map_40px",
+      "overview": {
+        "editions": 40,
+        "totalMatches": 80,
+        "totalRounds": 447,
+        "totalFrames": 557497,
+        "total1xSec": 9291.62,
+        "avgEditionMatches": 2,
+        "avgEditionRounds": 11.18,
+        "avgEdition1xSec": 232.29,
+        "stdEdition1xSec": 49.57,
+        "minEdition1xSec": 147.25,
+        "maxEdition1xSec": 359.52,
+        "avgMatch1xSec": 116.14,
+        "avgMatchRounds": 5.59,
+        "avgRound1xSec": 20.79,
+        "overtimeMatches": 26,
+        "overtimeMatchRate": 0.325,
+        "totalOvertimeRounds": 47,
+        "editionsWithOvertime": 24,
+        "suddenDeathCount": 0,
+        "editionsWithSuddenDeath": 0,
+        "closeMatches": 61,
+        "closeMatchRate": 0.7625,
+        "comebackMatches": 1,
+        "comebackMatchRate": 0.0125,
+        "all4FiredMatches": 6,
+        "all4KilledMatches": 0,
+        "championEntropy": 1.4492,
+        "distinctChampions": 3,
+        "topChampionRate": 0.525,
+        "wallTimeMs": 562843.4,
+        "simSpeedX": 16.5
+      },
+      "health": {
+        "totalTimeouts": 0,
+        "totalErrors": 0,
+        "totalCircuitBreaks": 0,
+        "compileErrors": 0,
+        "zeroCrashVerified": true
+      },
+      "champions": [
+        {
+          "key": "gpt_6_2_astra",
+          "label": "GPT Astra",
+          "count": 21,
+          "rate": 0.525
+        },
+        {
+          "key": "gemini_4_neon",
+          "label": "Gemini Neon",
+          "count": 12,
+          "rate": 0.3
+        },
+        {
+          "key": "gpt_6_2_sol",
+          "label": "GPT Sol",
+          "count": 7,
+          "rate": 0.175
+        }
+      ]
+    },
+    "S24": {
+      "slug": "F6_map_random",
+      "overview": {
+        "editions": 40,
+        "totalMatches": 80,
+        "totalRounds": 446,
+        "totalFrames": 428680,
+        "total1xSec": 7144.67,
+        "avgEditionMatches": 2,
+        "avgEditionRounds": 11.15,
+        "avgEdition1xSec": 178.62,
+        "stdEdition1xSec": 34.1,
+        "minEdition1xSec": 121.5,
+        "maxEdition1xSec": 271.3,
+        "avgMatch1xSec": 89.31,
+        "avgMatchRounds": 5.58,
+        "avgRound1xSec": 16.02,
+        "overtimeMatches": 22,
+        "overtimeMatchRate": 0.275,
+        "totalOvertimeRounds": 46,
+        "editionsWithOvertime": 19,
+        "suddenDeathCount": 0,
+        "editionsWithSuddenDeath": 0,
+        "closeMatches": 57,
+        "closeMatchRate": 0.7125,
+        "comebackMatches": 1,
+        "comebackMatchRate": 0.0125,
+        "all4FiredMatches": 19,
+        "all4KilledMatches": 9,
+        "championEntropy": 1.5756,
+        "distinctChampions": 4,
+        "topChampionRate": 0.525,
+        "wallTimeMs": 409740.9,
+        "simSpeedX": 17.4
+      },
+      "health": {
+        "totalTimeouts": 0,
+        "totalErrors": 0,
+        "totalCircuitBreaks": 0,
+        "compileErrors": 0,
+        "zeroCrashVerified": true
+      },
+      "champions": [
+        {
+          "key": "gemini_4_neon",
+          "label": "Gemini Neon",
+          "count": 21,
+          "rate": 0.525
+        },
+        {
+          "key": "gpt_6_2_sol",
+          "label": "GPT Sol",
+          "count": 13,
+          "rate": 0.325
+        },
+        {
+          "key": "ds_flash",
+          "label": "DS Flash",
+          "count": 3,
+          "rate": 0.075
+        }
+      ]
+    },
+    "S25": {
+      "slug": "F6_pool_laser",
+      "overview": {
+        "editions": 30,
+        "totalMatches": 60,
+        "totalRounds": 321,
+        "totalFrames": 275230,
+        "total1xSec": 4587.17,
+        "avgEditionMatches": 2,
+        "avgEditionRounds": 10.7,
+        "avgEdition1xSec": 152.91,
+        "stdEdition1xSec": 20.41,
+        "minEdition1xSec": 124.65,
+        "maxEdition1xSec": 199.37,
+        "avgMatch1xSec": 76.45,
+        "avgMatchRounds": 5.35,
+        "avgRound1xSec": 14.29,
+        "overtimeMatches": 13,
+        "overtimeMatchRate": 0.2167,
+        "totalOvertimeRounds": 21,
+        "editionsWithOvertime": 10,
+        "suddenDeathCount": 0,
+        "editionsWithSuddenDeath": 0,
+        "closeMatches": 47,
+        "closeMatchRate": 0.7833,
+        "comebackMatches": 1,
+        "comebackMatchRate": 0.0167,
+        "all4FiredMatches": 0,
+        "all4KilledMatches": 0,
+        "championEntropy": 1.6155,
+        "distinctChampions": 4,
+        "topChampionRate": 0.5,
+        "wallTimeMs": 280801.2,
+        "simSpeedX": 16.3
+      },
+      "health": {
+        "totalTimeouts": 0,
+        "totalErrors": 0,
+        "totalCircuitBreaks": 0,
+        "compileErrors": 0,
+        "zeroCrashVerified": true
+      },
+      "champions": [
+        {
+          "key": "gemini_4_neon",
+          "label": "Gemini Neon",
+          "count": 15,
+          "rate": 0.5
+        },
+        {
+          "key": "gpt_6_2_sol",
+          "label": "GPT Sol",
+          "count": 9,
+          "rate": 0.3
+        },
+        {
+          "key": "gpt_6_2_astra",
+          "label": "GPT Astra",
+          "count": 5,
+          "rate": 0.1667
+        }
+      ]
+    },
+    "S26": {
+      "slug": "F6_pool_frag",
+      "overview": {
+        "editions": 30,
+        "totalMatches": 60,
+        "totalRounds": 344,
+        "totalFrames": 327371,
+        "total1xSec": 5456.18,
+        "avgEditionMatches": 2,
+        "avgEditionRounds": 11.47,
+        "avgEdition1xSec": 181.87,
+        "stdEdition1xSec": 25.57,
+        "minEdition1xSec": 141.45,
+        "maxEdition1xSec": 225.37,
+        "avgMatch1xSec": 90.94,
+        "avgMatchRounds": 5.73,
+        "avgRound1xSec": 15.86,
+        "overtimeMatches": 23,
+        "overtimeMatchRate": 0.3833,
+        "totalOvertimeRounds": 44,
+        "editionsWithOvertime": 21,
+        "suddenDeathCount": 0,
+        "editionsWithSuddenDeath": 0,
+        "closeMatches": 46,
+        "closeMatchRate": 0.7667,
+        "comebackMatches": 1,
+        "comebackMatchRate": 0.0167,
+        "all4FiredMatches": 0,
+        "all4KilledMatches": 0,
+        "championEntropy": 0.9968,
+        "distinctChampions": 2,
+        "topChampionRate": 0.5333,
+        "wallTimeMs": 330838.2,
+        "simSpeedX": 16.5
+      },
+      "health": {
+        "totalTimeouts": 0,
+        "totalErrors": 0,
+        "totalCircuitBreaks": 0,
+        "compileErrors": 0,
+        "zeroCrashVerified": true
+      },
+      "champions": [
+        {
+          "key": "gemini_4_neon",
+          "label": "Gemini Neon",
+          "count": 16,
+          "rate": 0.5333
+        },
+        {
+          "key": "gpt_6_2_sol",
+          "label": "GPT Sol",
+          "count": 14,
+          "rate": 0.4667
+        }
+      ]
+    },
+    "S27": {
+      "slug": "F6_pool_homing",
+      "overview": {
+        "editions": 30,
+        "totalMatches": 60,
+        "totalRounds": 347,
+        "totalFrames": 307318,
+        "total1xSec": 5121.97,
+        "avgEditionMatches": 2,
+        "avgEditionRounds": 11.57,
+        "avgEdition1xSec": 170.73,
+        "stdEdition1xSec": 27.42,
+        "minEdition1xSec": 117.08,
+        "maxEdition1xSec": 225.75,
+        "avgMatch1xSec": 85.37,
+        "avgMatchRounds": 5.78,
+        "avgRound1xSec": 14.76,
+        "overtimeMatches": 23,
+        "overtimeMatchRate": 0.3833,
+        "totalOvertimeRounds": 47,
+        "editionsWithOvertime": 18,
+        "suddenDeathCount": 0,
+        "editionsWithSuddenDeath": 0,
+        "closeMatches": 50,
+        "closeMatchRate": 0.8333,
+        "comebackMatches": 5,
+        "comebackMatchRate": 0.0833,
+        "all4FiredMatches": 0,
+        "all4KilledMatches": 0,
+        "championEntropy": 1.053,
+        "distinctChampions": 3,
+        "topChampionRate": 0.7333,
+        "wallTimeMs": 305729.6,
+        "simSpeedX": 16.8
+      },
+      "health": {
+        "totalTimeouts": 0,
+        "totalErrors": 0,
+        "totalCircuitBreaks": 0,
+        "compileErrors": 0,
+        "zeroCrashVerified": true
+      },
+      "champions": [
+        {
+          "key": "gemini_4_neon",
+          "label": "Gemini Neon",
+          "count": 22,
+          "rate": 0.7333
+        },
+        {
+          "key": "gpt_6_2_sol",
+          "label": "GPT Sol",
+          "count": 6,
+          "rate": 0.2
+        },
+        {
+          "key": "gpt_6_2_astra",
+          "label": "GPT Astra",
+          "count": 2,
+          "rate": 0.0667
+        }
+      ]
+    },
+    "S28": {
+      "slug": "F6_pool_shield",
+      "overview": {
+        "editions": 30,
+        "totalMatches": 60,
+        "totalRounds": 318,
+        "totalFrames": 315357,
+        "total1xSec": 5255.95,
+        "avgEditionMatches": 2,
+        "avgEditionRounds": 10.6,
+        "avgEdition1xSec": 175.2,
+        "stdEdition1xSec": 23.99,
+        "minEdition1xSec": 125.2,
+        "maxEdition1xSec": 237.23,
+        "avgMatch1xSec": 87.6,
+        "avgMatchRounds": 5.3,
+        "avgRound1xSec": 16.53,
+        "overtimeMatches": 14,
+        "overtimeMatchRate": 0.2333,
+        "totalOvertimeRounds": 18,
+        "editionsWithOvertime": 14,
+        "suddenDeathCount": 0,
+        "editionsWithSuddenDeath": 0,
+        "closeMatches": 32,
+        "closeMatchRate": 0.5333,
+        "comebackMatches": 2,
+        "comebackMatchRate": 0.0333,
+        "all4FiredMatches": 15,
+        "all4KilledMatches": 3,
+        "championEntropy": 1.258,
+        "distinctChampions": 3,
+        "topChampionRate": 0.6333,
+        "wallTimeMs": 313665.7,
+        "simSpeedX": 16.8
+      },
+      "health": {
+        "totalTimeouts": 0,
+        "totalErrors": 0,
+        "totalCircuitBreaks": 0,
+        "compileErrors": 0,
+        "zeroCrashVerified": true
+      },
+      "champions": [
+        {
+          "key": "gemini_4_neon",
+          "label": "Gemini Neon",
+          "count": 19,
+          "rate": 0.6333
+        },
+        {
+          "key": "gpt_6_2_sol",
+          "label": "GPT Sol",
+          "count": 8,
+          "rate": 0.2667
+        },
+        {
+          "key": "gpt_6_2_astra",
+          "label": "GPT Astra",
+          "count": 3,
+          "rate": 0.1
+        }
+      ]
+    }
+  }
+}

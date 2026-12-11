@@ -1,0 +1,18 @@
+# 全局中性默认 AI 设置（不绑定任何特定人设，方便后期按席位热替换）
+default_scripted_strategy: "greedy_shanten"
+default_llm_profile: "mock_demo"
+default_prompt_mode: "none"
+default_decision_preset_id: null
+default_context_mode: "structured_context"
+default_chat_enabled: false
+default_ignore_table_chat: false
+default_persona_id: null
+default_speech_bank_id: "default"
+default_chat_cooldown_turns: 2
+default_chat_max_chars: 45
+default_human_name: "master"
+default_ai_names:
+  - "AI-1"
+  - "AI-2"
+  - "AI-3"
+  - "AI-4"

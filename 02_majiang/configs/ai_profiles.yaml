@@ -1,0 +1,30 @@
+# AI 预设配置：区分「提前编写策略 (scripted_ai)」与「实时大模型决策 (realtime_llm)」
+scripted_strategies:
+  random_valid:
+    class: "RandomValidStrategy"
+    description: "随机合法动作（压测与基线）"
+  greedy_shanten:
+    class: "GreedyShantenStrategy"
+    description: "基于向听数与有效进张（牌效）最小化的启发式策略"
+  balanced_defensive:
+    class: "BalancedDefensiveStrategy"
+    description: "兼顾牌效进攻与牌河安全牌防守的平衡策略"
+
+llm_profiles:
+  default_fast:
+    provider: "openai_compatible"
+    model: "${LLM_MODEL_FAST:-gpt-4o-mini}"
+    base_url: "${LLM_BASE_URL:-https://api.openai.com/v1}"
+    api_key_env: "LLM_API_KEY"
+    temperature: 0.3
+    timeout_seconds: 15
+    fallback_strategy: "greedy_shanten"
+
+  default_reasoning:
+    provider: "openai_compatible"
+    model: "${LLM_MODEL_STRONG:-gpt-4o}"
+    base_url: "${LLM_BASE_URL:-https://api.openai.com/v1}"
+    api_key_env: "LLM_API_KEY"
+    temperature: 0.4
+    timeout_seconds: 25
+    fallback_strategy: "balanced_defensive"

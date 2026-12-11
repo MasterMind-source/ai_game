@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+*.egg-info/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Local secrets & runtime artifacts
+.env
+.env.local
+*.env
+!.env.example
+configs/app.yaml
+configs/llm_secrets.local.yaml
+configs/*.local.yaml
+data/replays/*.jsonl
+data/replays/*.json
+data/reports/*.json
+data/reports/*.csv
+data/reports/*.md
+data/arena/*/replaced_buggy/
+data/arena/*/reports/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/

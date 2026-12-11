@@ -1,0 +1,190 @@
+{
+  "runs": [
+    {
+      "started_at": "2026-12-02T09:15:46.417776+00:00",
+      "models": {
+        "kimi_k3": {
+          "slot": "kimi_k3",
+          "model": "kimi-k3",
+          "env": "zc_china",
+          "checked_at": "2026-12-02T09:15:46.417786+00:00",
+          "max_tokens": 64,
+          "prompt": "Output one line: print(1)",
+          "checks": [
+            {
+              "extra_body": {
+                "thinking": {
+                  "type": "disabled"
+                }
+              },
+              "http_status": 200,
+              "ttft_ms": 3527.1,
+              "received_chars": 8,
+              "reasoning_chars": 49,
+              "first_event_ms": 3374.3,
+              "finish_reason": "stop",
+              "complete_end_marker": true,
+              "transport_events": {
+                "connection.connect_tcp.started": 47.2,
+                "connection.connect_tcp.complete": 924.7,
+                "connection.start_tls.started": 924.7,
+                "connection.start_tls.complete": 1163.1
+              },
+              "timeout": 120.0,
+              "connect_timeout": 60.0,
+              "read_timeout": 60.0,
+              "headers_ms": 3374.3,
+              "terminal_marker_received": true,
+              "generation_ms": 3527.5,
+              "env": "zc_china",
+              "protocol": "openai-chat",
+              "model": "kimi-k3",
+              "status": "PASS",
+              "has_content": true
+            },
+            {
+              "extra_body": {
+                "enable_thinking": false
+              },
+              "http_status": 200,
+              "ttft_ms": 4265.5,
+              "received_chars": 8,
+              "reasoning_chars": 55,
+              "first_event_ms": 3684.8,
+              "finish_reason": "stop",
+              "complete_end_marker": true,
+              "transport_events": {
+                "connection.connect_tcp.started": 3.6,
+                "connection.connect_tcp.complete": 224.7,
+                "connection.start_tls.started": 224.7,
+                "connection.start_tls.complete": 752.3
+              },
+              "timeout": 120.0,
+              "connect_timeout": 60.0,
+              "read_timeout": 60.0,
+              "headers_ms": 3684.7,
+              "terminal_marker_received": true,
+              "generation_ms": 4266.0,
+              "env": "zc_china",
+              "protocol": "openai-chat",
+              "model": "kimi-k3",
+              "status": "PASS",
+              "has_content": true
+            },
+            {
+              "extra_body": {
+                "reasoning_effort": "none"
+              },
+              "http_status": 200,
+              "ttft_ms": 2221.5,
+              "received_chars": 8,
+              "reasoning_chars": 66,
+              "first_event_ms": 1897.8,
+              "finish_reason": "stop",
+              "complete_end_marker": true,
+              "transport_events": {
+                "connection.connect_tcp.started": 3.4,
+                "connection.connect_tcp.complete": 222.7,
+                "connection.start_tls.started": 222.7,
+                "connection.start_tls.complete": 445.5
+              },
+              "timeout": 120.0,
+              "connect_timeout": 60.0,
+              "read_timeout": 60.0,
+              "headers_ms": 1897.7,
+              "terminal_marker_received": true,
+              "generation_ms": 2222.7,
+              "env": "zc_china",
+              "protocol": "openai-chat",
+              "model": "kimi-k3",
+              "status": "PASS",
+              "has_content": true
+            },
+            {
+              "extra_body": {
+                "reasoning_effort": "low"
+              },
+              "http_status": 200,
+              "ttft_ms": 3048.4,
+              "received_chars": 8,
+              "reasoning_chars": 85,
+              "first_event_ms": 2936.7,
+              "finish_reason": "stop",
+              "complete_end_marker": true,
+              "transport_events": {
+                "connection.connect_tcp.started": 6.8,
+                "connection.connect_tcp.complete": 219.0,
+                "connection.start_tls.started": 219.0,
+                "connection.start_tls.complete": 445.1
+              },
+              "timeout": 120.0,
+              "connect_timeout": 60.0,
+              "read_timeout": 60.0,
+              "headers_ms": 2936.7,
+              "terminal_marker_received": true,
+              "generation_ms": 3048.7,
+              "env": "zc_china",
+              "protocol": "openai-chat",
+              "model": "kimi-k3",
+              "status": "PASS",
+              "has_content": true
+            }
+          ],
+          "confirmed_disabled": false,
+          "full_attempt_limit": 1,
+          "selected_extra_body": {
+            "thinking": {
+              "type": "disabled"
+            }
+          },
+          "thinking_mode": "disabled_unverified"
+        },
+        "qwen_3_8_max": {
+          "slot": "qwen_3_8_max",
+          "model": "qwen3.8-max",
+          "env": "zc_china",
+          "checked_at": "2026-12-02T09:15:59.498881+00:00",
+          "max_tokens": 64,
+          "prompt": "Output one line: print(1)",
+          "checks": [
+            {
+              "extra_body": {
+                "enable_thinking": false
+              },
+              "http_status": 200,
+              "ttft_ms": 3098.4,
+              "received_chars": 8,
+              "reasoning_chars": 0,
+              "first_event_ms": 3035.5,
+              "finish_reason": "stop",
+              "complete_end_marker": true,
+              "transport_events": {
+                "connection.connect_tcp.started": 3.4,
+                "connection.connect_tcp.complete": 212.0,
+                "connection.start_tls.started": 212.0,
+                "connection.start_tls.complete": 437.5
+              },
+              "timeout": 120.0,
+              "connect_timeout": 60.0,
+              "read_timeout": 60.0,
+              "headers_ms": 3035.5,
+              "terminal_marker_received": true,
+              "generation_ms": 3971.8,
+              "env": "zc_china",
+              "protocol": "openai-chat",
+              "model": "qwen3.8-max",
+              "status": "PASS",
+              "has_content": true
+            }
+          ],
+          "confirmed_disabled": true,
+          "full_attempt_limit": 2,
+          "selected_extra_body": {
+            "enable_thinking": false
+          },
+          "thinking_mode": "disabled_verified_by_probe"
+        }
+      }
+    }
+  ]
+}

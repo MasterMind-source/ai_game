@@ -1,0 +1,60 @@
+rule_id: sichuan_blood
+display_name: "四川血战到底（108张万条筒）"
+description: "108张纯万条筒，支持换三张、定缺、刮风下雨、呼叫转移、血战到底与全项细粒度装配。"
+tile_set: tiles_108_suits
+setup_phases:
+  - swap_three
+  - ding_que
+action_rules: sichuan_peng_gang_only
+win_validator: sichuan_missing_suit_validator
+scoring: sichuan_blood_scoring
+round_flow: blood_battle_until_one_left
+options:
+  # 一、开局装配
+  enable_swap_three: true
+  swap_three_mode: "same_suit"            # same_suit | any_suit
+  swap_three_direction: "random"          # random | clockwise | counterclockwise | opposite
+  enable_ding_que: true
+  must_discard_missing_first: true
+
+  # 二、行牌响应（四川麻将禁吃）
+  allow_multi_hu: true
+  enable_pass_hu_lock: true
+  pass_hu_lock_scope: "same_turn"         # same_turn | same_tile
+  allow_rob_gang: true
+  gang_requires_non_missing: true
+
+  # 三、胡牌与番型
+  base_score: 1
+  initial_points: 100
+  max_fan: 16                             # 0=不封顶；常见 8/16/32/64
+  allow_dragon_seven_pairs: true
+  zimo_rule: "add_fan"                    # add_fan | add_base | none
+  gang_shang_hua_rule: "as_zimo"          # as_zimo | as_dianpao
+  call_transfer: true
+  fan_rules:
+    seven_pairs: { enabled: true, fan: 2 }
+    qing_yi_se: { enabled: true, fan: 2 }
+    dui_dui_hu: { enabled: true, fan: 1 }
+    dai_yao_jiu: { enabled: true, fan: 2 }
+    jiang_dui: { enabled: true, fan: 3 }
+    jin_gou_diao: { enabled: true, fan: 1 }
+    men_qing: { enabled: false, fan: 1 }
+    zhong_zhang: { enabled: false, fan: 1 }
+    gen: { enabled: true, fan: 1 }
+    tian_di_hu: { enabled: true, fan: 3 }
+    haidi: { enabled: true, fan: 1 }
+
+  # 四、刮风下雨（即时杠钱）
+  enable_gang_scoring: true
+  dian_gang_points: 2
+  gua_feng_points: 1
+  xia_yu_points: 2
+  gua_feng_immediate_only: false
+
+  # 五、血战与流局结算
+  blood_battle_mode: "until_one_left"     # until_one_left | single_win
+  check_flower_pig: true
+  flower_pig_multiplier: 0                # 0=跟随封顶倍数（不封顶时回退16倍）
+  check_ting: true
+  enable_tui_shui: true

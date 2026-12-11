@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: "Noto Serif SC", "Songti SC", "STSong", "PingFang SC", "Microsoft YaHei", system-ui, serif;
+    margin: 0;
+  }
+}
+
+/* Warm Xuan-Paper & Rosewood Chess Hall backdrop */
+.hall-backdrop-paper {
+  background:
+    radial-gradient(circle at 50% 18%, rgba(212, 168, 83, 0.14) 0%, rgba(246, 239, 226, 0.45) 52%, rgba(232, 219, 197, 0.9) 100%),
+    linear-gradient(180deg, #faf6ed 0%, #f1e6d2 58%, #e8d9be 100%);
+  color: #261b12;
+}
+
+/* Obsidian Lacquer & Gilt Broadcast Arena backdrop */
+.hall-backdrop-obsidian {
+  background:
+    radial-gradient(circle at 50% 20%, rgba(180, 128, 48, 0.12) 0%, rgba(22, 16, 12, 0.85) 55%, #0e0a07 100%),
+    linear-gradient(180deg, #17110d 0%, #110c09 60%, #0b0806 100%);
+  color: #f3ead8;
+}
+
+/* Rosewood / Walnut outer chess board frame */
+.chess-wood-frame-paper {
+  background: linear-gradient(145deg, #986238 0%, #744522 50%, #583217 100%);
+  box-shadow:
+    0 20px 44px rgba(56, 33, 14, 0.3),
+    0 4px 14px rgba(56, 33, 14, 0.18),
+    inset 0 1px 0 rgba(255, 231, 184, 0.45),
+    inset 0 -2px 5px rgba(34, 18, 7, 0.55);
+}
+
+.chess-wood-frame-obsidian {
+  background: linear-gradient(145deg, #3a2618 0%, #24170f 55%, #160e09 100%);
+  box-shadow:
+    0 24px 56px rgba(0, 0, 0, 0.65),
+    0 0 0 1px rgba(212, 168, 83, 0.38),
+    inset 0 1px 0 rgba(235, 198, 122, 0.35),
+    inset 0 -2px 6px rgba(0, 0, 0, 0.7);
+}
+
+/* Crisp antique-gold Chinese plaque */
+.gilt-plaque-paper {
+  background: linear-gradient(180deg, rgba(255, 253, 248, 0.96) 0%, rgba(248, 240, 224, 0.98) 100%);
+  border: 1px solid rgba(186, 142, 66, 0.48);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.72),
+    0 8px 22px rgba(72, 48, 20, 0.09);
+}
+
+.gilt-plaque-obsidian {
+  background: linear-gradient(180deg, rgba(31, 23, 17, 0.94) 0%, rgba(21, 15, 11, 0.96) 100%);
+  border: 1px solid rgba(212, 168, 83, 0.34);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 224, 164, 0.06),
+    0 12px 30px rgba(0, 0, 0, 0.48);
+}
+
+/* Vermilion cinnabar seal primary button */
+.seal-button {
+  background: linear-gradient(180deg, #cf2a2a 0%, #a51818 100%);
+  border: 1px solid #e4ba67;
+  color: #fffaf0;
+  box-shadow:
+    0 6px 18px rgba(165, 24, 24, 0.32),
+    inset 0 1px 0 rgba(255, 238, 204, 0.42);
+}
+
+.seal-button:hover {
+  background: linear-gradient(180deg, #dc3333 0%, #b51d1d 100%);
+}
+
+.seal-button:disabled {
+  opacity: 0.52;
+  cursor: not-allowed;
+}
+
+/* Custom thin scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(186, 142, 66, 0.35);
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(186, 142, 66, 0.6);
+}

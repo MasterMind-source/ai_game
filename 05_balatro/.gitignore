@@ -1,0 +1,9 @@
+/sample/
+/src/
+/build/
+/toolchains/
+/analysis/logs/
+/patches/files/
+/data/*
+!/data/profile.template/
+!/data/profile.template.sha256

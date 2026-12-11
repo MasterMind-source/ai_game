@@ -1,0 +1,5508 @@
+{
+  "episode": "ep02_four_families_classic",
+  "seed": "20261202",
+  "theme": "dark",
+  "ruleset": "classic",
+  "targetFirstTo": 5,
+  "roundsPerStage": 1,
+  "videoPath": "/home/master/data/workspace/develop/ai_game/01_tank/episodes/ep02_four_families_classic/raw/ep02_four_families_classic_1080p.mp4",
+  "durationSec": 899.56,
+  "durationFormatted": "15:00",
+  "stages": [
+    {
+      "stageNumber": 1,
+      "stageId": "group_gpt",
+      "title": "🟢 GPT 家族内战",
+      "players": [
+        "GPT Astra",
+        "GPT Sol",
+        "GPT Terra"
+      ],
+      "startSec": 5.65,
+      "startMMSS": "00:06",
+      "endSec": 56.31,
+      "endMMSS": "00:56",
+      "bracketOpenSec": 58.34,
+      "bracketOpenMMSS": "00:58",
+      "bracketCloseSec": 62.9,
+      "bracketCloseMMSS": "01:03",
+      "bannerText": "🏆 GPT Sol 赢得比赛 · 本阶段完赛！晋级名单已自动生成 · 点击「▶ 下一轮」进入下一阶段",
+      "summary": {
+        "seed": 20261202,
+        "env": {
+          "cell": 80,
+          "baseCell": 40,
+          "wide": true,
+          "tankR": 9,
+          "bspd": 3.4,
+          "vmax": 2.4,
+          "acc": 0.22,
+          "fric": 0.9,
+          "turn": 0.055,
+          "bmax": 5,
+          "fcool": 10,
+          "blife": 600,
+          "selfSafe": 20,
+          "aiEvery": 4,
+          "powerupsEnabled": false,
+          "powerups": {
+            "enabled": false,
+            "pool": [
+              "laser",
+              "frag",
+              "homing",
+              "shotgun"
+            ],
+            "pickupR": 11,
+            "firstSpawnFrame": 180,
+            "spawnInterval": 360,
+            "maxOnField": 3,
+            "pickupLife": 900,
+            "laserMaxBounces": 4,
+            "laserMaxRange": 900,
+            "laserHitDist": 11,
+            "laserVisualFrames": 14,
+            "fragSpeed": 3,
+            "fragLife": 240,
+            "fragR": 4,
+            "fragDetonateMinAge": 8,
+            "shrapnelCount": 8,
+            "shrapnelSpeed": 4.6,
+            "shrapnelLife": 90,
+            "shrapnelR": 2.5,
+            "homingSpeed": 2.9,
+            "homingLife": 480,
+            "homingR": 3.5,
+            "homingArmAge": 36,
+            "homingTurn": 0.085,
+            "homingRepathEvery": 4,
+            "shotgunCount": 5,
+            "shotgunSpread": [
+              -0.24,
+              -0.12,
+              0,
+              0.12,
+              0.24
+            ],
+            "shotgunSpeed": 4.2,
+            "shotgunInheritVel": 0.25,
+            "shotgunLife": 135,
+            "shotgunR": 2.5,
+            "shotgunSelfSafe": 16,
+            "shotgunCooldown": 16,
+            "shieldDuration": 600,
+            "shieldBreakInvuln": 18
+          }
+        },
+        "powerups": {
+          "enabled": false,
+          "pool": [
+            "laser",
+            "frag",
+            "homing",
+            "shotgun"
+          ],
+          "pickupR": 11,
+          "firstSpawnFrame": 180,
+          "spawnInterval": 360,
+          "maxOnField": 3,
+          "pickupLife": 900,
+          "laserMaxBounces": 4,
+          "laserMaxRange": 900,
+          "laserHitDist": 11,
+          "laserVisualFrames": 14,
+          "fragSpeed": 3,
+          "fragLife": 240,
+          "fragR": 4,
+          "fragDetonateMinAge": 8,
+          "shrapnelCount": 8,
+          "shrapnelSpeed": 4.6,
+          "shrapnelLife": 90,
+          "shrapnelR": 2.5,
+          "homingSpeed": 2.9,
+          "homingLife": 480,
+          "homingR": 3.5,
+          "homingArmAge": 36,
+          "homingTurn": 0.085,
+          "homingRepathEvery": 4,
+          "shotgunCount": 5,
+          "shotgunSpread": [
+            -0.24,
+            -0.12,
+            0,
+            0.12,
+            0.24
+          ],
+          "shotgunSpeed": 4.2,
+          "shotgunInheritVel": 0.25,
+          "shotgunLife": 135,
+          "shotgunR": 2.5,
+          "shotgunSelfSafe": 16,
+          "shotgunCooldown": 16,
+          "shieldDuration": 600,
+          "shieldBreakInvuln": 18
+        },
+        "arena": {
+          "width": 720,
+          "height": 480,
+          "wallThick": 4
+        },
+        "firstTo": 5,
+        "endMode": "first_to",
+        "targetValue": 5,
+        "roundScoring": "survival",
+        "overtimeRounds": 0,
+        "isOvertime": false,
+        "maxRoundFrames": 2700,
+        "roundsPlayed": 6,
+        "totalFrames": 2002,
+        "matchOver": true,
+        "winnerId": "p2",
+        "winnerName": "gpt_6_2_sol_4p",
+        "players": [
+          {
+            "id": "p1",
+            "name": "gpt_6_2_astra_4p",
+            "color": "#10b981",
+            "score": 0,
+            "wonMatch": false,
+            "stats": {
+              "roundsPlayed": 6,
+              "roundsWon": 0,
+              "roundsDrawn": 1,
+              "kills": 0,
+              "bankShotKills": 0,
+              "deaths": 6,
+              "suicides": 0,
+              "shotsFired": 12,
+              "hitsEnemy": 0,
+              "hitsSelf": 0,
+              "shotsExpired": 0,
+              "distanceMoved": 2146.0573621751996,
+              "aliveFrames": 1488,
+              "emptyAmmoFrames": 66,
+              "pickupsCollected": 0,
+              "pickupsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0,
+                "shield": 0
+              },
+              "weaponShotsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponKillsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponSuicidesByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "shieldBlocks": 0,
+              "hitRate": 0,
+              "emptyShotRatio": 1,
+              "emptyAmmoFrameRatio": 0.04435483870967742,
+              "suicideRate": 0
+            },
+            "sandbox": {
+              "calls": 374,
+              "totalTimeMs": 152.00000001303852,
+              "maxTimeMs": 4.099999999627471,
+              "minTimeMs": 0,
+              "timeoutCount": 0,
+              "roundTimeoutCount": 0,
+              "consecutiveTimeouts": 0,
+              "errorCount": 0,
+              "roundErrorCount": 0,
+              "skippedCalls": 0,
+              "tripped": false,
+              "tripReason": null,
+              "lastError": null,
+              "compileError": null,
+              "avgTimeMs": 0.4064171123343276
+            }
+          },
+          {
+            "id": "p2",
+            "name": "gpt_6_2_sol_4p",
+            "color": "#9333ea",
+            "score": 5,
+            "wonMatch": true,
+            "stats": {
+              "roundsPlayed": 6,
+              "roundsWon": 5,
+              "roundsDrawn": 1,
+              "kills": 6,
+              "bankShotKills": 1,
+              "deaths": 1,
+              "suicides": 0,
+              "shotsFired": 14,
+              "hitsEnemy": 6,
+              "hitsSelf": 0,
+              "shotsExpired": 0,
+              "distanceMoved": 2550.466186717683,
+              "aliveFrames": 2002,
+              "emptyAmmoFrames": 0,
+              "pickupsCollected": 0,
+              "pickupsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0,
+                "shield": 0
+              },
+              "weaponShotsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponKillsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponSuicidesByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "shieldBlocks": 0,
+              "hitRate": 0.42857142857142855,
+              "emptyShotRatio": 0.5714285714285714,
+              "emptyAmmoFrameRatio": 0,
+              "suicideRate": 0
+            },
+            "sandbox": {
+              "calls": 503,
+              "totalTimeMs": 343.9999999925494,
+              "maxTimeMs": 7.800000000745058,
+              "minTimeMs": 0,
+              "timeoutCount": 0,
+              "roundTimeoutCount": 0,
+              "consecutiveTimeouts": 0,
+              "errorCount": 0,
+              "roundErrorCount": 0,
+              "skippedCalls": 0,
+              "tripped": false,
+              "tripReason": null,
+              "lastError": null,
+              "compileError": null,
+              "avgTimeMs": 0.6838966202635177
+            }
+          },
+          {
+            "id": "p3",
+            "name": "gpt_6_1_terra_4p",
+            "color": "#f97316",
+            "score": 0,
+            "wonMatch": false,
+            "stats": {
+              "roundsPlayed": 6,
+              "roundsWon": 0,
+              "roundsDrawn": 1,
+              "kills": 1,
+              "bankShotKills": 1,
+              "deaths": 6,
+              "suicides": 6,
+              "shotsFired": 28,
+              "hitsEnemy": 1,
+              "hitsSelf": 6,
+              "shotsExpired": 0,
+              "distanceMoved": 826.3014285210077,
+              "aliveFrames": 627,
+              "emptyAmmoFrames": 240,
+              "pickupsCollected": 0,
+              "pickupsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0,
+                "shield": 0
+              },
+              "weaponShotsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponKillsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponSuicidesByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "shieldBlocks": 0,
+              "hitRate": 0.03571428571428571,
+              "emptyShotRatio": 0.75,
+              "emptyAmmoFrameRatio": 0.3827751196172249,
+              "suicideRate": 1
+            },
+            "sandbox": {
+              "calls": 160,
+              "totalTimeMs": 64.49999999068677,
+              "maxTimeMs": 3.200000001117587,
+              "minTimeMs": 0,
+              "timeoutCount": 0,
+              "roundTimeoutCount": 0,
+              "consecutiveTimeouts": 0,
+              "errorCount": 0,
+              "roundErrorCount": 0,
+              "skippedCalls": 0,
+              "tripped": false,
+              "tripReason": null,
+              "lastError": null,
+              "compileError": null,
+              "avgTimeMs": 0.40312499994179235
+            }
+          }
+        ],
+        "rounds": [
+          {
+            "round": 1,
+            "seed": 4208380573,
+            "frames": 346,
+            "winnerId": "p2",
+            "winnerName": "gpt_6_2_sol_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 0,
+              "p2": 1,
+              "p3": 0
+            },
+            "events": [
+              {
+                "type": "suicide",
+                "frame": 53,
+                "killerId": "p3",
+                "killerName": "gpt_6_1_terra_4p",
+                "victimId": "p3",
+                "victimName": "gpt_6_1_terra_4p",
+                "x": 346.0168478968929,
+                "y": 191.98567118381783,
+                "bounces": 1,
+                "bulletAge": 20,
+                "weaponKind": "normal",
+                "isSuicide": true
+              },
+              {
+                "type": "kill",
+                "frame": 256,
+                "killerId": "p2",
+                "killerName": "gpt_6_2_sol_4p",
+                "victimId": "p1",
+                "victimName": "gpt_6_2_astra_4p",
+                "x": 535.8977947365494,
+                "y": 423.7034745682177,
+                "bounces": 0,
+                "bulletAge": 15,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 2,
+            "seed": 4158047716,
+            "frames": 273,
+            "winnerId": "p2",
+            "winnerName": "gpt_6_2_sol_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 0,
+              "p2": 2,
+              "p3": 0
+            },
+            "events": [
+              {
+                "type": "suicide",
+                "frame": 98,
+                "killerId": "p3",
+                "killerName": "gpt_6_1_terra_4p",
+                "victimId": "p3",
+                "victimName": "gpt_6_1_terra_4p",
+                "x": 17.159912136407478,
+                "y": 13,
+                "bounces": 2,
+                "bulletAge": 73,
+                "weaponKind": "normal",
+                "isSuicide": true
+              },
+              {
+                "type": "kill",
+                "frame": 183,
+                "killerId": "p2",
+                "killerName": "gpt_6_2_sol_4p",
+                "victimId": "p1",
+                "victimName": "gpt_6_2_astra_4p",
+                "x": 521.531489662926,
+                "y": 397.2832840810374,
+                "bounces": 0,
+                "bulletAge": 18,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 3,
+            "seed": 4174825335,
+            "frames": 291,
+            "winnerId": "p2",
+            "winnerName": "gpt_6_2_sol_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 0,
+              "p2": 3,
+              "p3": 0
+            },
+            "events": [
+              {
+                "type": "suicide",
+                "frame": 58,
+                "killerId": "p3",
+                "killerName": "gpt_6_1_terra_4p",
+                "victimId": "p3",
+                "victimName": "gpt_6_1_terra_4p",
+                "x": 104.10147106129254,
+                "y": 33.07133207727704,
+                "bounces": 2,
+                "bulletAge": 25,
+                "weaponKind": "normal",
+                "isSuicide": true
+              },
+              {
+                "type": "kill",
+                "frame": 201,
+                "killerId": "p2",
+                "killerName": "gpt_6_2_sol_4p",
+                "victimId": "p1",
+                "victimName": "gpt_6_2_astra_4p",
+                "x": 502.9403052743443,
+                "y": 425.540240422966,
+                "bounces": 1,
+                "bulletAge": 16,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 4,
+            "seed": 4124492478,
+            "frames": 279,
+            "winnerId": "p2",
+            "winnerName": "gpt_6_2_sol_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 0,
+              "p2": 4,
+              "p3": 0
+            },
+            "events": [
+              {
+                "type": "suicide",
+                "frame": 90,
+                "killerId": "p3",
+                "killerName": "gpt_6_1_terra_4p",
+                "victimId": "p3",
+                "victimName": "gpt_6_1_terra_4p",
+                "x": 447.4564194059241,
+                "y": 358.9426238364999,
+                "bounces": 2,
+                "bulletAge": 77,
+                "weaponKind": "normal",
+                "isSuicide": true
+              },
+              {
+                "type": "kill",
+                "frame": 189,
+                "killerId": "p2",
+                "killerName": "gpt_6_2_sol_4p",
+                "victimId": "p1",
+                "victimName": "gpt_6_2_astra_4p",
+                "x": 565.9312319441726,
+                "y": 410.4671118076802,
+                "bounces": 0,
+                "bulletAge": 56,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 5,
+            "seed": 4141270097,
+            "frames": 247,
+            "winnerId": null,
+            "winnerName": null,
+            "reason": "mutual_kill",
+            "scores": {
+              "p1": 0,
+              "p2": 4,
+              "p3": 0
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 183,
+                "killerId": "p2",
+                "killerName": "gpt_6_2_sol_4p",
+                "victimId": "p1",
+                "victimName": "gpt_6_2_astra_4p",
+                "x": 388.0821251008826,
+                "y": 246.32879244392038,
+                "bounces": 0,
+                "bulletAge": 10,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "suicide",
+                "frame": 187,
+                "killerId": "p3",
+                "killerName": "gpt_6_1_terra_4p",
+                "victimId": "p3",
+                "victimName": "gpt_6_1_terra_4p",
+                "x": 491.5576946004866,
+                "y": 58.20516457539711,
+                "bounces": 3,
+                "bulletAge": 150,
+                "weaponKind": "normal",
+                "isSuicide": true
+              },
+              {
+                "type": "kill",
+                "frame": 247,
+                "killerId": "p3",
+                "killerName": "gpt_6_1_terra_4p",
+                "victimId": "p2",
+                "victimName": "gpt_6_2_sol_4p",
+                "x": 359.2501110821669,
+                "y": 169.9515157729332,
+                "bounces": 7,
+                "bulletAge": 222,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 6,
+            "seed": 4090937240,
+            "frames": 566,
+            "winnerId": "p2",
+            "winnerName": "gpt_6_2_sol_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 0,
+              "p2": 5,
+              "p3": 0
+            },
+            "events": [
+              {
+                "type": "suicide",
+                "frame": 141,
+                "killerId": "p3",
+                "killerName": "gpt_6_1_terra_4p",
+                "victimId": "p3",
+                "victimName": "gpt_6_1_terra_4p",
+                "x": 499.7469344825042,
+                "y": 189.07192023961366,
+                "bounces": 2,
+                "bulletAge": 68,
+                "weaponKind": "normal",
+                "isSuicide": true
+              },
+              {
+                "type": "kill",
+                "frame": 476,
+                "killerId": "p2",
+                "killerName": "gpt_6_2_sol_4p",
+                "victimId": "p1",
+                "victimName": "gpt_6_2_astra_4p",
+                "x": 549,
+                "y": 251,
+                "bounces": 0,
+                "bulletAge": 39,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "stageNumber": 2,
+      "stageId": "group_gemini",
+      "title": "🟣 Gemini 家族内战",
+      "players": [
+        "Gemini Carbon",
+        "Gemini Neon",
+        "Gemini Hydro"
+      ],
+      "startSec": 62.97,
+      "startMMSS": "01:03",
+      "endSec": 430.78,
+      "endMMSS": "07:11",
+      "bracketOpenSec": 433.21,
+      "bracketOpenMMSS": "07:13",
+      "bracketCloseSec": 437.82,
+      "bracketCloseMMSS": "07:18",
+      "bannerText": "🏆 Gemini Carbon 赢得比赛 · 本阶段完赛！晋级名单已自动生成 · 点击「▶ 下一轮」进入下一阶段",
+      "summary": {
+        "seed": 20261203,
+        "env": {
+          "cell": 80,
+          "baseCell": 40,
+          "wide": true,
+          "tankR": 9,
+          "bspd": 3.4,
+          "vmax": 2.4,
+          "acc": 0.22,
+          "fric": 0.9,
+          "turn": 0.055,
+          "bmax": 5,
+          "fcool": 10,
+          "blife": 600,
+          "selfSafe": 20,
+          "aiEvery": 4,
+          "powerupsEnabled": false,
+          "powerups": {
+            "enabled": false,
+            "pool": [
+              "laser",
+              "frag",
+              "homing",
+              "shotgun"
+            ],
+            "pickupR": 11,
+            "firstSpawnFrame": 180,
+            "spawnInterval": 360,
+            "maxOnField": 3,
+            "pickupLife": 900,
+            "laserMaxBounces": 4,
+            "laserMaxRange": 900,
+            "laserHitDist": 11,
+            "laserVisualFrames": 14,
+            "fragSpeed": 3,
+            "fragLife": 240,
+            "fragR": 4,
+            "fragDetonateMinAge": 8,
+            "shrapnelCount": 8,
+            "shrapnelSpeed": 4.6,
+            "shrapnelLife": 90,
+            "shrapnelR": 2.5,
+            "homingSpeed": 2.9,
+            "homingLife": 480,
+            "homingR": 3.5,
+            "homingArmAge": 36,
+            "homingTurn": 0.085,
+            "homingRepathEvery": 4,
+            "shotgunCount": 5,
+            "shotgunSpread": [
+              -0.24,
+              -0.12,
+              0,
+              0.12,
+              0.24
+            ],
+            "shotgunSpeed": 4.2,
+            "shotgunInheritVel": 0.25,
+            "shotgunLife": 135,
+            "shotgunR": 2.5,
+            "shotgunSelfSafe": 16,
+            "shotgunCooldown": 16,
+            "shieldDuration": 600,
+            "shieldBreakInvuln": 18
+          }
+        },
+        "powerups": {
+          "enabled": false,
+          "pool": [
+            "laser",
+            "frag",
+            "homing",
+            "shotgun"
+          ],
+          "pickupR": 11,
+          "firstSpawnFrame": 180,
+          "spawnInterval": 360,
+          "maxOnField": 3,
+          "pickupLife": 900,
+          "laserMaxBounces": 4,
+          "laserMaxRange": 900,
+          "laserHitDist": 11,
+          "laserVisualFrames": 14,
+          "fragSpeed": 3,
+          "fragLife": 240,
+          "fragR": 4,
+          "fragDetonateMinAge": 8,
+          "shrapnelCount": 8,
+          "shrapnelSpeed": 4.6,
+          "shrapnelLife": 90,
+          "shrapnelR": 2.5,
+          "homingSpeed": 2.9,
+          "homingLife": 480,
+          "homingR": 3.5,
+          "homingArmAge": 36,
+          "homingTurn": 0.085,
+          "homingRepathEvery": 4,
+          "shotgunCount": 5,
+          "shotgunSpread": [
+            -0.24,
+            -0.12,
+            0,
+            0.12,
+            0.24
+          ],
+          "shotgunSpeed": 4.2,
+          "shotgunInheritVel": 0.25,
+          "shotgunLife": 135,
+          "shotgunR": 2.5,
+          "shotgunSelfSafe": 16,
+          "shotgunCooldown": 16,
+          "shieldDuration": 600,
+          "shieldBreakInvuln": 18
+        },
+        "arena": {
+          "width": 720,
+          "height": 480,
+          "wallThick": 4
+        },
+        "firstTo": 5,
+        "endMode": "first_to",
+        "targetValue": 5,
+        "roundScoring": "survival",
+        "overtimeRounds": 0,
+        "isOvertime": false,
+        "maxRoundFrames": 2700,
+        "roundsPlayed": 11,
+        "totalFrames": 19948,
+        "matchOver": true,
+        "winnerId": "p1",
+        "winnerName": "gemini_4_carbon_4p",
+        "players": [
+          {
+            "id": "p1",
+            "name": "gemini_4_carbon_4p",
+            "color": "#9333ea",
+            "score": 5,
+            "wonMatch": true,
+            "stats": {
+              "roundsPlayed": 11,
+              "roundsWon": 5,
+              "roundsDrawn": 3,
+              "kills": 9,
+              "bankShotKills": 2,
+              "deaths": 5,
+              "suicides": 0,
+              "shotsFired": 115,
+              "hitsEnemy": 9,
+              "hitsSelf": 0,
+              "shotsExpired": 80,
+              "distanceMoved": 22969.49935334831,
+              "aliveFrames": 18905,
+              "emptyAmmoFrames": 2543,
+              "pickupsCollected": 0,
+              "pickupsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0,
+                "shield": 0
+              },
+              "weaponShotsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponKillsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponSuicidesByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "shieldBlocks": 0,
+              "hitRate": 0.0782608695652174,
+              "emptyShotRatio": 0.9217391304347826,
+              "emptyAmmoFrameRatio": 0.1345146786564401,
+              "suicideRate": 0
+            },
+            "sandbox": {
+              "calls": 4731,
+              "totalTimeMs": 2174.200000008568,
+              "maxTimeMs": 4.599999999627471,
+              "minTimeMs": 0,
+              "timeoutCount": 0,
+              "roundTimeoutCount": 0,
+              "consecutiveTimeouts": 0,
+              "errorCount": 0,
+              "roundErrorCount": 0,
+              "skippedCalls": 0,
+              "tripped": false,
+              "tripReason": null,
+              "lastError": null,
+              "compileError": null,
+              "avgTimeMs": 0.459564574087628
+            }
+          },
+          {
+            "id": "p2",
+            "name": "gemini_4_neon_4p",
+            "color": "#2563eb",
+            "score": 1,
+            "wonMatch": false,
+            "stats": {
+              "roundsPlayed": 11,
+              "roundsWon": 1,
+              "roundsDrawn": 3,
+              "kills": 8,
+              "bankShotKills": 3,
+              "deaths": 9,
+              "suicides": 1,
+              "shotsFired": 139,
+              "hitsEnemy": 8,
+              "hitsSelf": 1,
+              "shotsExpired": 100,
+              "distanceMoved": 23021.4000169565,
+              "aliveFrames": 18031,
+              "emptyAmmoFrames": 8575,
+              "pickupsCollected": 0,
+              "pickupsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0,
+                "shield": 0
+              },
+              "weaponShotsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponKillsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponSuicidesByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "shieldBlocks": 0,
+              "hitRate": 0.05755395683453238,
+              "emptyShotRatio": 0.935251798561151,
+              "emptyAmmoFrameRatio": 0.47556985192169043,
+              "suicideRate": 0.1111111111111111
+            },
+            "sandbox": {
+              "calls": 4511,
+              "totalTimeMs": 784.3000000026077,
+              "maxTimeMs": 2.700000001117587,
+              "minTimeMs": 0,
+              "timeoutCount": 0,
+              "roundTimeoutCount": 0,
+              "consecutiveTimeouts": 0,
+              "errorCount": 0,
+              "roundErrorCount": 0,
+              "skippedCalls": 0,
+              "tripped": false,
+              "tripReason": null,
+              "lastError": null,
+              "compileError": null,
+              "avgTimeMs": 0.17386388827368826
+            }
+          },
+          {
+            "id": "p3",
+            "name": "gemini_4_hydrogen_4p",
+            "color": "#f97316",
+            "score": 2,
+            "wonMatch": false,
+            "stats": {
+              "roundsPlayed": 11,
+              "roundsWon": 2,
+              "roundsDrawn": 3,
+              "kills": 5,
+              "bankShotKills": 2,
+              "deaths": 9,
+              "suicides": 0,
+              "shotsFired": 111,
+              "hitsEnemy": 5,
+              "hitsSelf": 0,
+              "shotsExpired": 79,
+              "distanceMoved": 17554.380009980276,
+              "aliveFrames": 15896,
+              "emptyAmmoFrames": 6867,
+              "pickupsCollected": 0,
+              "pickupsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0,
+                "shield": 0
+              },
+              "weaponShotsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponKillsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponSuicidesByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "shieldBlocks": 0,
+              "hitRate": 0.04504504504504504,
+              "emptyShotRatio": 0.954954954954955,
+              "emptyAmmoFrameRatio": 0.4319954705586311,
+              "suicideRate": 0
+            },
+            "sandbox": {
+              "calls": 3977,
+              "totalTimeMs": 407.5999999754131,
+              "maxTimeMs": 2.099999999627471,
+              "minTimeMs": 0,
+              "timeoutCount": 0,
+              "roundTimeoutCount": 0,
+              "consecutiveTimeouts": 0,
+              "errorCount": 0,
+              "roundErrorCount": 0,
+              "skippedCalls": 0,
+              "tripped": false,
+              "tripReason": null,
+              "lastError": null,
+              "compileError": null,
+              "avgTimeMs": 0.10248931354674706
+            }
+          }
+        ],
+        "rounds": [
+          {
+            "round": 1,
+            "seed": 3698073598,
+            "frames": 405,
+            "winnerId": "p2",
+            "winnerName": "gemini_4_neon_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 0,
+              "p2": 1,
+              "p3": 0
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 313,
+                "killerId": "p1",
+                "killerName": "gemini_4_carbon_4p",
+                "victimId": "p3",
+                "victimName": "gemini_4_hydrogen_4p",
+                "x": 664.0958104441203,
+                "y": 114.08899948162009,
+                "bounces": 0,
+                "bulletAge": 12,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 315,
+                "killerId": "p3",
+                "killerName": "gemini_4_hydrogen_4p",
+                "victimId": "p1",
+                "victimName": "gemini_4_carbon_4p",
+                "x": 648.246223772515,
+                "y": 171.93541872892774,
+                "bounces": 0,
+                "bulletAge": 14,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 2,
+            "seed": 3681295979,
+            "frames": 2700,
+            "winnerId": null,
+            "winnerName": null,
+            "reason": "timeout",
+            "scores": {
+              "p1": 0,
+              "p2": 1,
+              "p3": 0
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 1160,
+                "killerId": "p1",
+                "killerName": "gemini_4_carbon_4p",
+                "victimId": "p3",
+                "victimName": "gemini_4_hydrogen_4p",
+                "x": 414.15777544737085,
+                "y": 389,
+                "bounces": 7,
+                "bulletAge": 339,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 3,
+            "seed": 3664518360,
+            "frames": 2436,
+            "winnerId": "p3",
+            "winnerName": "gemini_4_hydrogen_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 0,
+              "p2": 1,
+              "p3": 1
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 1649,
+                "killerId": "p2",
+                "killerName": "gemini_4_neon_4p",
+                "victimId": "p1",
+                "victimName": "gemini_4_carbon_4p",
+                "x": 117.14151802899696,
+                "y": 35.26990677340253,
+                "bounces": 0,
+                "bulletAge": 12,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "suicide",
+                "frame": 2346,
+                "killerId": "p2",
+                "killerName": "gemini_4_neon_4p",
+                "victimId": "p2",
+                "victimName": "gemini_4_neon_4p",
+                "x": 19.950978739614218,
+                "y": 47.52078097512155,
+                "bounces": 3,
+                "bulletAge": 245,
+                "weaponKind": "normal",
+                "isSuicide": true
+              }
+            ]
+          },
+          {
+            "round": 4,
+            "seed": 3781961693,
+            "frames": 1020,
+            "winnerId": null,
+            "winnerName": null,
+            "reason": "mutual_kill",
+            "scores": {
+              "p1": 0,
+              "p2": 1,
+              "p3": 1
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 955,
+                "killerId": "p2",
+                "killerName": "gemini_4_neon_4p",
+                "victimId": "p1",
+                "victimName": "gemini_4_carbon_4p",
+                "x": 664.5827112331096,
+                "y": 147.2103565704384,
+                "bounces": 19,
+                "bulletAge": 458,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 987,
+                "killerId": "p2",
+                "killerName": "gemini_4_neon_4p",
+                "victimId": "p3",
+                "victimName": "gemini_4_hydrogen_4p",
+                "x": 592.1392887223585,
+                "y": 69,
+                "bounces": 1,
+                "bulletAge": 18,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 1020,
+                "killerId": "p3",
+                "killerName": "gemini_4_hydrogen_4p",
+                "victimId": "p2",
+                "victimName": "gemini_4_neon_4p",
+                "x": 705.5107131885025,
+                "y": 13.342555385961235,
+                "bounces": 13,
+                "bulletAge": 307,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 5,
+            "seed": 3765184074,
+            "frames": 2417,
+            "winnerId": "p1",
+            "winnerName": "gemini_4_carbon_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 1,
+              "p2": 1,
+              "p3": 1
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 1296,
+                "killerId": "p3",
+                "killerName": "gemini_4_hydrogen_4p",
+                "victimId": "p2",
+                "victimName": "gemini_4_neon_4p",
+                "x": 359.2098626839247,
+                "y": 251.95915495534774,
+                "bounces": 0,
+                "bulletAge": 3,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 2327,
+                "killerId": "p1",
+                "killerName": "gemini_4_carbon_4p",
+                "victimId": "p3",
+                "victimName": "gemini_4_hydrogen_4p",
+                "x": 275.213397121782,
+                "y": 223.4277910617,
+                "bounces": 0,
+                "bulletAge": 10,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 6,
+            "seed": 3748406455,
+            "frames": 877,
+            "winnerId": "p1",
+            "winnerName": "gemini_4_carbon_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 2,
+              "p2": 1,
+              "p3": 1
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 688,
+                "killerId": "p1",
+                "killerName": "gemini_4_carbon_4p",
+                "victimId": "p3",
+                "victimName": "gemini_4_hydrogen_4p",
+                "x": 388.68025951719903,
+                "y": 62.74007615727413,
+                "bounces": 0,
+                "bulletAge": 39,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 787,
+                "killerId": "p1",
+                "killerName": "gemini_4_carbon_4p",
+                "victimId": "p2",
+                "victimName": "gemini_4_neon_4p",
+                "x": 293.7163621497867,
+                "y": 215.31679807275978,
+                "bounces": 0,
+                "bulletAge": 6,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 7,
+            "seed": 3731628836,
+            "frames": 1456,
+            "winnerId": "p3",
+            "winnerName": "gemini_4_hydrogen_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 2,
+              "p2": 1,
+              "p3": 2
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 1342,
+                "killerId": "p3",
+                "killerName": "gemini_4_hydrogen_4p",
+                "victimId": "p2",
+                "victimName": "gemini_4_neon_4p",
+                "x": 374.3044071176142,
+                "y": 31.170335576364312,
+                "bounces": 12,
+                "bulletAge": 461,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 1366,
+                "killerId": "p2",
+                "killerName": "gemini_4_neon_4p",
+                "victimId": "p1",
+                "victimName": "gemini_4_carbon_4p",
+                "x": 344.45866818311123,
+                "y": 13,
+                "bounces": 5,
+                "bulletAge": 557,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 8,
+            "seed": 3580630265,
+            "frames": 2656,
+            "winnerId": "p1",
+            "winnerName": "gemini_4_carbon_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 3,
+              "p2": 1,
+              "p3": 2
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 2562,
+                "killerId": "p3",
+                "killerName": "gemini_4_hydrogen_4p",
+                "victimId": "p2",
+                "victimName": "gemini_4_neon_4p",
+                "x": 262.7550393260293,
+                "y": 383.54022601849795,
+                "bounces": 0,
+                "bulletAge": 13,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 2566,
+                "killerId": "p2",
+                "killerName": "gemini_4_neon_4p",
+                "victimId": "p3",
+                "victimName": "gemini_4_hydrogen_4p",
+                "x": 321.5394364422093,
+                "y": 383.0102508774709,
+                "bounces": 0,
+                "bulletAge": 13,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 9,
+            "seed": 3563852646,
+            "frames": 2556,
+            "winnerId": null,
+            "winnerName": null,
+            "reason": "mutual_kill",
+            "scores": {
+              "p1": 3,
+              "p2": 1,
+              "p3": 2
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 1799,
+                "killerId": "p2",
+                "killerName": "gemini_4_neon_4p",
+                "victimId": "p3",
+                "victimName": "gemini_4_hydrogen_4p",
+                "x": 358.06458861403553,
+                "y": 13.266285127264295,
+                "bounces": 0,
+                "bulletAge": 22,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 2545,
+                "killerId": "p2",
+                "killerName": "gemini_4_neon_4p",
+                "victimId": "p1",
+                "victimName": "gemini_4_carbon_4p",
+                "x": 651.7443231974183,
+                "y": 320.15780514774775,
+                "bounces": 0,
+                "bulletAge": 8,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 2556,
+                "killerId": "p1",
+                "killerName": "gemini_4_carbon_4p",
+                "victimId": "p2",
+                "victimName": "gemini_4_neon_4p",
+                "x": 643.6988368026207,
+                "y": 252.1647131451727,
+                "bounces": 0,
+                "bulletAge": 11,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 10,
+            "seed": 3426095434,
+            "frames": 805,
+            "winnerId": "p1",
+            "winnerName": "gemini_4_carbon_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 4,
+              "p2": 1,
+              "p3": 2
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 487,
+                "killerId": "p1",
+                "killerName": "gemini_4_carbon_4p",
+                "victimId": "p2",
+                "victimName": "gemini_4_neon_4p",
+                "x": 581.0402147384681,
+                "y": 346.20090558713025,
+                "bounces": 0,
+                "bulletAge": 10,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 715,
+                "killerId": "p1",
+                "killerName": "gemini_4_carbon_4p",
+                "victimId": "p3",
+                "victimName": "gemini_4_hydrogen_4p",
+                "x": 628.1500046172185,
+                "y": 328.6733262118501,
+                "bounces": 1,
+                "bulletAge": 62,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 11,
+            "seed": 3442873053,
+            "frames": 2620,
+            "winnerId": "p1",
+            "winnerName": "gemini_4_carbon_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 5,
+              "p2": 1,
+              "p3": 2
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 1449,
+                "killerId": "p2",
+                "killerName": "gemini_4_neon_4p",
+                "victimId": "p3",
+                "victimName": "gemini_4_hydrogen_4p",
+                "x": 400.11087810243475,
+                "y": 331,
+                "bounces": 0,
+                "bulletAge": 12,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 2530,
+                "killerId": "p1",
+                "killerName": "gemini_4_carbon_4p",
+                "victimId": "p2",
+                "victimName": "gemini_4_neon_4p",
+                "x": 108.65131423459034,
+                "y": 254.91631145460394,
+                "bounces": 0,
+                "bulletAge": 9,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "stageNumber": 3,
+      "stageId": "group_claude",
+      "title": "🟠 Claude 家族内战",
+      "players": [
+        "Claude Fable",
+        "Claude Opus",
+        "Claude Sonnet"
+      ],
+      "startSec": 437.89,
+      "startMMSS": "07:18",
+      "endSec": 641.95,
+      "endMMSS": "10:42",
+      "bracketOpenSec": 644.23,
+      "bracketOpenMMSS": "10:44",
+      "bracketCloseSec": 648.8,
+      "bracketCloseMMSS": "10:49",
+      "bannerText": "🏆 Claude Fable 赢得比赛 · 本阶段完赛！晋级名单已自动生成 · 点击「▶ 下一轮」进入下一阶段",
+      "summary": {
+        "seed": 20261204,
+        "env": {
+          "cell": 80,
+          "baseCell": 40,
+          "wide": true,
+          "tankR": 9,
+          "bspd": 3.4,
+          "vmax": 2.4,
+          "acc": 0.22,
+          "fric": 0.9,
+          "turn": 0.055,
+          "bmax": 5,
+          "fcool": 10,
+          "blife": 600,
+          "selfSafe": 20,
+          "aiEvery": 4,
+          "powerupsEnabled": false,
+          "powerups": {
+            "enabled": false,
+            "pool": [
+              "laser",
+              "frag",
+              "homing",
+              "shotgun"
+            ],
+            "pickupR": 11,
+            "firstSpawnFrame": 180,
+            "spawnInterval": 360,
+            "maxOnField": 3,
+            "pickupLife": 900,
+            "laserMaxBounces": 4,
+            "laserMaxRange": 900,
+            "laserHitDist": 11,
+            "laserVisualFrames": 14,
+            "fragSpeed": 3,
+            "fragLife": 240,
+            "fragR": 4,
+            "fragDetonateMinAge": 8,
+            "shrapnelCount": 8,
+            "shrapnelSpeed": 4.6,
+            "shrapnelLife": 90,
+            "shrapnelR": 2.5,
+            "homingSpeed": 2.9,
+            "homingLife": 480,
+            "homingR": 3.5,
+            "homingArmAge": 36,
+            "homingTurn": 0.085,
+            "homingRepathEvery": 4,
+            "shotgunCount": 5,
+            "shotgunSpread": [
+              -0.24,
+              -0.12,
+              0,
+              0.12,
+              0.24
+            ],
+            "shotgunSpeed": 4.2,
+            "shotgunInheritVel": 0.25,
+            "shotgunLife": 135,
+            "shotgunR": 2.5,
+            "shotgunSelfSafe": 16,
+            "shotgunCooldown": 16,
+            "shieldDuration": 600,
+            "shieldBreakInvuln": 18
+          }
+        },
+        "powerups": {
+          "enabled": false,
+          "pool": [
+            "laser",
+            "frag",
+            "homing",
+            "shotgun"
+          ],
+          "pickupR": 11,
+          "firstSpawnFrame": 180,
+          "spawnInterval": 360,
+          "maxOnField": 3,
+          "pickupLife": 900,
+          "laserMaxBounces": 4,
+          "laserMaxRange": 900,
+          "laserHitDist": 11,
+          "laserVisualFrames": 14,
+          "fragSpeed": 3,
+          "fragLife": 240,
+          "fragR": 4,
+          "fragDetonateMinAge": 8,
+          "shrapnelCount": 8,
+          "shrapnelSpeed": 4.6,
+          "shrapnelLife": 90,
+          "shrapnelR": 2.5,
+          "homingSpeed": 2.9,
+          "homingLife": 480,
+          "homingR": 3.5,
+          "homingArmAge": 36,
+          "homingTurn": 0.085,
+          "homingRepathEvery": 4,
+          "shotgunCount": 5,
+          "shotgunSpread": [
+            -0.24,
+            -0.12,
+            0,
+            0.12,
+            0.24
+          ],
+          "shotgunSpeed": 4.2,
+          "shotgunInheritVel": 0.25,
+          "shotgunLife": 135,
+          "shotgunR": 2.5,
+          "shotgunSelfSafe": 16,
+          "shotgunCooldown": 16,
+          "shieldDuration": 600,
+          "shieldBreakInvuln": 18
+        },
+        "arena": {
+          "width": 720,
+          "height": 480,
+          "wallThick": 4
+        },
+        "firstTo": 5,
+        "endMode": "first_to",
+        "targetValue": 5,
+        "roundScoring": "survival",
+        "overtimeRounds": 0,
+        "isOvertime": false,
+        "maxRoundFrames": 2700,
+        "roundsPlayed": 13,
+        "totalFrames": 9677,
+        "matchOver": true,
+        "winnerId": "p1",
+        "winnerName": "claude_fable_5_2_4p",
+        "players": [
+          {
+            "id": "p1",
+            "name": "claude_fable_5_2_4p",
+            "color": "#f97316",
+            "score": 5,
+            "wonMatch": true,
+            "stats": {
+              "roundsPlayed": 13,
+              "roundsWon": 5,
+              "roundsDrawn": 2,
+              "kills": 5,
+              "bankShotKills": 2,
+              "deaths": 8,
+              "suicides": 2,
+              "shotsFired": 66,
+              "hitsEnemy": 5,
+              "hitsSelf": 2,
+              "shotsExpired": 24,
+              "distanceMoved": 9147.56331721228,
+              "aliveFrames": 7189,
+              "emptyAmmoFrames": 3341,
+              "pickupsCollected": 0,
+              "pickupsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0,
+                "shield": 0
+              },
+              "weaponShotsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponKillsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponSuicidesByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "shieldBlocks": 0,
+              "hitRate": 0.07575757575757576,
+              "emptyShotRatio": 0.8939393939393939,
+              "emptyAmmoFrameRatio": 0.46473779385171793,
+              "suicideRate": 0.25
+            },
+            "sandbox": {
+              "calls": 1801,
+              "totalTimeMs": 1049.5999999623746,
+              "maxTimeMs": 21.699999999254942,
+              "minTimeMs": 0,
+              "timeoutCount": 0,
+              "roundTimeoutCount": 0,
+              "consecutiveTimeouts": 0,
+              "errorCount": 0,
+              "roundErrorCount": 0,
+              "skippedCalls": 0,
+              "tripped": false,
+              "tripReason": null,
+              "lastError": null,
+              "compileError": null,
+              "avgTimeMs": 0.5827873403455717
+            }
+          },
+          {
+            "id": "p2",
+            "name": "claude_opus_5_5_high_4p",
+            "color": "#9333ea",
+            "score": 3,
+            "wonMatch": false,
+            "stats": {
+              "roundsPlayed": 13,
+              "roundsWon": 3,
+              "roundsDrawn": 2,
+              "kills": 8,
+              "bankShotKills": 4,
+              "deaths": 10,
+              "suicides": 0,
+              "shotsFired": 62,
+              "hitsEnemy": 8,
+              "hitsSelf": 0,
+              "shotsExpired": 10,
+              "distanceMoved": 11539.060165529032,
+              "aliveFrames": 8343,
+              "emptyAmmoFrames": 2288,
+              "pickupsCollected": 0,
+              "pickupsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0,
+                "shield": 0
+              },
+              "weaponShotsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponKillsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponSuicidesByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "shieldBlocks": 0,
+              "hitRate": 0.12903225806451613,
+              "emptyShotRatio": 0.8709677419354839,
+              "emptyAmmoFrameRatio": 0.27424187941987294,
+              "suicideRate": 0
+            },
+            "sandbox": {
+              "calls": 2093,
+              "totalTimeMs": 432.89999999292195,
+              "maxTimeMs": 2.5,
+              "minTimeMs": 0,
+              "timeoutCount": 0,
+              "roundTimeoutCount": 0,
+              "consecutiveTimeouts": 0,
+              "errorCount": 0,
+              "roundErrorCount": 0,
+              "skippedCalls": 0,
+              "tripped": false,
+              "tripReason": null,
+              "lastError": null,
+              "compileError": null,
+              "avgTimeMs": 0.2068322981332642
+            }
+          },
+          {
+            "id": "p3",
+            "name": "claude_sonnet_5_5_4p",
+            "color": "#2563eb",
+            "score": 3,
+            "wonMatch": false,
+            "stats": {
+              "roundsPlayed": 13,
+              "roundsWon": 3,
+              "roundsDrawn": 2,
+              "kills": 10,
+              "bankShotKills": 4,
+              "deaths": 10,
+              "suicides": 3,
+              "shotsFired": 58,
+              "hitsEnemy": 10,
+              "hitsSelf": 3,
+              "shotsExpired": 12,
+              "distanceMoved": 7737.122324924765,
+              "aliveFrames": 6853,
+              "emptyAmmoFrames": 1153,
+              "pickupsCollected": 0,
+              "pickupsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0,
+                "shield": 0
+              },
+              "weaponShotsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponKillsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponSuicidesByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "shieldBlocks": 0,
+              "hitRate": 0.1724137931034483,
+              "emptyShotRatio": 0.7758620689655172,
+              "emptyAmmoFrameRatio": 0.16824748285422442,
+              "suicideRate": 0.3
+            },
+            "sandbox": {
+              "calls": 1719,
+              "totalTimeMs": 1099.100000018254,
+              "maxTimeMs": 3.599999999627471,
+              "minTimeMs": 0,
+              "timeoutCount": 0,
+              "roundTimeoutCount": 0,
+              "consecutiveTimeouts": 0,
+              "errorCount": 0,
+              "roundErrorCount": 0,
+              "skippedCalls": 0,
+              "tripped": false,
+              "tripReason": null,
+              "lastError": null,
+              "compileError": null,
+              "avgTimeMs": 0.6393833624306305
+            }
+          }
+        ],
+        "rounds": [
+          {
+            "round": 1,
+            "seed": 1789591135,
+            "frames": 735,
+            "winnerId": "p1",
+            "winnerName": "claude_fable_5_2_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 1,
+              "p2": 0,
+              "p3": 0
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 393,
+                "killerId": "p2",
+                "killerName": "claude_opus_5_5_high_4p",
+                "victimId": "p3",
+                "victimName": "claude_sonnet_5_5_4p",
+                "x": 481.1731751434351,
+                "y": 38.71417985339218,
+                "bounces": 3,
+                "bulletAge": 96,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 645,
+                "killerId": "p1",
+                "killerName": "claude_fable_5_2_4p",
+                "victimId": "p2",
+                "victimName": "claude_opus_5_5_high_4p",
+                "x": 210.45186040635818,
+                "y": 13,
+                "bounces": 0,
+                "bulletAge": 0,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 2,
+            "seed": 1806368754,
+            "frames": 527,
+            "winnerId": "p2",
+            "winnerName": "claude_opus_5_5_high_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 1,
+              "p2": 1,
+              "p3": 0
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 183,
+                "killerId": "p1",
+                "killerName": "claude_fable_5_2_4p",
+                "victimId": "p3",
+                "victimName": "claude_sonnet_5_5_4p",
+                "x": 657.4243860057435,
+                "y": 41.806254484896826,
+                "bounces": 1,
+                "bulletAge": 70,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "suicide",
+                "frame": 437,
+                "killerId": "p1",
+                "killerName": "claude_fable_5_2_4p",
+                "victimId": "p1",
+                "victimName": "claude_fable_5_2_4p",
+                "x": 691.9629080970883,
+                "y": 130.26326433663593,
+                "bounces": 3,
+                "bulletAge": 312,
+                "weaponKind": "normal",
+                "isSuicide": true
+              }
+            ]
+          },
+          {
+            "round": 3,
+            "seed": 1823146373,
+            "frames": 777,
+            "winnerId": "p2",
+            "winnerName": "claude_opus_5_5_high_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 1,
+              "p2": 2,
+              "p3": 0
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 130,
+                "killerId": "p2",
+                "killerName": "claude_opus_5_5_high_4p",
+                "victimId": "p3",
+                "victimName": "claude_sonnet_5_5_4p",
+                "x": 679.3896671355739,
+                "y": 385.91043997160693,
+                "bounces": 2,
+                "bulletAge": 85,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 687,
+                "killerId": "p2",
+                "killerName": "claude_opus_5_5_high_4p",
+                "victimId": "p1",
+                "victimName": "claude_fable_5_2_4p",
+                "x": 439.498990690637,
+                "y": 54.57002318413572,
+                "bounces": 0,
+                "bulletAge": 14,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 4,
+            "seed": 1705703040,
+            "frames": 514,
+            "winnerId": null,
+            "winnerName": null,
+            "reason": "mutual_kill",
+            "scores": {
+              "p1": 1,
+              "p2": 2,
+              "p3": 0
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 175,
+                "killerId": "p2",
+                "killerName": "claude_opus_5_5_high_4p",
+                "victimId": "p1",
+                "victimName": "claude_fable_5_2_4p",
+                "x": 13.255499631795404,
+                "y": 465.98704203999085,
+                "bounces": 0,
+                "bulletAge": 50,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 485,
+                "killerId": "p2",
+                "killerName": "claude_opus_5_5_high_4p",
+                "victimId": "p3",
+                "victimName": "claude_sonnet_5_5_4p",
+                "x": 341.3608517656645,
+                "y": 428.07164083810795,
+                "bounces": 2,
+                "bulletAge": 180,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 514,
+                "killerId": "p3",
+                "killerName": "claude_sonnet_5_5_4p",
+                "victimId": "p2",
+                "victimName": "claude_opus_5_5_high_4p",
+                "x": 207.28374166700408,
+                "y": 400.58301279539916,
+                "bounces": 2,
+                "bulletAge": 165,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 5,
+            "seed": 1722480659,
+            "frames": 894,
+            "winnerId": "p3",
+            "winnerName": "claude_sonnet_5_5_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 1,
+              "p2": 2,
+              "p3": 1
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 291,
+                "killerId": "p3",
+                "killerName": "claude_sonnet_5_5_4p",
+                "victimId": "p1",
+                "victimName": "claude_fable_5_2_4p",
+                "x": 207.0812515912947,
+                "y": 182.9895104103187,
+                "bounces": 0,
+                "bulletAge": 38,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 804,
+                "killerId": "p3",
+                "killerName": "claude_sonnet_5_5_4p",
+                "victimId": "p2",
+                "victimName": "claude_opus_5_5_high_4p",
+                "x": 58.1542244788785,
+                "y": 171.55281487549755,
+                "bounces": 0,
+                "bulletAge": 7,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 6,
+            "seed": 1739258278,
+            "frames": 829,
+            "winnerId": null,
+            "winnerName": null,
+            "reason": "mutual_kill",
+            "scores": {
+              "p1": 1,
+              "p2": 2,
+              "p3": 1
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 224,
+                "killerId": "p3",
+                "killerName": "claude_sonnet_5_5_4p",
+                "victimId": "p1",
+                "victimName": "claude_fable_5_2_4p",
+                "x": 46.93556040857581,
+                "y": 257.4496268426716,
+                "bounces": 2,
+                "bulletAge": 63,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 749,
+                "killerId": "p3",
+                "killerName": "claude_sonnet_5_5_4p",
+                "victimId": "p2",
+                "victimName": "claude_opus_5_5_high_4p",
+                "x": 261.04484015424373,
+                "y": 438.43067763710127,
+                "bounces": 0,
+                "bulletAge": 0,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 829,
+                "killerId": "p2",
+                "killerName": "claude_opus_5_5_high_4p",
+                "victimId": "p3",
+                "victimName": "claude_sonnet_5_5_4p",
+                "x": 254.58613952523925,
+                "y": 426.3751346250058,
+                "bounces": 4,
+                "bulletAge": 232,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 7,
+            "seed": 1756035897,
+            "frames": 759,
+            "winnerId": "p3",
+            "winnerName": "claude_sonnet_5_5_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 1,
+              "p2": 2,
+              "p3": 2
+            },
+            "events": [
+              {
+                "type": "suicide",
+                "frame": 351,
+                "killerId": "p1",
+                "killerName": "claude_fable_5_2_4p",
+                "victimId": "p1",
+                "victimName": "claude_fable_5_2_4p",
+                "x": 120.79964870958656,
+                "y": 374.52307682924663,
+                "bounces": 6,
+                "bulletAge": 294,
+                "weaponKind": "normal",
+                "isSuicide": true
+              },
+              {
+                "type": "kill",
+                "frame": 669,
+                "killerId": "p3",
+                "killerName": "claude_sonnet_5_5_4p",
+                "victimId": "p2",
+                "victimName": "claude_opus_5_5_high_4p",
+                "x": 151.79703115039376,
+                "y": 13,
+                "bounces": 0,
+                "bulletAge": 0,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 8,
+            "seed": 1907034468,
+            "frames": 1309,
+            "winnerId": "p1",
+            "winnerName": "claude_fable_5_2_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 2,
+              "p2": 2,
+              "p3": 2
+            },
+            "events": [
+              {
+                "type": "suicide",
+                "frame": 514,
+                "killerId": "p3",
+                "killerName": "claude_sonnet_5_5_4p",
+                "victimId": "p3",
+                "victimName": "claude_sonnet_5_5_4p",
+                "x": 58.79563136908199,
+                "y": 126.14262718702953,
+                "bounces": 2,
+                "bulletAge": 109,
+                "weaponKind": "normal",
+                "isSuicide": true
+              },
+              {
+                "type": "kill",
+                "frame": 1219,
+                "killerId": "p1",
+                "killerName": "claude_fable_5_2_4p",
+                "victimId": "p2",
+                "victimName": "claude_opus_5_5_high_4p",
+                "x": 469.9776427460302,
+                "y": 451.3756911944481,
+                "bounces": 3,
+                "bulletAge": 262,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 9,
+            "seed": 1923812087,
+            "frames": 530,
+            "winnerId": "p2",
+            "winnerName": "claude_opus_5_5_high_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 2,
+              "p2": 3,
+              "p3": 2
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 307,
+                "killerId": "p3",
+                "killerName": "claude_sonnet_5_5_4p",
+                "victimId": "p1",
+                "victimName": "claude_fable_5_2_4p",
+                "x": 411,
+                "y": 31.762490633426488,
+                "bounces": 1,
+                "bulletAge": 78,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 440,
+                "killerId": "p2",
+                "killerName": "claude_opus_5_5_high_4p",
+                "victimId": "p3",
+                "victimName": "claude_sonnet_5_5_4p",
+                "x": 495.833882723469,
+                "y": 138.6345715831095,
+                "bounces": 0,
+                "bulletAge": 3,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 10,
+            "seed": 1512999101,
+            "frames": 704,
+            "winnerId": "p1",
+            "winnerName": "claude_fable_5_2_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 3,
+              "p2": 3,
+              "p3": 2
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 277,
+                "killerId": "p1",
+                "killerName": "claude_fable_5_2_4p",
+                "victimId": "p2",
+                "victimName": "claude_opus_5_5_high_4p",
+                "x": 591.853700225319,
+                "y": 390.597368012945,
+                "bounces": 0,
+                "bulletAge": 12,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "suicide",
+                "frame": 614,
+                "killerId": "p3",
+                "killerName": "claude_sonnet_5_5_4p",
+                "victimId": "p3",
+                "victimName": "claude_sonnet_5_5_4p",
+                "x": 385.1767096194909,
+                "y": 410.50600881479886,
+                "bounces": 2,
+                "bulletAge": 49,
+                "weaponKind": "normal",
+                "isSuicide": true
+              }
+            ]
+          },
+          {
+            "round": 11,
+            "seed": 1496221482,
+            "frames": 848,
+            "winnerId": "p3",
+            "winnerName": "claude_sonnet_5_5_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 3,
+              "p2": 3,
+              "p3": 3
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 718,
+                "killerId": "p3",
+                "killerName": "claude_sonnet_5_5_4p",
+                "victimId": "p1",
+                "victimName": "claude_fable_5_2_4p",
+                "x": 293.7019221087241,
+                "y": 204.52487004269602,
+                "bounces": 7,
+                "bulletAge": 321,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 758,
+                "killerId": "p3",
+                "killerName": "claude_sonnet_5_5_4p",
+                "victimId": "p2",
+                "victimName": "claude_opus_5_5_high_4p",
+                "x": 626.4391720782237,
+                "y": 94.62368021158721,
+                "bounces": 0,
+                "bulletAge": 1,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 12,
+            "seed": 1479443863,
+            "frames": 751,
+            "winnerId": "p1",
+            "winnerName": "claude_fable_5_2_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 4,
+              "p2": 3,
+              "p3": 3
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 354,
+                "killerId": "p2",
+                "killerName": "claude_opus_5_5_high_4p",
+                "victimId": "p3",
+                "victimName": "claude_sonnet_5_5_4p",
+                "x": 351.3091633853847,
+                "y": 254.9378134297653,
+                "bounces": 0,
+                "bulletAge": 9,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 661,
+                "killerId": "p1",
+                "killerName": "claude_fable_5_2_4p",
+                "victimId": "p2",
+                "victimName": "claude_opus_5_5_high_4p",
+                "x": 53.9115656143263,
+                "y": 467,
+                "bounces": 0,
+                "bulletAge": 0,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 13,
+            "seed": 1462666244,
+            "frames": 500,
+            "winnerId": "p1",
+            "winnerName": "claude_fable_5_2_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 5,
+              "p2": 3,
+              "p3": 3
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 213,
+                "killerId": "p3",
+                "killerName": "claude_sonnet_5_5_4p",
+                "victimId": "p2",
+                "victimName": "claude_opus_5_5_high_4p",
+                "x": 224.3923353775473,
+                "y": 116.88890126701033,
+                "bounces": 0,
+                "bulletAge": 16,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "suicide",
+                "frame": 410,
+                "killerId": "p3",
+                "killerName": "claude_sonnet_5_5_4p",
+                "victimId": "p3",
+                "victimName": "claude_sonnet_5_5_4p",
+                "x": 273.51459560106366,
+                "y": 172.2789254193936,
+                "bounces": 5,
+                "bulletAge": 225,
+                "weaponKind": "normal",
+                "isSuicide": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "stageNumber": 4,
+      "stageId": "group_china",
+      "title": "🔵 国产阵营内战",
+      "players": [
+        "DS Flash",
+        "GLM 5.3",
+        "Kimi K3",
+        "Doubao 2.1"
+      ],
+      "startSec": 648.89,
+      "startMMSS": "10:49",
+      "endSec": 760.83,
+      "endMMSS": "12:41",
+      "bracketOpenSec": 762.89,
+      "bracketOpenMMSS": "12:43",
+      "bracketCloseSec": 767.46,
+      "bracketCloseMMSS": "12:47",
+      "bannerText": "🏆 Kimi K3 赢得比赛 · 本阶段完赛！晋级名单已自动生成 · 点击「▶ 下一轮」进入下一阶段",
+      "summary": {
+        "seed": 20261205,
+        "env": {
+          "cell": 80,
+          "baseCell": 40,
+          "wide": true,
+          "tankR": 9,
+          "bspd": 3.4,
+          "vmax": 2.4,
+          "acc": 0.22,
+          "fric": 0.9,
+          "turn": 0.055,
+          "bmax": 5,
+          "fcool": 10,
+          "blife": 600,
+          "selfSafe": 20,
+          "aiEvery": 4,
+          "powerupsEnabled": false,
+          "powerups": {
+            "enabled": false,
+            "pool": [
+              "laser",
+              "frag",
+              "homing",
+              "shotgun"
+            ],
+            "pickupR": 11,
+            "firstSpawnFrame": 180,
+            "spawnInterval": 360,
+            "maxOnField": 3,
+            "pickupLife": 900,
+            "laserMaxBounces": 4,
+            "laserMaxRange": 900,
+            "laserHitDist": 11,
+            "laserVisualFrames": 14,
+            "fragSpeed": 3,
+            "fragLife": 240,
+            "fragR": 4,
+            "fragDetonateMinAge": 8,
+            "shrapnelCount": 8,
+            "shrapnelSpeed": 4.6,
+            "shrapnelLife": 90,
+            "shrapnelR": 2.5,
+            "homingSpeed": 2.9,
+            "homingLife": 480,
+            "homingR": 3.5,
+            "homingArmAge": 36,
+            "homingTurn": 0.085,
+            "homingRepathEvery": 4,
+            "shotgunCount": 5,
+            "shotgunSpread": [
+              -0.24,
+              -0.12,
+              0,
+              0.12,
+              0.24
+            ],
+            "shotgunSpeed": 4.2,
+            "shotgunInheritVel": 0.25,
+            "shotgunLife": 135,
+            "shotgunR": 2.5,
+            "shotgunSelfSafe": 16,
+            "shotgunCooldown": 16,
+            "shieldDuration": 600,
+            "shieldBreakInvuln": 18
+          }
+        },
+        "powerups": {
+          "enabled": false,
+          "pool": [
+            "laser",
+            "frag",
+            "homing",
+            "shotgun"
+          ],
+          "pickupR": 11,
+          "firstSpawnFrame": 180,
+          "spawnInterval": 360,
+          "maxOnField": 3,
+          "pickupLife": 900,
+          "laserMaxBounces": 4,
+          "laserMaxRange": 900,
+          "laserHitDist": 11,
+          "laserVisualFrames": 14,
+          "fragSpeed": 3,
+          "fragLife": 240,
+          "fragR": 4,
+          "fragDetonateMinAge": 8,
+          "shrapnelCount": 8,
+          "shrapnelSpeed": 4.6,
+          "shrapnelLife": 90,
+          "shrapnelR": 2.5,
+          "homingSpeed": 2.9,
+          "homingLife": 480,
+          "homingR": 3.5,
+          "homingArmAge": 36,
+          "homingTurn": 0.085,
+          "homingRepathEvery": 4,
+          "shotgunCount": 5,
+          "shotgunSpread": [
+            -0.24,
+            -0.12,
+            0,
+            0.12,
+            0.24
+          ],
+          "shotgunSpeed": 4.2,
+          "shotgunInheritVel": 0.25,
+          "shotgunLife": 135,
+          "shotgunR": 2.5,
+          "shotgunSelfSafe": 16,
+          "shotgunCooldown": 16,
+          "shieldDuration": 600,
+          "shieldBreakInvuln": 18
+        },
+        "arena": {
+          "width": 720,
+          "height": 480,
+          "wallThick": 4
+        },
+        "firstTo": 5,
+        "endMode": "first_to",
+        "targetValue": 5,
+        "roundScoring": "survival",
+        "overtimeRounds": 0,
+        "isOvertime": false,
+        "maxRoundFrames": 2700,
+        "roundsPlayed": 13,
+        "totalFrames": 4214,
+        "matchOver": true,
+        "winnerId": "p3",
+        "winnerName": "kimi_k3_4p",
+        "players": [
+          {
+            "id": "p1",
+            "name": "ds_flash_4p",
+            "color": "#2563eb",
+            "score": 2,
+            "wonMatch": false,
+            "stats": {
+              "roundsPlayed": 13,
+              "roundsWon": 2,
+              "roundsDrawn": 4,
+              "kills": 14,
+              "bankShotKills": 8,
+              "deaths": 11,
+              "suicides": 3,
+              "shotsFired": 53,
+              "hitsEnemy": 14,
+              "hitsSelf": 3,
+              "shotsExpired": 0,
+              "distanceMoved": 3693.0708638181604,
+              "aliveFrames": 2917,
+              "emptyAmmoFrames": 84,
+              "pickupsCollected": 0,
+              "pickupsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0,
+                "shield": 0
+              },
+              "weaponShotsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponKillsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponSuicidesByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "shieldBlocks": 0,
+              "hitRate": 0.2641509433962264,
+              "emptyShotRatio": 0.6792452830188679,
+              "emptyAmmoFrameRatio": 0.028796708947548853,
+              "suicideRate": 0.2727272727272727
+            },
+            "sandbox": {
+              "calls": 735,
+              "totalTimeMs": 619.999999973923,
+              "maxTimeMs": 10,
+              "minTimeMs": 0,
+              "timeoutCount": 0,
+              "roundTimeoutCount": 0,
+              "consecutiveTimeouts": 0,
+              "errorCount": 0,
+              "roundErrorCount": 0,
+              "skippedCalls": 0,
+              "tripped": false,
+              "tripReason": null,
+              "lastError": null,
+              "compileError": null,
+              "avgTimeMs": 0.8435374149305075
+            }
+          },
+          {
+            "id": "p2",
+            "name": "glm_5_3_4p",
+            "color": "#06b6d4",
+            "score": 2,
+            "wonMatch": false,
+            "stats": {
+              "roundsPlayed": 13,
+              "roundsWon": 2,
+              "roundsDrawn": 4,
+              "kills": 10,
+              "bankShotKills": 2,
+              "deaths": 11,
+              "suicides": 3,
+              "shotsFired": 35,
+              "hitsEnemy": 10,
+              "hitsSelf": 3,
+              "shotsExpired": 0,
+              "distanceMoved": 3931.6531782399197,
+              "aliveFrames": 2798,
+              "emptyAmmoFrames": 52,
+              "pickupsCollected": 0,
+              "pickupsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0,
+                "shield": 0
+              },
+              "weaponShotsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponKillsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponSuicidesByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "shieldBlocks": 0,
+              "hitRate": 0.2857142857142857,
+              "emptyShotRatio": 0.6285714285714286,
+              "emptyAmmoFrameRatio": 0.01858470335954253,
+              "suicideRate": 0.2727272727272727
+            },
+            "sandbox": {
+              "calls": 705,
+              "totalTimeMs": 71.39999997988343,
+              "maxTimeMs": 2.799999998882413,
+              "minTimeMs": 0,
+              "timeoutCount": 0,
+              "roundTimeoutCount": 0,
+              "consecutiveTimeouts": 0,
+              "errorCount": 0,
+              "roundErrorCount": 0,
+              "skippedCalls": 0,
+              "tripped": false,
+              "tripReason": null,
+              "lastError": null,
+              "compileError": null,
+              "avgTimeMs": 0.10127659571614671
+            }
+          },
+          {
+            "id": "p3",
+            "name": "kimi_k3_4p",
+            "color": "#ec4899",
+            "score": 5,
+            "wonMatch": true,
+            "stats": {
+              "roundsPlayed": 13,
+              "roundsWon": 5,
+              "roundsDrawn": 4,
+              "kills": 7,
+              "bankShotKills": 4,
+              "deaths": 8,
+              "suicides": 3,
+              "shotsFired": 43,
+              "hitsEnemy": 7,
+              "hitsSelf": 3,
+              "shotsExpired": 0,
+              "distanceMoved": 5138.784547609225,
+              "aliveFrames": 3477,
+              "emptyAmmoFrames": 317,
+              "pickupsCollected": 0,
+              "pickupsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0,
+                "shield": 0
+              },
+              "weaponShotsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponKillsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponSuicidesByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "shieldBlocks": 0,
+              "hitRate": 0.16279069767441862,
+              "emptyShotRatio": 0.7674418604651163,
+              "emptyAmmoFrameRatio": 0.09117054932412999,
+              "suicideRate": 0.375
+            },
+            "sandbox": {
+              "calls": 873,
+              "totalTimeMs": 3878.9000000003725,
+              "maxTimeMs": 9.199999999254942,
+              "minTimeMs": 0,
+              "timeoutCount": 0,
+              "roundTimeoutCount": 0,
+              "consecutiveTimeouts": 0,
+              "errorCount": 0,
+              "roundErrorCount": 0,
+              "skippedCalls": 0,
+              "tripped": false,
+              "tripReason": null,
+              "lastError": null,
+              "compileError": null,
+              "avgTimeMs": 4.4431844215353635
+            }
+          },
+          {
+            "id": "p4",
+            "name": "doubao_seed_2_1_pro_4p",
+            "color": "#6366f1",
+            "score": 0,
+            "wonMatch": false,
+            "stats": {
+              "roundsPlayed": 13,
+              "roundsWon": 0,
+              "roundsDrawn": 4,
+              "kills": 3,
+              "bankShotKills": 1,
+              "deaths": 13,
+              "suicides": 0,
+              "shotsFired": 16,
+              "hitsEnemy": 3,
+              "hitsSelf": 0,
+              "shotsExpired": 0,
+              "distanceMoved": 4155.732575084647,
+              "aliveFrames": 2617,
+              "emptyAmmoFrames": 0,
+              "pickupsCollected": 0,
+              "pickupsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0,
+                "shield": 0
+              },
+              "weaponShotsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponKillsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponSuicidesByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "shieldBlocks": 0,
+              "hitRate": 0.1875,
+              "emptyShotRatio": 0.8125,
+              "emptyAmmoFrameRatio": 0,
+              "suicideRate": 0
+            },
+            "sandbox": {
+              "calls": 659,
+              "totalTimeMs": 1043.0000000242144,
+              "maxTimeMs": 16.100000001490116,
+              "minTimeMs": 0,
+              "timeoutCount": 0,
+              "roundTimeoutCount": 0,
+              "consecutiveTimeouts": 0,
+              "errorCount": 0,
+              "roundErrorCount": 0,
+              "skippedCalls": 0,
+              "tripped": false,
+              "tripReason": null,
+              "lastError": null,
+              "compileError": null,
+              "avgTimeMs": 1.5827010622522222
+            }
+          }
+        ],
+        "rounds": [
+          {
+            "round": 1,
+            "seed": 2302851264,
+            "frames": 347,
+            "winnerId": null,
+            "winnerName": null,
+            "reason": "mutual_kill",
+            "scores": {
+              "p1": 0,
+              "p2": 0,
+              "p3": 0,
+              "p4": 0
+            },
+            "events": [
+              {
+                "type": "suicide",
+                "frame": 166,
+                "killerId": "p2",
+                "killerName": "glm_5_3_4p",
+                "victimId": "p2",
+                "victimName": "glm_5_3_4p",
+                "x": 662.9154189483506,
+                "y": 75.45950286676701,
+                "bounces": 1,
+                "bulletAge": 37,
+                "weaponKind": "normal",
+                "isSuicide": true
+              },
+              {
+                "type": "kill",
+                "frame": 192,
+                "killerId": "p2",
+                "killerName": "glm_5_3_4p",
+                "victimId": "p3",
+                "victimName": "kimi_k3_4p",
+                "x": 703.1552091976348,
+                "y": 196.3355139606872,
+                "bounces": 1,
+                "bulletAge": 27,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 345,
+                "killerId": "p4",
+                "killerName": "doubao_seed_2_1_pro_4p",
+                "victimId": "p1",
+                "victimName": "ds_flash_4p",
+                "x": 356.5054062726065,
+                "y": 454.0596700275385,
+                "bounces": 0,
+                "bulletAge": 56,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 347,
+                "killerId": "p1",
+                "killerName": "ds_flash_4p",
+                "victimId": "p4",
+                "victimName": "doubao_seed_2_1_pro_4p",
+                "x": 213.8482330851926,
+                "y": 435.8209317766525,
+                "bounces": 0,
+                "bulletAge": 42,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 2,
+            "seed": 2353184121,
+            "frames": 257,
+            "winnerId": "p2",
+            "winnerName": "glm_5_3_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 0,
+              "p2": 1,
+              "p3": 0,
+              "p4": 0
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 139,
+                "killerId": "p3",
+                "killerName": "kimi_k3_4p",
+                "victimId": "p1",
+                "victimName": "ds_flash_4p",
+                "x": 679.4027193321282,
+                "y": 195.68042014924347,
+                "bounces": 1,
+                "bulletAge": 46,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 143,
+                "killerId": "p2",
+                "killerName": "glm_5_3_4p",
+                "victimId": "p4",
+                "victimName": "doubao_seed_2_1_pro_4p",
+                "x": 210.418502185032,
+                "y": 435.3931979596119,
+                "bounces": 0,
+                "bulletAge": 34,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 167,
+                "killerId": "p1",
+                "killerName": "ds_flash_4p",
+                "victimId": "p3",
+                "victimName": "kimi_k3_4p",
+                "x": 635.2942958850315,
+                "y": 362.8949391680462,
+                "bounces": 1,
+                "bulletAge": 66,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 3,
+            "seed": 2336406502,
+            "frames": 287,
+            "winnerId": "p3",
+            "winnerName": "kimi_k3_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 0,
+              "p2": 1,
+              "p3": 1,
+              "p4": 0
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 119,
+                "killerId": "p1",
+                "killerName": "ds_flash_4p",
+                "victimId": "p2",
+                "victimName": "glm_5_3_4p",
+                "x": 440.7518204942302,
+                "y": 145.0368469688987,
+                "bounces": 1,
+                "bulletAge": 42,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "suicide",
+                "frame": 178,
+                "killerId": "p1",
+                "killerName": "ds_flash_4p",
+                "victimId": "p1",
+                "victimName": "ds_flash_4p",
+                "x": 491.8717919077084,
+                "y": 96.44011695416002,
+                "bounces": 1,
+                "bulletAge": 73,
+                "weaponKind": "normal",
+                "isSuicide": true
+              },
+              {
+                "type": "kill",
+                "frame": 197,
+                "killerId": "p2",
+                "killerName": "glm_5_3_4p",
+                "victimId": "p4",
+                "victimName": "doubao_seed_2_1_pro_4p",
+                "x": 324.79246601302566,
+                "y": 48.23566904155579,
+                "bounces": 3,
+                "bulletAge": 80,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 4,
+            "seed": 2386739359,
+            "frames": 304,
+            "winnerId": null,
+            "winnerName": null,
+            "reason": "mutual_kill",
+            "scores": {
+              "p1": 0,
+              "p2": 1,
+              "p3": 1,
+              "p4": 0
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 188,
+                "killerId": "p1",
+                "killerName": "ds_flash_4p",
+                "victimId": "p3",
+                "victimName": "kimi_k3_4p",
+                "x": 605.6985451719314,
+                "y": 366.24990515288175,
+                "bounces": 1,
+                "bulletAge": 35,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 226,
+                "killerId": "p3",
+                "killerName": "kimi_k3_4p",
+                "victimId": "p1",
+                "victimName": "ds_flash_4p",
+                "x": 669.7343199456493,
+                "y": 291.41601853218447,
+                "bounces": 1,
+                "bulletAge": 45,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 248,
+                "killerId": "p2",
+                "killerName": "glm_5_3_4p",
+                "victimId": "p4",
+                "victimName": "doubao_seed_2_1_pro_4p",
+                "x": 133.48369765041897,
+                "y": 382.84513978317995,
+                "bounces": 0,
+                "bulletAge": 23,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "suicide",
+                "frame": 304,
+                "killerId": "p2",
+                "killerName": "glm_5_3_4p",
+                "victimId": "p2",
+                "victimName": "glm_5_3_4p",
+                "x": 180.79068723109705,
+                "y": 332.36685903715374,
+                "bounces": 3,
+                "bulletAge": 91,
+                "weaponKind": "normal",
+                "isSuicide": true
+              }
+            ]
+          },
+          {
+            "round": 5,
+            "seed": 2369961740,
+            "frames": 297,
+            "winnerId": "p2",
+            "winnerName": "glm_5_3_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 0,
+              "p2": 2,
+              "p3": 1,
+              "p4": 0
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 133,
+                "killerId": "p1",
+                "killerName": "ds_flash_4p",
+                "victimId": "p4",
+                "victimName": "doubao_seed_2_1_pro_4p",
+                "x": 72.27043073444672,
+                "y": 294.5446257300536,
+                "bounces": 1,
+                "bulletAge": 44,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "suicide",
+                "frame": 135,
+                "killerId": "p1",
+                "killerName": "ds_flash_4p",
+                "victimId": "p1",
+                "victimName": "ds_flash_4p",
+                "x": 187.6550638512606,
+                "y": 259.3513952885563,
+                "bounces": 1,
+                "bulletAge": 94,
+                "weaponKind": "normal",
+                "isSuicide": true
+              },
+              {
+                "type": "suicide",
+                "frame": 207,
+                "killerId": "p3",
+                "killerName": "kimi_k3_4p",
+                "victimId": "p3",
+                "victimName": "kimi_k3_4p",
+                "x": 113.29314848223483,
+                "y": 185.79350451215572,
+                "bounces": 8,
+                "bulletAge": 158,
+                "weaponKind": "normal",
+                "isSuicide": true
+              }
+            ]
+          },
+          {
+            "round": 6,
+            "seed": 2420294597,
+            "frames": 253,
+            "winnerId": "p1",
+            "winnerName": "ds_flash_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 1,
+              "p2": 2,
+              "p3": 1,
+              "p4": 0
+            },
+            "events": [
+              {
+                "type": "suicide",
+                "frame": 152,
+                "killerId": "p3",
+                "killerName": "kimi_k3_4p",
+                "victimId": "p3",
+                "victimName": "kimi_k3_4p",
+                "x": 293.8140427043948,
+                "y": 124.87308551159752,
+                "bounces": 1,
+                "bulletAge": 83,
+                "weaponKind": "normal",
+                "isSuicide": true
+              },
+              {
+                "type": "suicide",
+                "frame": 161,
+                "killerId": "p2",
+                "killerName": "glm_5_3_4p",
+                "victimId": "p2",
+                "victimName": "glm_5_3_4p",
+                "x": 654.8732368190033,
+                "y": 339.8048684488798,
+                "bounces": 1,
+                "bulletAge": 36,
+                "weaponKind": "normal",
+                "isSuicide": true
+              },
+              {
+                "type": "kill",
+                "frame": 163,
+                "killerId": "p2",
+                "killerName": "glm_5_3_4p",
+                "victimId": "p4",
+                "victimName": "doubao_seed_2_1_pro_4p",
+                "x": 675.4104286985333,
+                "y": 320.1146103098929,
+                "bounces": 0,
+                "bulletAge": 2,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 7,
+            "seed": 2403516978,
+            "frames": 342,
+            "winnerId": "p1",
+            "winnerName": "ds_flash_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 2,
+              "p2": 2,
+              "p3": 1,
+              "p4": 0
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 214,
+                "killerId": "p1",
+                "killerName": "ds_flash_4p",
+                "victimId": "p2",
+                "victimName": "glm_5_3_4p",
+                "x": 87.67355333417608,
+                "y": 46.932488015293565,
+                "bounces": 1,
+                "bulletAge": 33,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 241,
+                "killerId": "p4",
+                "killerName": "doubao_seed_2_1_pro_4p",
+                "victimId": "p3",
+                "victimName": "kimi_k3_4p",
+                "x": 431.22040081281136,
+                "y": 135.86052666869165,
+                "bounces": 1,
+                "bulletAge": 56,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 252,
+                "killerId": "p3",
+                "killerName": "kimi_k3_4p",
+                "victimId": "p4",
+                "victimName": "doubao_seed_2_1_pro_4p",
+                "x": 396.88989486718725,
+                "y": 25.792539895424603,
+                "bounces": 0,
+                "bulletAge": 23,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 8,
+            "seed": 2453849835,
+            "frames": 357,
+            "winnerId": null,
+            "winnerName": null,
+            "reason": "mutual_kill",
+            "scores": {
+              "p1": 2,
+              "p2": 2,
+              "p3": 1,
+              "p4": 0
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 122,
+                "killerId": "p1",
+                "killerName": "ds_flash_4p",
+                "victimId": "p4",
+                "victimName": "doubao_seed_2_1_pro_4p",
+                "x": 506.9792293859653,
+                "y": 189.20662428986904,
+                "bounces": 0,
+                "bulletAge": 33,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 182,
+                "killerId": "p2",
+                "killerName": "glm_5_3_4p",
+                "victimId": "p1",
+                "victimName": "ds_flash_4p",
+                "x": 557.4195320199801,
+                "y": 207.0813493271209,
+                "bounces": 0,
+                "bulletAge": 49,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 273,
+                "killerId": "p1",
+                "killerName": "ds_flash_4p",
+                "victimId": "p3",
+                "victimName": "kimi_k3_4p",
+                "x": 170.62210815968214,
+                "y": 23.03032096308031,
+                "bounces": 3,
+                "bulletAge": 200,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 357,
+                "killerId": "p1",
+                "killerName": "ds_flash_4p",
+                "victimId": "p2",
+                "victimName": "glm_5_3_4p",
+                "x": 506.77203826168096,
+                "y": 125.2982379099659,
+                "bounces": 6,
+                "bulletAge": 192,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 9,
+            "seed": 2437072216,
+            "frames": 285,
+            "winnerId": "p3",
+            "winnerName": "kimi_k3_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 2,
+              "p2": 2,
+              "p3": 2,
+              "p4": 0
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 104,
+                "killerId": "p2",
+                "killerName": "glm_5_3_4p",
+                "victimId": "p4",
+                "victimName": "doubao_seed_2_1_pro_4p",
+                "x": 196.5308512436283,
+                "y": 85.53040211329498,
+                "bounces": 0,
+                "bulletAge": 15,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 179,
+                "killerId": "p2",
+                "killerName": "glm_5_3_4p",
+                "victimId": "p1",
+                "victimName": "ds_flash_4p",
+                "x": 545.742683374903,
+                "y": 22.86225399181489,
+                "bounces": 0,
+                "bulletAge": 106,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 195,
+                "killerId": "p1",
+                "killerName": "ds_flash_4p",
+                "victimId": "p2",
+                "victimName": "glm_5_3_4p",
+                "x": 313.641093327821,
+                "y": 43.17153467568287,
+                "bounces": 0,
+                "bulletAge": 74,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 10,
+            "seed": 67707344,
+            "frames": 458,
+            "winnerId": "p3",
+            "winnerName": "kimi_k3_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 2,
+              "p2": 2,
+              "p3": 3,
+              "p4": 0
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 76,
+                "killerId": "p1",
+                "killerName": "ds_flash_4p",
+                "victimId": "p2",
+                "victimName": "glm_5_3_4p",
+                "x": 346.3387785933837,
+                "y": 286.3388141165441,
+                "bounces": 1,
+                "bulletAge": 59,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 183,
+                "killerId": "p1",
+                "killerName": "ds_flash_4p",
+                "victimId": "p4",
+                "victimName": "doubao_seed_2_1_pro_4p",
+                "x": 397.2630827685404,
+                "y": 278.9935817244894,
+                "bounces": 0,
+                "bulletAge": 38,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 368,
+                "killerId": "p3",
+                "killerName": "kimi_k3_4p",
+                "victimId": "p1",
+                "victimName": "ds_flash_4p",
+                "x": 281.58417482247194,
+                "y": 316.996276657087,
+                "bounces": 0,
+                "bulletAge": 15,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 11,
+            "seed": 84484963,
+            "frames": 408,
+            "winnerId": null,
+            "winnerName": null,
+            "reason": "mutual_kill",
+            "scores": {
+              "p1": 2,
+              "p2": 2,
+              "p3": 3,
+              "p4": 0
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 337,
+                "killerId": "p3",
+                "killerName": "kimi_k3_4p",
+                "victimId": "p4",
+                "victimName": "doubao_seed_2_1_pro_4p",
+                "x": 551.9201476240037,
+                "y": 361.32939749795906,
+                "bounces": 3,
+                "bulletAge": 164,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 370,
+                "killerId": "p1",
+                "killerName": "ds_flash_4p",
+                "victimId": "p2",
+                "victimName": "glm_5_3_4p",
+                "x": 505.5086270294897,
+                "y": 107.60421944209605,
+                "bounces": 0,
+                "bulletAge": 17,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "suicide",
+                "frame": 390,
+                "killerId": "p1",
+                "killerName": "ds_flash_4p",
+                "victimId": "p1",
+                "victimName": "ds_flash_4p",
+                "x": 521.123667081197,
+                "y": 48.43373852084861,
+                "bounces": 2,
+                "bulletAge": 61,
+                "weaponKind": "normal",
+                "isSuicide": true
+              },
+              {
+                "type": "suicide",
+                "frame": 408,
+                "killerId": "p3",
+                "killerName": "kimi_k3_4p",
+                "victimId": "p3",
+                "victimName": "kimi_k3_4p",
+                "x": 435.2636693542144,
+                "y": 362.32802723611235,
+                "bounces": 2,
+                "bulletAge": 167,
+                "weaponKind": "normal",
+                "isSuicide": true
+              }
+            ]
+          },
+          {
+            "round": 12,
+            "seed": 101262582,
+            "frames": 304,
+            "winnerId": "p3",
+            "winnerName": "kimi_k3_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 2,
+              "p2": 2,
+              "p3": 4,
+              "p4": 0
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 99,
+                "killerId": "p4",
+                "killerName": "doubao_seed_2_1_pro_4p",
+                "victimId": "p1",
+                "victimName": "ds_flash_4p",
+                "x": 293.40335772109967,
+                "y": 323.1773542182061,
+                "bounces": 0,
+                "bulletAge": 22,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 163,
+                "killerId": "p2",
+                "killerName": "glm_5_3_4p",
+                "victimId": "p4",
+                "victimName": "doubao_seed_2_1_pro_4p",
+                "x": 390.96400099936307,
+                "y": 270.69140007686207,
+                "bounces": 0,
+                "bulletAge": 6,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 214,
+                "killerId": "p3",
+                "killerName": "kimi_k3_4p",
+                "victimId": "p2",
+                "victimName": "glm_5_3_4p",
+                "x": 361.2437312675517,
+                "y": 256.0299300012881,
+                "bounces": 2,
+                "bulletAge": 93,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 13,
+            "seed": 118040201,
+            "frames": 315,
+            "winnerId": "p3",
+            "winnerName": "kimi_k3_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 2,
+              "p2": 2,
+              "p3": 5,
+              "p4": 0
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 68,
+                "killerId": "p1",
+                "killerName": "ds_flash_4p",
+                "victimId": "p2",
+                "victimName": "glm_5_3_4p",
+                "x": 669.2665590387654,
+                "y": 324.5267121965324,
+                "bounces": 0,
+                "bulletAge": 39,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 81,
+                "killerId": "p2",
+                "killerName": "glm_5_3_4p",
+                "victimId": "p1",
+                "victimName": "ds_flash_4p",
+                "x": 674.0806393706205,
+                "y": 225.32703296982905,
+                "bounces": 0,
+                "bulletAge": 24,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 225,
+                "killerId": "p3",
+                "killerName": "kimi_k3_4p",
+                "victimId": "p4",
+                "victimName": "doubao_seed_2_1_pro_4p",
+                "x": 43.39161185408533,
+                "y": 278.9774135498219,
+                "bounces": 0,
+                "bulletAge": 24,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "stageNumber": 5,
+      "stageId": "grand_final",
+      "title": "🏆 四大家族总决赛",
+      "players": [
+        "GPT Sol",
+        "Gemini Carbon",
+        "Claude Fable",
+        "Kimi K3"
+      ],
+      "startSec": 767.52,
+      "startMMSS": "12:48",
+      "endSec": 890.93,
+      "endMMSS": "14:51",
+      "bracketOpenSec": 893.06,
+      "bracketOpenMMSS": "14:53",
+      "bracketCloseSec": 899.56,
+      "bracketCloseMMSS": "15:00",
+      "bannerText": "🏆 Gemini Carbon 赢得比赛 · 夺得总冠军！四大家族族长争霸 圆满完赛 · 末局比分 0 : 5 : 1 : 0 · 按 B 或点击「🏆 最终赛果」查看完整对阵图",
+      "summary": {
+        "seed": 20261206,
+        "env": {
+          "cell": 80,
+          "baseCell": 40,
+          "wide": true,
+          "tankR": 9,
+          "bspd": 3.4,
+          "vmax": 2.4,
+          "acc": 0.22,
+          "fric": 0.9,
+          "turn": 0.055,
+          "bmax": 5,
+          "fcool": 10,
+          "blife": 600,
+          "selfSafe": 20,
+          "aiEvery": 4,
+          "powerupsEnabled": false,
+          "powerups": {
+            "enabled": false,
+            "pool": [
+              "laser",
+              "frag",
+              "homing",
+              "shotgun"
+            ],
+            "pickupR": 11,
+            "firstSpawnFrame": 180,
+            "spawnInterval": 360,
+            "maxOnField": 3,
+            "pickupLife": 900,
+            "laserMaxBounces": 4,
+            "laserMaxRange": 900,
+            "laserHitDist": 11,
+            "laserVisualFrames": 14,
+            "fragSpeed": 3,
+            "fragLife": 240,
+            "fragR": 4,
+            "fragDetonateMinAge": 8,
+            "shrapnelCount": 8,
+            "shrapnelSpeed": 4.6,
+            "shrapnelLife": 90,
+            "shrapnelR": 2.5,
+            "homingSpeed": 2.9,
+            "homingLife": 480,
+            "homingR": 3.5,
+            "homingArmAge": 36,
+            "homingTurn": 0.085,
+            "homingRepathEvery": 4,
+            "shotgunCount": 5,
+            "shotgunSpread": [
+              -0.24,
+              -0.12,
+              0,
+              0.12,
+              0.24
+            ],
+            "shotgunSpeed": 4.2,
+            "shotgunInheritVel": 0.25,
+            "shotgunLife": 135,
+            "shotgunR": 2.5,
+            "shotgunSelfSafe": 16,
+            "shotgunCooldown": 16,
+            "shieldDuration": 600,
+            "shieldBreakInvuln": 18
+          }
+        },
+        "powerups": {
+          "enabled": false,
+          "pool": [
+            "laser",
+            "frag",
+            "homing",
+            "shotgun"
+          ],
+          "pickupR": 11,
+          "firstSpawnFrame": 180,
+          "spawnInterval": 360,
+          "maxOnField": 3,
+          "pickupLife": 900,
+          "laserMaxBounces": 4,
+          "laserMaxRange": 900,
+          "laserHitDist": 11,
+          "laserVisualFrames": 14,
+          "fragSpeed": 3,
+          "fragLife": 240,
+          "fragR": 4,
+          "fragDetonateMinAge": 8,
+          "shrapnelCount": 8,
+          "shrapnelSpeed": 4.6,
+          "shrapnelLife": 90,
+          "shrapnelR": 2.5,
+          "homingSpeed": 2.9,
+          "homingLife": 480,
+          "homingR": 3.5,
+          "homingArmAge": 36,
+          "homingTurn": 0.085,
+          "homingRepathEvery": 4,
+          "shotgunCount": 5,
+          "shotgunSpread": [
+            -0.24,
+            -0.12,
+            0,
+            0.12,
+            0.24
+          ],
+          "shotgunSpeed": 4.2,
+          "shotgunInheritVel": 0.25,
+          "shotgunLife": 135,
+          "shotgunR": 2.5,
+          "shotgunSelfSafe": 16,
+          "shotgunCooldown": 16,
+          "shieldDuration": 600,
+          "shieldBreakInvuln": 18
+        },
+        "arena": {
+          "width": 720,
+          "height": 480,
+          "wallThick": 4
+        },
+        "firstTo": 5,
+        "endMode": "first_to",
+        "targetValue": 5,
+        "roundScoring": "survival",
+        "overtimeRounds": 0,
+        "isOvertime": false,
+        "maxRoundFrames": 2700,
+        "roundsPlayed": 6,
+        "totalFrames": 6396,
+        "matchOver": true,
+        "winnerId": "p2",
+        "winnerName": "gemini_4_carbon_4p",
+        "players": [
+          {
+            "id": "p1",
+            "name": "gpt_6_2_sol_4p",
+            "color": "#10b981",
+            "score": 0,
+            "wonMatch": false,
+            "stats": {
+              "roundsPlayed": 6,
+              "roundsWon": 0,
+              "roundsDrawn": 0,
+              "kills": 2,
+              "bankShotKills": 1,
+              "deaths": 6,
+              "suicides": 0,
+              "shotsFired": 24,
+              "hitsEnemy": 2,
+              "hitsSelf": 0,
+              "shotsExpired": 13,
+              "distanceMoved": 4509.565756945129,
+              "aliveFrames": 3134,
+              "emptyAmmoFrames": 428,
+              "pickupsCollected": 0,
+              "pickupsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0,
+                "shield": 0
+              },
+              "weaponShotsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponKillsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponSuicidesByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "shieldBlocks": 0,
+              "hitRate": 0.08333333333333333,
+              "emptyShotRatio": 0.9166666666666666,
+              "emptyAmmoFrameRatio": 0.13656668793873644,
+              "suicideRate": 0
+            },
+            "sandbox": {
+              "calls": 786,
+              "totalTimeMs": 729.8999999724329,
+              "maxTimeMs": 7.599999999627471,
+              "minTimeMs": 0.3999999985098839,
+              "timeoutCount": 0,
+              "roundTimeoutCount": 0,
+              "consecutiveTimeouts": 0,
+              "errorCount": 0,
+              "roundErrorCount": 0,
+              "skippedCalls": 0,
+              "tripped": false,
+              "tripReason": null,
+              "lastError": null,
+              "compileError": null,
+              "avgTimeMs": 0.9286259541634005
+            }
+          },
+          {
+            "id": "p2",
+            "name": "gemini_4_carbon_4p",
+            "color": "#9333ea",
+            "score": 5,
+            "wonMatch": true,
+            "stats": {
+              "roundsPlayed": 6,
+              "roundsWon": 5,
+              "roundsDrawn": 0,
+              "kills": 5,
+              "bankShotKills": 3,
+              "deaths": 1,
+              "suicides": 0,
+              "shotsFired": 30,
+              "hitsEnemy": 5,
+              "hitsSelf": 0,
+              "shotsExpired": 11,
+              "distanceMoved": 7897.193951653763,
+              "aliveFrames": 6306,
+              "emptyAmmoFrames": 418,
+              "pickupsCollected": 0,
+              "pickupsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0,
+                "shield": 0
+              },
+              "weaponShotsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponKillsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponSuicidesByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "shieldBlocks": 0,
+              "hitRate": 0.16666666666666666,
+              "emptyShotRatio": 0.8333333333333334,
+              "emptyAmmoFrameRatio": 0.0662860767522994,
+              "suicideRate": 0
+            },
+            "sandbox": {
+              "calls": 1579,
+              "totalTimeMs": 833.5999999735504,
+              "maxTimeMs": 4.400000000372529,
+              "minTimeMs": 0,
+              "timeoutCount": 0,
+              "roundTimeoutCount": 0,
+              "consecutiveTimeouts": 0,
+              "errorCount": 0,
+              "roundErrorCount": 0,
+              "skippedCalls": 0,
+              "tripped": false,
+              "tripReason": null,
+              "lastError": null,
+              "compileError": null,
+              "avgTimeMs": 0.5279290690142815
+            }
+          },
+          {
+            "id": "p3",
+            "name": "claude_fable_5_2_4p",
+            "color": "#f97316",
+            "score": 1,
+            "wonMatch": false,
+            "stats": {
+              "roundsPlayed": 6,
+              "roundsWon": 1,
+              "roundsDrawn": 0,
+              "kills": 6,
+              "bankShotKills": 4,
+              "deaths": 5,
+              "suicides": 1,
+              "shotsFired": 50,
+              "hitsEnemy": 6,
+              "hitsSelf": 1,
+              "shotsExpired": 23,
+              "distanceMoved": 5826.494184235531,
+              "aliveFrames": 5346,
+              "emptyAmmoFrames": 2815,
+              "pickupsCollected": 0,
+              "pickupsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0,
+                "shield": 0
+              },
+              "weaponShotsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponKillsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponSuicidesByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "shieldBlocks": 0,
+              "hitRate": 0.12,
+              "emptyShotRatio": 0.86,
+              "emptyAmmoFrameRatio": 0.5265619154508043,
+              "suicideRate": 0.2
+            },
+            "sandbox": {
+              "calls": 1338,
+              "totalTimeMs": 500.8000000268221,
+              "maxTimeMs": 3.799999998882413,
+              "minTimeMs": 0,
+              "timeoutCount": 0,
+              "roundTimeoutCount": 0,
+              "consecutiveTimeouts": 0,
+              "errorCount": 0,
+              "roundErrorCount": 0,
+              "skippedCalls": 0,
+              "tripped": false,
+              "tripReason": null,
+              "lastError": null,
+              "compileError": null,
+              "avgTimeMs": 0.3742899850723633
+            }
+          },
+          {
+            "id": "p4",
+            "name": "kimi_k3_4p",
+            "color": "#ec4899",
+            "score": 0,
+            "wonMatch": false,
+            "stats": {
+              "roundsPlayed": 6,
+              "roundsWon": 0,
+              "roundsDrawn": 0,
+              "kills": 2,
+              "bankShotKills": 2,
+              "deaths": 6,
+              "suicides": 2,
+              "shotsFired": 32,
+              "hitsEnemy": 2,
+              "hitsSelf": 2,
+              "shotsExpired": 14,
+              "distanceMoved": 4105.60799377182,
+              "aliveFrames": 3013,
+              "emptyAmmoFrames": 1428,
+              "pickupsCollected": 0,
+              "pickupsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0,
+                "shield": 0
+              },
+              "weaponShotsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponKillsByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "weaponSuicidesByType": {
+                "laser": 0,
+                "frag": 0,
+                "homing": 0,
+                "shotgun": 0
+              },
+              "shieldBlocks": 0,
+              "hitRate": 0.0625,
+              "emptyShotRatio": 0.875,
+              "emptyAmmoFrameRatio": 0.473946232990375,
+              "suicideRate": 0.3333333333333333
+            },
+            "sandbox": {
+              "calls": 755,
+              "totalTimeMs": 3670.8000000193715,
+              "maxTimeMs": 9,
+              "minTimeMs": 2.599999999627471,
+              "timeoutCount": 0,
+              "roundTimeoutCount": 0,
+              "consecutiveTimeouts": 0,
+              "errorCount": 0,
+              "roundErrorCount": 0,
+              "skippedCalls": 0,
+              "tripped": false,
+              "tripReason": null,
+              "lastError": null,
+              "compileError": null,
+              "avgTimeMs": 4.861986754992545
+            }
+          }
+        ],
+        "rounds": [
+          {
+            "round": 1,
+            "seed": 1525906401,
+            "frames": 647,
+            "winnerId": "p2",
+            "winnerName": "gemini_4_carbon_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 0,
+              "p2": 1,
+              "p3": 0,
+              "p4": 0
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 205,
+                "killerId": "p3",
+                "killerName": "claude_fable_5_2_4p",
+                "victimId": "p1",
+                "victimName": "gpt_6_2_sol_4p",
+                "x": 652.6110846894005,
+                "y": 273.70895226900126,
+                "bounces": 1,
+                "bulletAge": 44,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 491,
+                "killerId": "p2",
+                "killerName": "gemini_4_carbon_4p",
+                "victimId": "p3",
+                "victimName": "claude_fable_5_2_4p",
+                "x": 707,
+                "y": 273.5108362127918,
+                "bounces": 1,
+                "bulletAge": 64,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 557,
+                "killerId": "p3",
+                "killerName": "claude_fable_5_2_4p",
+                "victimId": "p4",
+                "victimName": "kimi_k3_4p",
+                "x": 661.4714975415637,
+                "y": 16.033065571856273,
+                "bounces": 12,
+                "bulletAge": 368,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 2,
+            "seed": 1475573544,
+            "frames": 489,
+            "winnerId": "p2",
+            "winnerName": "gemini_4_carbon_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 0,
+              "p2": 2,
+              "p3": 0,
+              "p4": 0
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 192,
+                "killerId": "p1",
+                "killerName": "gpt_6_2_sol_4p",
+                "victimId": "p3",
+                "victimName": "claude_fable_5_2_4p",
+                "x": 14.53921409203722,
+                "y": 13.095297624745017,
+                "bounces": 3,
+                "bulletAge": 91,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 310,
+                "killerId": "p3",
+                "killerName": "claude_fable_5_2_4p",
+                "victimId": "p1",
+                "victimName": "gpt_6_2_sol_4p",
+                "x": 339.11972042124495,
+                "y": 26.08963752076975,
+                "bounces": 2,
+                "bulletAge": 257,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "suicide",
+                "frame": 399,
+                "killerId": "p4",
+                "killerName": "kimi_k3_4p",
+                "victimId": "p4",
+                "victimName": "kimi_k3_4p",
+                "x": 212.11848191898167,
+                "y": 438.8439851177521,
+                "bounces": 7,
+                "bulletAge": 210,
+                "weaponKind": "normal",
+                "isSuicide": true
+              }
+            ]
+          },
+          {
+            "round": 3,
+            "seed": 1492351163,
+            "frames": 1002,
+            "winnerId": "p2",
+            "winnerName": "gemini_4_carbon_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 0,
+              "p2": 3,
+              "p3": 0,
+              "p4": 0
+            },
+            "events": [
+              {
+                "type": "suicide",
+                "frame": 585,
+                "killerId": "p3",
+                "killerName": "claude_fable_5_2_4p",
+                "victimId": "p3",
+                "victimName": "claude_fable_5_2_4p",
+                "x": 217.59196206142133,
+                "y": 145.3041899651873,
+                "bounces": 17,
+                "bulletAge": 532,
+                "weaponKind": "normal",
+                "isSuicide": true
+              },
+              {
+                "type": "kill",
+                "frame": 787,
+                "killerId": "p4",
+                "killerName": "kimi_k3_4p",
+                "victimId": "p1",
+                "victimName": "gpt_6_2_sol_4p",
+                "x": 221.18112423718503,
+                "y": 144.7494716631124,
+                "bounces": 3,
+                "bulletAge": 170,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 912,
+                "killerId": "p2",
+                "killerName": "gemini_4_carbon_4p",
+                "victimId": "p4",
+                "victimName": "kimi_k3_4p",
+                "x": 217.8852009665389,
+                "y": 101.7846623924925,
+                "bounces": 0,
+                "bulletAge": 31,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 4,
+            "seed": 1576239258,
+            "frames": 1474,
+            "winnerId": "p2",
+            "winnerName": "gemini_4_carbon_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 0,
+              "p2": 4,
+              "p3": 0,
+              "p4": 0
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 244,
+                "killerId": "p1",
+                "killerName": "gpt_6_2_sol_4p",
+                "victimId": "p4",
+                "victimName": "kimi_k3_4p",
+                "x": 81.34489675756103,
+                "y": 464.0333630173816,
+                "bounces": 0,
+                "bulletAge": 31,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 350,
+                "killerId": "p4",
+                "killerName": "kimi_k3_4p",
+                "victimId": "p1",
+                "victimName": "gpt_6_2_sol_4p",
+                "x": 142.71434451233193,
+                "y": 325.97575347800336,
+                "bounces": 6,
+                "bulletAge": 257,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 1384,
+                "killerId": "p2",
+                "killerName": "gemini_4_carbon_4p",
+                "victimId": "p3",
+                "victimName": "claude_fable_5_2_4p",
+                "x": 468.9011483090049,
+                "y": 432.0625008166968,
+                "bounces": 11,
+                "bulletAge": 395,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 5,
+            "seed": 1593016877,
+            "frames": 1646,
+            "winnerId": "p3",
+            "winnerName": "claude_fable_5_2_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 0,
+              "p2": 4,
+              "p3": 1,
+              "p4": 0
+            },
+            "events": [
+              {
+                "type": "suicide",
+                "frame": 281,
+                "killerId": "p4",
+                "killerName": "kimi_k3_4p",
+                "victimId": "p4",
+                "victimName": "kimi_k3_4p",
+                "x": 428.2455668814998,
+                "y": 376.665072734648,
+                "bounces": 5,
+                "bulletAge": 148,
+                "weaponKind": "normal",
+                "isSuicide": true
+              },
+              {
+                "type": "kill",
+                "frame": 1327,
+                "killerId": "p2",
+                "killerName": "gemini_4_carbon_4p",
+                "victimId": "p1",
+                "victimName": "gpt_6_2_sol_4p",
+                "x": 434.94877521866675,
+                "y": 162.84136692961147,
+                "bounces": 2,
+                "bulletAge": 166,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 1556,
+                "killerId": "p3",
+                "killerName": "claude_fable_5_2_4p",
+                "victimId": "p2",
+                "victimName": "gemini_4_carbon_4p",
+                "x": 549.0469046479719,
+                "y": 245.4464533076611,
+                "bounces": 0,
+                "bulletAge": 7,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          },
+          {
+            "round": 6,
+            "seed": 1542684020,
+            "frames": 1138,
+            "winnerId": "p2",
+            "winnerName": "gemini_4_carbon_4p",
+            "reason": "elimination",
+            "scores": {
+              "p1": 0,
+              "p2": 5,
+              "p3": 1,
+              "p4": 0
+            },
+            "events": [
+              {
+                "type": "kill",
+                "frame": 155,
+                "killerId": "p3",
+                "killerName": "claude_fable_5_2_4p",
+                "victimId": "p1",
+                "victimName": "gpt_6_2_sol_4p",
+                "x": 182.79501984419502,
+                "y": 334.247082620257,
+                "bounces": 0,
+                "bulletAge": 34,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 620,
+                "killerId": "p3",
+                "killerName": "claude_fable_5_2_4p",
+                "victimId": "p4",
+                "victimName": "kimi_k3_4p",
+                "x": 196.76695694337772,
+                "y": 81.11369941971435,
+                "bounces": 21,
+                "bulletAge": 531,
+                "weaponKind": "normal",
+                "isSuicide": false
+              },
+              {
+                "type": "kill",
+                "frame": 1048,
+                "killerId": "p2",
+                "killerName": "gemini_4_carbon_4p",
+                "victimId": "p3",
+                "victimName": "claude_fable_5_2_4p",
+                "x": 387.10405225089994,
+                "y": 135.07577094538516,
+                "bounces": 0,
+                "bulletAge": 19,
+                "weaponKind": "normal",
+                "isSuicide": false
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "keyEvents": [
+    {
+      "type": "suicide",
+      "t": 6.44,
+      "mmss": "00:06",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 9.82,
+      "mmss": "00:10",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "suicide",
+      "t": 16.5,
+      "mmss": "00:17",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 17.93,
+      "mmss": "00:18",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "suicide",
+      "t": 23.87,
+      "mmss": "00:24",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 26.26,
+      "mmss": "00:26",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "suicide",
+      "t": 32.78,
+      "mmss": "00:33",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 34.43,
+      "mmss": "00:34",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 42.29,
+      "mmss": "00:42",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "suicide",
+      "t": 42.36,
+      "mmss": "00:42",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 43.35,
+      "mmss": "00:43",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "suicide",
+      "t": 49.14,
+      "mmss": "00:49",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 54.73,
+      "mmss": "00:55",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 68.17,
+      "mmss": "01:08",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 68.2,
+      "mmss": "01:08",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 92.52,
+      "mmss": "01:33",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 149.15,
+      "mmss": "02:29",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "suicide",
+      "t": 160.76,
+      "mmss": "02:41",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 181.75,
+      "mmss": "03:02",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 182.29,
+      "mmss": "03:02",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 182.83,
+      "mmss": "03:03",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 208.54,
+      "mmss": "03:29",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 225.72,
+      "mmss": "03:46",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 241.87,
+      "mmss": "04:02",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 243.53,
+      "mmss": "04:04",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 270.89,
+      "mmss": "04:31",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 271.31,
+      "mmss": "04:31",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 318.79,
+      "mmss": "05:19",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 318.87,
+      "mmss": "05:19",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 353.61,
+      "mmss": "05:54",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 366.05,
+      "mmss": "06:06",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 366.22,
+      "mmss": "06:06",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 378.11,
+      "mmss": "06:18",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 381.9,
+      "mmss": "06:22",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 411.18,
+      "mmss": "06:51",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 429.19,
+      "mmss": "07:09",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 444.42,
+      "mmss": "07:24",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 448.63,
+      "mmss": "07:29",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 456.69,
+      "mmss": "07:37",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "suicide",
+      "t": 460.94,
+      "mmss": "07:41",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 468.2,
+      "mmss": "07:48",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 477.48,
+      "mmss": "07:57",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 485.35,
+      "mmss": "08:05",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 490.5,
+      "mmss": "08:11",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 490.99,
+      "mmss": "08:11",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 499.37,
+      "mmss": "08:19",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 507.93,
+      "mmss": "08:28",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 516.61,
+      "mmss": "08:37",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 525.35,
+      "mmss": "08:45",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 526.69,
+      "mmss": "08:47",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "suicide",
+      "t": 535.96,
+      "mmss": "08:56",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 541.27,
+      "mmss": "09:01",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "suicide",
+      "t": 554.87,
+      "mmss": "09:15",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 566.64,
+      "mmss": "09:27",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 577.09,
+      "mmss": "09:37",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 579.31,
+      "mmss": "09:39",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 589.03,
+      "mmss": "09:49",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "suicide",
+      "t": 594.63,
+      "mmss": "09:55",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 611.77,
+      "mmss": "10:12",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 612.42,
+      "mmss": "10:12",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 623.26,
+      "mmss": "10:23",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 628.38,
+      "mmss": "10:28",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 636.98,
+      "mmss": "10:37",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "suicide",
+      "t": 640.26,
+      "mmss": "10:40",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "suicide",
+      "t": 651.62,
+      "mmss": "10:52",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 652.05,
+      "mmss": "10:52",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 654.6,
+      "mmss": "10:55",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 654.63,
+      "mmss": "10:55",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 660.45,
+      "mmss": "11:00",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 660.51,
+      "mmss": "11:01",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 660.91,
+      "mmss": "11:01",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 667.94,
+      "mmss": "11:08",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "suicide",
+      "t": 668.92,
+      "mmss": "11:09",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 669.24,
+      "mmss": "11:09",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 677.25,
+      "mmss": "11:17",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 677.89,
+      "mmss": "11:18",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 678.24,
+      "mmss": "11:18",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "suicide",
+      "t": 679.17,
+      "mmss": "11:19",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 684.74,
+      "mmss": "11:25",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "suicide",
+      "t": 684.77,
+      "mmss": "11:25",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "suicide",
+      "t": 685.96,
+      "mmss": "11:26",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "suicide",
+      "t": 693.37,
+      "mmss": "11:33",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "suicide",
+      "t": 693.51,
+      "mmss": "11:34",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 693.54,
+      "mmss": "11:34",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 701.98,
+      "mmss": "11:42",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 702.43,
+      "mmss": "11:42",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 702.61,
+      "mmss": "11:43",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 709.69,
+      "mmss": "11:50",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 710.68,
+      "mmss": "11:51",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 712.2,
+      "mmss": "11:52",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 713.6,
+      "mmss": "11:54",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 719.02,
+      "mmss": "11:59",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 720.27,
+      "mmss": "12:00",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 720.53,
+      "mmss": "12:01",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 726.78,
+      "mmss": "12:07",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 728.57,
+      "mmss": "12:09",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 731.65,
+      "mmss": "12:12",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 742.18,
+      "mmss": "12:22",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 742.73,
+      "mmss": "12:23",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "suicide",
+      "t": 743.06,
+      "mmss": "12:23",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "suicide",
+      "t": 743.36,
+      "mmss": "12:23",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 748.61,
+      "mmss": "12:29",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 749.68,
+      "mmss": "12:30",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 750.53,
+      "mmss": "12:31",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 756.66,
+      "mmss": "12:37",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 756.88,
+      "mmss": "12:37",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 759.29,
+      "mmss": "12:39",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 770.94,
+      "mmss": "12:51",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 775.7,
+      "mmss": "12:56",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 776.79,
+      "mmss": "12:57",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 784.84,
+      "mmss": "13:05",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 786.8,
+      "mmss": "13:07",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "suicide",
+      "t": 788.27,
+      "mmss": "13:08",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "suicide",
+      "t": 802.86,
+      "mmss": "13:23",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 806.23,
+      "mmss": "13:26",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 808.3,
+      "mmss": "13:28",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 817.16,
+      "mmss": "13:37",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 818.92,
+      "mmss": "13:39",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 836.15,
+      "mmss": "13:56",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "suicide",
+      "t": 845.7,
+      "mmss": "14:06",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 863.13,
+      "mmss": "14:23",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 866.95,
+      "mmss": "14:27",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 874.49,
+      "mmss": "14:34",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 882.24,
+      "mmss": "14:42",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    },
+    {
+      "type": "kill",
+      "t": 889.37,
+      "mmss": "14:49",
+      "killer": null,
+      "victim": null,
+      "ricochet": false
+    }
+  ]
+}

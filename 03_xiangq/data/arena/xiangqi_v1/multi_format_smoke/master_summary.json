@@ -1,0 +1,221 @@
+{
+  "available": true,
+  "updated_at": "2026-12-02T10:04:30.042485+00:00",
+  "preset": "smoke",
+  "total_games": 98,
+  "leaderboard": [
+    {
+      "rank": 1,
+      "strategy_id": "gemini_4_neon",
+      "display_name": "gemini_4_neon",
+      "elo": 1545,
+      "ci95_low": 1342.6,
+      "ci95_high": 1780.1,
+      "games": 6,
+      "wins": 2,
+      "draws": 3,
+      "losses": 1,
+      "win_rate": 0.3333,
+      "score_rate": 0.5833,
+      "avg_ms": 39.44,
+      "p99_ms": 50.457,
+      "tactics_accuracy": 1.0,
+      "tags": [
+        "overseas"
+      ]
+    },
+    {
+      "rank": 2,
+      "strategy_id": "gpt_6_2_astra",
+      "display_name": "gpt_6_2_astra",
+      "elo": 1545,
+      "ci95_low": 1369.3,
+      "ci95_high": 1777.7,
+      "games": 6,
+      "wins": 2,
+      "draws": 3,
+      "losses": 1,
+      "win_rate": 0.3333,
+      "score_rate": 0.5833,
+      "avg_ms": 40.88,
+      "p99_ms": 42.751,
+      "tactics_accuracy": 1.0,
+      "tags": [
+        "overseas"
+      ]
+    },
+    {
+      "rank": 3,
+      "strategy_id": "gemini_4_hydrogen",
+      "display_name": "gemini_4_hydrogen",
+      "elo": 1500,
+      "ci95_low": 1251.0,
+      "ci95_high": 1694.3,
+      "games": 6,
+      "wins": 2,
+      "draws": 2,
+      "losses": 2,
+      "win_rate": 0.3333,
+      "score_rate": 0.5,
+      "avg_ms": 43.152,
+      "p99_ms": 50.012,
+      "tactics_accuracy": 1.0,
+      "tags": [
+        "overseas"
+      ]
+    },
+    {
+      "rank": 4,
+      "strategy_id": "gpt_6_2_sol",
+      "display_name": "gpt_6_2_sol",
+      "elo": 1409,
+      "ci95_low": 1208.6,
+      "ci95_high": 1565.8,
+      "games": 6,
+      "wins": 0,
+      "draws": 4,
+      "losses": 2,
+      "win_rate": 0.0,
+      "score_rate": 0.3333,
+      "avg_ms": 44.404,
+      "p99_ms": 45.785,
+      "tactics_accuracy": 1.0,
+      "tags": [
+        "overseas"
+      ]
+    }
+  ],
+  "h2h_matrix": {
+    "gemini_4_neon": {
+      "gemini_4_hydrogen": {
+        "wins": 1,
+        "draws": 0,
+        "losses": 1
+      },
+      "gpt_6_2_astra": {
+        "wins": 1,
+        "draws": 1,
+        "losses": 0
+      },
+      "gpt_6_2_sol": {
+        "wins": 0,
+        "draws": 2,
+        "losses": 0
+      }
+    },
+    "gemini_4_hydrogen": {
+      "gemini_4_neon": {
+        "wins": 1,
+        "draws": 0,
+        "losses": 1
+      },
+      "gpt_6_2_astra": {
+        "wins": 0,
+        "draws": 1,
+        "losses": 1
+      },
+      "gpt_6_2_sol": {
+        "wins": 1,
+        "draws": 1,
+        "losses": 0
+      }
+    },
+    "gpt_6_2_astra": {
+      "gemini_4_neon": {
+        "wins": 0,
+        "draws": 1,
+        "losses": 1
+      },
+      "gemini_4_hydrogen": {
+        "wins": 1,
+        "draws": 1,
+        "losses": 0
+      },
+      "gpt_6_2_sol": {
+        "wins": 1,
+        "draws": 1,
+        "losses": 0
+      }
+    },
+    "gpt_6_2_sol": {
+      "gemini_4_neon": {
+        "wins": 0,
+        "draws": 2,
+        "losses": 0
+      },
+      "gemini_4_hydrogen": {
+        "wins": 0,
+        "draws": 1,
+        "losses": 1
+      },
+      "gpt_6_2_astra": {
+        "wins": 0,
+        "draws": 1,
+        "losses": 1
+      }
+    }
+  },
+  "highlights": [
+    {
+      "rank": 1,
+      "replay_id": "hl_01_gemini_4_hydrogen_vs_gpt_6_2_astra_op_01",
+      "path": "data/replays/arena_finals_highlights/hl_01_gemini_4_hydrogen_vs_gpt_6_2_astra_op_01.jsonl",
+      "red": "gemini_4_hydrogen",
+      "black": "gpt_6_2_astra",
+      "opening_id": "op_01",
+      "winner": "RED",
+      "reason_code": "CHECKMATE",
+      "total_plies": 73,
+      "tension_score": 87.5,
+      "title": "gemini_4_hydrogen vs gpt_6_2_astra (RED · 73步)"
+    },
+    {
+      "rank": 2,
+      "replay_id": "hl_02_gemini_4_neon_vs_gpt_6_2_astra_op_01",
+      "path": "data/replays/arena_finals_highlights/hl_02_gemini_4_neon_vs_gpt_6_2_astra_op_01.jsonl",
+      "red": "gemini_4_neon",
+      "black": "gpt_6_2_astra",
+      "opening_id": "op_01",
+      "winner": "RED",
+      "reason_code": "CHECKMATE",
+      "total_plies": 73,
+      "tension_score": 80.0,
+      "title": "gemini_4_neon vs gpt_6_2_astra (RED · 73步)"
+    },
+    {
+      "rank": 3,
+      "replay_id": "hl_03_gpt_6_2_sol_vs_gpt_6_2_astra_op_01",
+      "path": "data/replays/arena_finals_highlights/hl_03_gpt_6_2_sol_vs_gpt_6_2_astra_op_01.jsonl",
+      "red": "gpt_6_2_sol",
+      "black": "gpt_6_2_astra",
+      "opening_id": "op_01",
+      "winner": "BLACK",
+      "reason_code": "CHECKMATE",
+      "total_plies": 72,
+      "tension_score": 77.5,
+      "title": "gpt_6_2_sol vs gpt_6_2_astra (BLACK · 72步)"
+    },
+    {
+      "rank": 4,
+      "replay_id": "hl_04_gpt_6_2_sol_vs_gemini_4_hydrogen_op_01",
+      "path": "data/replays/arena_finals_highlights/hl_04_gpt_6_2_sol_vs_gemini_4_hydrogen_op_01.jsonl",
+      "red": "gpt_6_2_sol",
+      "black": "gemini_4_hydrogen",
+      "opening_id": "op_01",
+      "winner": "BLACK",
+      "reason_code": "CHECKMATE",
+      "total_plies": 74,
+      "tension_score": 77.5,
+      "title": "gpt_6_2_sol vs gemini_4_hydrogen (BLACK · 74步)"
+    }
+  ],
+  "modules_completed": [
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M7"
+  ]
+}

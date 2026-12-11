@@ -1,0 +1,300 @@
+{
+  "generated_at": "2026-12-01T07:07:58.929249+00:00",
+  "count": 10,
+  "highlights": [
+    {
+      "rank": 1,
+      "filename": "highlight_01.jsonl",
+      "seed": 210161,
+      "rot": 2,
+      "dealer_seat": 1,
+      "drama_score": 140.0,
+      "reasons": [
+        "天胡",
+        "6番大牌",
+        "一炮多响",
+        "血战三家连胡",
+        "单局净胜≥24(48)"
+      ],
+      "seats": [
+        "claude_fable_5_2",
+        "ds_v4_pro",
+        "claude_sonnet_5_5",
+        "minimax_m3"
+      ],
+      "score_deltas": {
+        "0": -17,
+        "1": 48,
+        "2": -16,
+        "3": -15
+      },
+      "total_turns": 30,
+      "total_events": 68,
+      "file_bytes": 24627
+    },
+    {
+      "rank": 2,
+      "filename": "highlight_02.jsonl",
+      "seed": 210314,
+      "rot": 3,
+      "dealer_seat": 2,
+      "drama_score": 126.0,
+      "reasons": [
+        "呼叫转移+2",
+        "清一色",
+        "4番大牌",
+        "血战三家连胡",
+        "单局净胜≥24(34)"
+      ],
+      "seats": [
+        "claude_fable_5_2",
+        "ds_v4_pro",
+        "minimax_m3",
+        "claude_sonnet_5_5"
+      ],
+      "score_deltas": {
+        "0": -18,
+        "1": 4,
+        "2": 34,
+        "3": -20
+      },
+      "total_turns": 44,
+      "total_events": 97,
+      "file_bytes": 32215
+    },
+    {
+      "rank": 3,
+      "filename": "highlight_03.jsonl",
+      "seed": 210215,
+      "rot": 1,
+      "dealer_seat": 3,
+      "drama_score": 123.0,
+      "reasons": [
+        "清一色",
+        "5番大牌",
+        "血战三家连胡",
+        "单局净胜≥24(53)"
+      ],
+      "seats": [
+        "ds_v4_pro",
+        "claude_sonnet_5_5",
+        "minimax_m3",
+        "claude_fable_5_2"
+      ],
+      "score_deltas": {
+        "0": -37,
+        "1": 53,
+        "2": -17,
+        "3": 1
+      },
+      "total_turns": 40,
+      "total_events": 87,
+      "file_bytes": 31151
+    },
+    {
+      "rank": 4,
+      "filename": "highlight_04.jsonl",
+      "seed": 210468,
+      "rot": 1,
+      "dealer_seat": 0,
+      "drama_score": 121.0,
+      "reasons": [
+        "清一色",
+        "4番大牌",
+        "血战三家连胡",
+        "单局净胜≥24(51)"
+      ],
+      "seats": [
+        "minimax_m3",
+        "claude_sonnet_5_5",
+        "ds_v4_pro",
+        "claude_fable_5_2"
+      ],
+      "score_deltas": {
+        "0": -18,
+        "1": 51,
+        "2": -13,
+        "3": -20
+      },
+      "total_turns": 25,
+      "total_events": 56,
+      "file_bytes": 22504
+    },
+    {
+      "rank": 5,
+      "filename": "highlight_05.jsonl",
+      "seed": 210531,
+      "rot": 0,
+      "dealer_seat": 3,
+      "drama_score": 120.0,
+      "reasons": [
+        "清一色",
+        "4番大牌",
+        "血战三家连胡",
+        "单局净胜≥24(50)"
+      ],
+      "seats": [
+        "claude_sonnet_5_5",
+        "claude_fable_5_2",
+        "minimax_m3",
+        "ds_v4_pro"
+      ],
+      "score_deltas": {
+        "0": -16,
+        "1": -19,
+        "2": -15,
+        "3": 50
+      },
+      "total_turns": 42,
+      "total_events": 92,
+      "file_bytes": 31045
+    },
+    {
+      "rank": 6,
+      "filename": "highlight_06.jsonl",
+      "seed": 210161,
+      "rot": 0,
+      "dealer_seat": 1,
+      "drama_score": 118.0,
+      "reasons": [
+        "天胡",
+        "6番大牌",
+        "血战三家连胡",
+        "单局净胜≥24(48)"
+      ],
+      "seats": [
+        "claude_sonnet_5_5",
+        "minimax_m3",
+        "claude_fable_5_2",
+        "ds_v4_pro"
+      ],
+      "score_deltas": {
+        "0": -14,
+        "1": 48,
+        "2": -19,
+        "3": -15
+      },
+      "total_turns": 47,
+      "total_events": 100,
+      "file_bytes": 31751
+    },
+    {
+      "rank": 7,
+      "filename": "highlight_07.jsonl",
+      "seed": 210161,
+      "rot": 1,
+      "dealer_seat": 1,
+      "drama_score": 118.0,
+      "reasons": [
+        "天胡",
+        "清一色",
+        "6番大牌",
+        "血战三家连胡",
+        "单局净胜≥24(48)"
+      ],
+      "seats": [
+        "ds_v4_pro",
+        "claude_sonnet_5_5",
+        "minimax_m3",
+        "claude_fable_5_2"
+      ],
+      "score_deltas": {
+        "0": -15,
+        "1": 48,
+        "2": -25,
+        "3": -8
+      },
+      "total_turns": 46,
+      "total_events": 98,
+      "file_bytes": 31310
+    },
+    {
+      "rank": 8,
+      "filename": "highlight_08.jsonl",
+      "seed": 210581,
+      "rot": 3,
+      "dealer_seat": 1,
+      "drama_score": 118.0,
+      "reasons": [
+        "龙七对",
+        "4番大牌",
+        "血战三家连胡",
+        "单局净胜≥24(48)"
+      ],
+      "seats": [
+        "minimax_m3",
+        "claude_fable_5_2",
+        "ds_v4_pro",
+        "claude_sonnet_5_5"
+      ],
+      "score_deltas": {
+        "0": -13,
+        "1": -15,
+        "2": -20,
+        "3": 48
+      },
+      "total_turns": 46,
+      "total_events": 98,
+      "file_bytes": 32826
+    },
+    {
+      "rank": 9,
+      "filename": "highlight_09.jsonl",
+      "seed": 210036,
+      "rot": 1,
+      "dealer_seat": 0,
+      "drama_score": 117.0,
+      "reasons": [
+        "龙七对",
+        "4番大牌",
+        "血战三家连胡",
+        "单局净胜≥24(47)"
+      ],
+      "seats": [
+        "minimax_m3",
+        "claude_sonnet_5_5",
+        "ds_v4_pro",
+        "claude_fable_5_2"
+      ],
+      "score_deltas": {
+        "0": -18,
+        "1": 47,
+        "2": -11,
+        "3": -18
+      },
+      "total_turns": 44,
+      "total_events": 95,
+      "file_bytes": 31208
+    },
+    {
+      "rank": 10,
+      "filename": "highlight_10.jsonl",
+      "seed": 210286,
+      "rot": 1,
+      "dealer_seat": 2,
+      "drama_score": 117.0,
+      "reasons": [
+        "呼叫转移+3",
+        "金钩钓",
+        "4番大牌",
+        "血战三家连胡",
+        "单局净胜≥24(24)"
+      ],
+      "seats": [
+        "claude_fable_5_2",
+        "claude_sonnet_5_5",
+        "minimax_m3",
+        "ds_v4_pro"
+      ],
+      "score_deltas": {
+        "0": -24,
+        "1": 1,
+        "2": 21,
+        "3": 2
+      },
+      "total_turns": 63,
+      "total_events": 135,
+      "file_bytes": 42783
+    }
+  ]
+}

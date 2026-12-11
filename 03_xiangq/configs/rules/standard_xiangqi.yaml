@@ -1,0 +1,17 @@
+rule_id: standard_xiangqi
+display_name: "国标中国象棋"
+description: "标准 32 子、飞将与困毙判负、单方长将/长捉裁决、120 半回合自然限着与死和判定。"
+options:
+  stalemate_is_loss: true
+  flying_general_forbidden: true
+  repetition_limit: 3
+  enable_perpetual_check_loss: true
+  enable_perpetual_chase_loss: true
+  natural_limit_plies: 120
+  insufficient_material_draw: true
+  max_plies: 300
+  time_control_mode: per_move_budget
+  move_time_budget_ms: 100
+  hard_timeout_ms: 500
+  allow_undo: true
+  handicap_preset: none

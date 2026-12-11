@@ -1,0 +1,881 @@
+{
+  "module": "03_tier_ladder",
+  "complete": true,
+  "participants": 16,
+  "num_rounds": 6,
+  "tables_per_round": 4,
+  "total_rounds": 6912,
+  "champion": "minimax_m3",
+  "s_tier_finalists": [
+    "minimax_m3",
+    "gpt_6_1_sol",
+    "gemini_4_neon",
+    "kimi_k3"
+  ],
+  "standings": [
+    {
+      "slot": "minimax_m3",
+      "final_tier": "S",
+      "final_tier_rank": 1,
+      "s_tier_rounds": 3,
+      "s_tier_avg_score": 0.3148,
+      "overall_avg_score": 0.5093,
+      "overall_ci95": 0.2722,
+      "overall_win_rate": 0.702,
+      "overall_dianpao_rate": 0.4132,
+      "tier_history": [
+        "C#1",
+        "B#1",
+        "A#2",
+        "S#2",
+        "S#1",
+        "S#1"
+      ],
+      "errors": 0,
+      "timeouts": 0,
+      "tripped_rounds": 0
+    },
+    {
+      "slot": "gpt_6_1_sol",
+      "final_tier": "S",
+      "final_tier_rank": 2,
+      "s_tier_rounds": 3,
+      "s_tier_avg_score": -0.0671,
+      "overall_avg_score": 0.287,
+      "overall_ci95": 0.2642,
+      "overall_win_rate": 0.7269,
+      "overall_dianpao_rate": 0.3356,
+      "tier_history": [
+        "B#2",
+        "A#2",
+        "S#2",
+        "S#4",
+        "A#2",
+        "S#2"
+      ],
+      "errors": 0,
+      "timeouts": 2,
+      "tripped_rounds": 0
+    },
+    {
+      "slot": "gemini_4_neon",
+      "final_tier": "S",
+      "final_tier_rank": 3,
+      "s_tier_rounds": 1,
+      "s_tier_avg_score": 0.1632,
+      "overall_avg_score": 0.2054,
+      "overall_ci95": 0.309,
+      "overall_win_rate": 0.6435,
+      "overall_dianpao_rate": 0.463,
+      "tier_history": [
+        "C#2",
+        "B#2",
+        "A#4",
+        "B#2",
+        "A#1",
+        "S#3"
+      ],
+      "errors": 0,
+      "timeouts": 28,
+      "tripped_rounds": 1
+    },
+    {
+      "slot": "kimi_k3",
+      "final_tier": "S",
+      "final_tier_rank": 4,
+      "s_tier_rounds": 3,
+      "s_tier_avg_score": 0.3218,
+      "overall_avg_score": 0.8368,
+      "overall_ci95": 0.2764,
+      "overall_win_rate": 0.7286,
+      "overall_dianpao_rate": 0.3455,
+      "tier_history": [
+        "S#3",
+        "A#3",
+        "B#2",
+        "A#2",
+        "S#2",
+        "S#4"
+      ],
+      "errors": 0,
+      "timeouts": 0,
+      "tripped_rounds": 0
+    },
+    {
+      "slot": "claude_fable_5_2",
+      "final_tier": "A",
+      "final_tier_rank": 1,
+      "s_tier_rounds": 3,
+      "s_tier_avg_score": 0.2002,
+      "overall_avg_score": 0.7604,
+      "overall_ci95": 0.285,
+      "overall_win_rate": 0.7292,
+      "overall_dianpao_rate": 0.3733,
+      "tier_history": [
+        "B#1",
+        "A#1",
+        "S#1",
+        "S#1",
+        "S#4",
+        "A#1"
+      ],
+      "errors": 0,
+      "timeouts": 0,
+      "tripped_rounds": 0
+    },
+    {
+      "slot": "ds_v4_pro",
+      "final_tier": "A",
+      "final_tier_rank": 2,
+      "s_tier_rounds": 3,
+      "s_tier_avg_score": -0.0312,
+      "overall_avg_score": 0.2245,
+      "overall_ci95": 0.2732,
+      "overall_win_rate": 0.7211,
+      "overall_dianpao_rate": 0.4375,
+      "tier_history": [
+        "A#1",
+        "S#2",
+        "S#3",
+        "A#1",
+        "S#3",
+        "A#2"
+      ],
+      "errors": 0,
+      "timeouts": 0,
+      "tripped_rounds": 0
+    },
+    {
+      "slot": "qwen_3_8_max",
+      "final_tier": "A",
+      "final_tier_rank": 3,
+      "s_tier_rounds": 0,
+      "s_tier_avg_score": null,
+      "overall_avg_score": 0.6319,
+      "overall_ci95": 0.3105,
+      "overall_win_rate": 0.6678,
+      "overall_dianpao_rate": 0.3785,
+      "tier_history": [
+        "B#3",
+        "C#1",
+        "B#1",
+        "A#3",
+        "B#1",
+        "A#3"
+      ],
+      "errors": 0,
+      "timeouts": 0,
+      "tripped_rounds": 0
+    },
+    {
+      "slot": "ds_flash",
+      "final_tier": "A",
+      "final_tier_rank": 4,
+      "s_tier_rounds": 3,
+      "s_tier_avg_score": 0.4653,
+      "overall_avg_score": 0.1128,
+      "overall_ci95": 0.2747,
+      "overall_win_rate": 0.6632,
+      "overall_dianpao_rate": 0.4068,
+      "tier_history": [
+        "S#2",
+        "S#1",
+        "S#4",
+        "A#4",
+        "B#2",
+        "A#4"
+      ],
+      "errors": 0,
+      "timeouts": 0,
+      "tripped_rounds": 0
+    },
+    {
+      "slot": "claude_sonnet_5_5",
+      "final_tier": "B",
+      "final_tier_rank": 1,
+      "s_tier_rounds": 3,
+      "s_tier_avg_score": 0.7616,
+      "overall_avg_score": 0.5613,
+      "overall_ci95": 0.2861,
+      "overall_win_rate": 0.7292,
+      "overall_dianpao_rate": 0.4201,
+      "tier_history": [
+        "S#1",
+        "S#3",
+        "A#1",
+        "S#3",
+        "A#3",
+        "B#1"
+      ],
+      "errors": 0,
+      "timeouts": 1,
+      "tripped_rounds": 0
+    },
+    {
+      "slot": "glm_5_3",
+      "final_tier": "B",
+      "final_tier_rank": 2,
+      "s_tier_rounds": 0,
+      "s_tier_avg_score": null,
+      "overall_avg_score": 0.5156,
+      "overall_ci95": 0.2825,
+      "overall_win_rate": 0.7199,
+      "overall_dianpao_rate": 0.3345,
+      "tier_history": [
+        "A#4",
+        "B#3",
+        "C#1",
+        "B#3",
+        "C#1",
+        "B#2"
+      ],
+      "errors": 0,
+      "timeouts": 1,
+      "tripped_rounds": 0
+    },
+    {
+      "slot": "greedy_shanten",
+      "final_tier": "B",
+      "final_tier_rank": 3,
+      "s_tier_rounds": 1,
+      "s_tier_avg_score": -0.0486,
+      "overall_avg_score": 0.1019,
+      "overall_ci95": 0.2365,
+      "overall_win_rate": 0.7465,
+      "overall_dianpao_rate": 0.423,
+      "tier_history": [
+        "A#2",
+        "S#4",
+        "A#3",
+        "B#1",
+        "A#4",
+        "B#3"
+      ],
+      "errors": 0,
+      "timeouts": 0,
+      "tripped_rounds": 0
+    },
+    {
+      "slot": "gemini_4_hydrogen",
+      "final_tier": "B",
+      "final_tier_rank": 4,
+      "s_tier_rounds": 0,
+      "s_tier_avg_score": null,
+      "overall_avg_score": 0.0029,
+      "overall_ci95": 0.2829,
+      "overall_win_rate": 0.6522,
+      "overall_dianpao_rate": 0.4207,
+      "tier_history": [
+        "A#3",
+        "B#4",
+        "C#2",
+        "B#4",
+        "C#2",
+        "B#4"
+      ],
+      "errors": 0,
+      "timeouts": 28,
+      "tripped_rounds": 0
+    },
+    {
+      "slot": "gemini_4_carbon",
+      "final_tier": "C",
+      "final_tier_rank": 1,
+      "s_tier_rounds": 0,
+      "s_tier_avg_score": null,
+      "overall_avg_score": -0.1644,
+      "overall_ci95": 0.3719,
+      "overall_win_rate": 0.3999,
+      "overall_dianpao_rate": 0.4919,
+      "tier_history": [
+        "C#4",
+        "C#4",
+        "C#4",
+        "C#1",
+        "B#4",
+        "C#1"
+      ],
+      "errors": 0,
+      "timeouts": 32,
+      "tripped_rounds": 0
+    },
+    {
+      "slot": "balanced_defensive",
+      "final_tier": "C",
+      "final_tier_rank": 2,
+      "s_tier_rounds": 0,
+      "s_tier_avg_score": null,
+      "overall_avg_score": -0.0822,
+      "overall_ci95": 0.264,
+      "overall_win_rate": 0.6279,
+      "overall_dianpao_rate": 0.3628,
+      "tier_history": [
+        "B#4",
+        "C#3",
+        "C#3",
+        "C#3",
+        "C#3",
+        "C#2"
+      ],
+      "errors": 0,
+      "timeouts": 0,
+      "tripped_rounds": 0
+    },
+    {
+      "slot": "claude_opus_5_5",
+      "final_tier": "C",
+      "final_tier_rank": 3,
+      "s_tier_rounds": 0,
+      "s_tier_avg_score": null,
+      "overall_avg_score": 0.401,
+      "overall_ci95": 0.2583,
+      "overall_win_rate": 0.6458,
+      "overall_dianpao_rate": 0.2645,
+      "tier_history": [
+        "C#3",
+        "C#2",
+        "B#3",
+        "C#2",
+        "B#3",
+        "C#3"
+      ],
+      "errors": 0,
+      "timeouts": 0,
+      "tripped_rounds": 0
+    },
+    {
+      "slot": "random_valid",
+      "final_tier": "C",
+      "final_tier_rank": 4,
+      "s_tier_rounds": 1,
+      "s_tier_avg_score": -6.0104,
+      "overall_avg_score": -4.9045,
+      "overall_ci95": 0.271,
+      "overall_win_rate": 0.0556,
+      "overall_dianpao_rate": 0.7575,
+      "tier_history": [
+        "S#4",
+        "A#4",
+        "B#4",
+        "C#4",
+        "C#4",
+        "C#4"
+      ],
+      "errors": 0,
+      "timeouts": 0,
+      "tripped_rounds": 0
+    }
+  ],
+  "round_history": [
+    {
+      "round": 1,
+      "tables": {
+        "S": {
+          "seats": [
+            "claude_sonnet_5_5",
+            "kimi_k3",
+            "ds_flash",
+            "random_valid"
+          ],
+          "order": [
+            "claude_sonnet_5_5",
+            "ds_flash",
+            "kimi_k3",
+            "random_valid"
+          ],
+          "scores": {
+            "claude_sonnet_5_5": 2.2847,
+            "ds_flash": 2.0069,
+            "kimi_k3": 1.7188,
+            "random_valid": -6.0104
+          }
+        },
+        "A": {
+          "seats": [
+            "ds_v4_pro",
+            "glm_5_3",
+            "gemini_4_hydrogen",
+            "greedy_shanten"
+          ],
+          "order": [
+            "ds_v4_pro",
+            "greedy_shanten",
+            "gemini_4_hydrogen",
+            "glm_5_3"
+          ],
+          "scores": {
+            "ds_v4_pro": 0.5243,
+            "greedy_shanten": 0.3021,
+            "gemini_4_hydrogen": -0.2188,
+            "glm_5_3": -0.6076
+          }
+        },
+        "B": {
+          "seats": [
+            "claude_fable_5_2",
+            "gpt_6_1_sol",
+            "qwen_3_8_max",
+            "balanced_defensive"
+          ],
+          "order": [
+            "claude_fable_5_2",
+            "gpt_6_1_sol",
+            "qwen_3_8_max",
+            "balanced_defensive"
+          ],
+          "scores": {
+            "claude_fable_5_2": 1.1042,
+            "gpt_6_1_sol": 0.3194,
+            "qwen_3_8_max": 0.0938,
+            "balanced_defensive": -1.5174
+          }
+        },
+        "C": {
+          "seats": [
+            "minimax_m3",
+            "gemini_4_neon",
+            "claude_opus_5_5",
+            "gemini_4_carbon"
+          ],
+          "order": [
+            "minimax_m3",
+            "gemini_4_neon",
+            "claude_opus_5_5",
+            "gemini_4_carbon"
+          ],
+          "scores": {
+            "minimax_m3": 1.3958,
+            "gemini_4_neon": 1.1111,
+            "claude_opus_5_5": -0.2049,
+            "gemini_4_carbon": -2.3021
+          }
+        }
+      }
+    },
+    {
+      "round": 2,
+      "tables": {
+        "S": {
+          "seats": [
+            "claude_sonnet_5_5",
+            "ds_flash",
+            "ds_v4_pro",
+            "greedy_shanten"
+          ],
+          "order": [
+            "ds_flash",
+            "ds_v4_pro",
+            "claude_sonnet_5_5",
+            "greedy_shanten"
+          ],
+          "scores": {
+            "ds_flash": 0.0799,
+            "ds_v4_pro": -0.0104,
+            "claude_sonnet_5_5": -0.0208,
+            "greedy_shanten": -0.0486
+          }
+        },
+        "A": {
+          "seats": [
+            "kimi_k3",
+            "random_valid",
+            "claude_fable_5_2",
+            "gpt_6_1_sol"
+          ],
+          "order": [
+            "claude_fable_5_2",
+            "gpt_6_1_sol",
+            "kimi_k3",
+            "random_valid"
+          ],
+          "scores": {
+            "claude_fable_5_2": 2.0174,
+            "gpt_6_1_sol": 1.4965,
+            "kimi_k3": 1.434,
+            "random_valid": -4.9479
+          }
+        },
+        "B": {
+          "seats": [
+            "gemini_4_hydrogen",
+            "glm_5_3",
+            "minimax_m3",
+            "gemini_4_neon"
+          ],
+          "order": [
+            "minimax_m3",
+            "gemini_4_neon",
+            "glm_5_3",
+            "gemini_4_hydrogen"
+          ],
+          "scores": {
+            "minimax_m3": 0.9097,
+            "gemini_4_neon": 0.1111,
+            "glm_5_3": -0.2153,
+            "gemini_4_hydrogen": -0.8056
+          }
+        },
+        "C": {
+          "seats": [
+            "qwen_3_8_max",
+            "balanced_defensive",
+            "claude_opus_5_5",
+            "gemini_4_carbon"
+          ],
+          "order": [
+            "qwen_3_8_max",
+            "claude_opus_5_5",
+            "balanced_defensive",
+            "gemini_4_carbon"
+          ],
+          "scores": {
+            "qwen_3_8_max": 1.5382,
+            "claude_opus_5_5": 0.0035,
+            "balanced_defensive": -0.4236,
+            "gemini_4_carbon": -1.1181
+          }
+        }
+      }
+    },
+    {
+      "round": 3,
+      "tables": {
+        "S": {
+          "seats": [
+            "ds_flash",
+            "ds_v4_pro",
+            "claude_fable_5_2",
+            "gpt_6_1_sol"
+          ],
+          "order": [
+            "claude_fable_5_2",
+            "gpt_6_1_sol",
+            "ds_v4_pro",
+            "ds_flash"
+          ],
+          "scores": {
+            "claude_fable_5_2": 0.4896,
+            "gpt_6_1_sol": 0.1667,
+            "ds_v4_pro": 0.0347,
+            "ds_flash": -0.691
+          }
+        },
+        "A": {
+          "seats": [
+            "claude_sonnet_5_5",
+            "greedy_shanten",
+            "minimax_m3",
+            "gemini_4_neon"
+          ],
+          "order": [
+            "claude_sonnet_5_5",
+            "minimax_m3",
+            "greedy_shanten",
+            "gemini_4_neon"
+          ],
+          "scores": {
+            "claude_sonnet_5_5": 0.7257,
+            "minimax_m3": -0.1944,
+            "greedy_shanten": -0.2222,
+            "gemini_4_neon": -0.309
+          }
+        },
+        "B": {
+          "seats": [
+            "kimi_k3",
+            "random_valid",
+            "qwen_3_8_max",
+            "claude_opus_5_5"
+          ],
+          "order": [
+            "qwen_3_8_max",
+            "kimi_k3",
+            "claude_opus_5_5",
+            "random_valid"
+          ],
+          "scores": {
+            "qwen_3_8_max": 2.3021,
+            "kimi_k3": 2.2118,
+            "claude_opus_5_5": 0.3715,
+            "random_valid": -4.8854
+          }
+        },
+        "C": {
+          "seats": [
+            "glm_5_3",
+            "gemini_4_hydrogen",
+            "balanced_defensive",
+            "gemini_4_carbon"
+          ],
+          "order": [
+            "glm_5_3",
+            "gemini_4_hydrogen",
+            "balanced_defensive",
+            "gemini_4_carbon"
+          ],
+          "scores": {
+            "glm_5_3": 0.9132,
+            "gemini_4_hydrogen": 0.8646,
+            "balanced_defensive": -0.8403,
+            "gemini_4_carbon": -0.9375
+          }
+        }
+      }
+    },
+    {
+      "round": 4,
+      "tables": {
+        "S": {
+          "seats": [
+            "claude_fable_5_2",
+            "gpt_6_1_sol",
+            "claude_sonnet_5_5",
+            "minimax_m3"
+          ],
+          "order": [
+            "claude_fable_5_2",
+            "minimax_m3",
+            "claude_sonnet_5_5",
+            "gpt_6_1_sol"
+          ],
+          "scores": {
+            "claude_fable_5_2": 0.3611,
+            "minimax_m3": 0.2569,
+            "claude_sonnet_5_5": 0.0208,
+            "gpt_6_1_sol": -0.6389
+          }
+        },
+        "A": {
+          "seats": [
+            "ds_v4_pro",
+            "ds_flash",
+            "qwen_3_8_max",
+            "kimi_k3"
+          ],
+          "order": [
+            "ds_v4_pro",
+            "kimi_k3",
+            "qwen_3_8_max",
+            "ds_flash"
+          ],
+          "scores": {
+            "ds_v4_pro": 0.7951,
+            "kimi_k3": 0.4097,
+            "qwen_3_8_max": -0.4201,
+            "ds_flash": -0.7847
+          }
+        },
+        "B": {
+          "seats": [
+            "greedy_shanten",
+            "gemini_4_neon",
+            "glm_5_3",
+            "gemini_4_hydrogen"
+          ],
+          "order": [
+            "greedy_shanten",
+            "gemini_4_neon",
+            "glm_5_3",
+            "gemini_4_hydrogen"
+          ],
+          "scores": {
+            "greedy_shanten": 0.6771,
+            "gemini_4_neon": 0.0417,
+            "glm_5_3": 0.0,
+            "gemini_4_hydrogen": -0.7188
+          }
+        },
+        "C": {
+          "seats": [
+            "claude_opus_5_5",
+            "random_valid",
+            "balanced_defensive",
+            "gemini_4_carbon"
+          ],
+          "order": [
+            "gemini_4_carbon",
+            "claude_opus_5_5",
+            "balanced_defensive",
+            "random_valid"
+          ],
+          "scores": {
+            "gemini_4_carbon": 1.9167,
+            "claude_opus_5_5": 1.4132,
+            "balanced_defensive": 1.0799,
+            "random_valid": -4.4097
+          }
+        }
+      }
+    },
+    {
+      "round": 5,
+      "tables": {
+        "S": {
+          "seats": [
+            "claude_fable_5_2",
+            "minimax_m3",
+            "ds_v4_pro",
+            "kimi_k3"
+          ],
+          "order": [
+            "minimax_m3",
+            "kimi_k3",
+            "ds_v4_pro",
+            "claude_fable_5_2"
+          ],
+          "scores": {
+            "minimax_m3": 0.309,
+            "kimi_k3": 0.059,
+            "ds_v4_pro": -0.1181,
+            "claude_fable_5_2": -0.25
+          }
+        },
+        "A": {
+          "seats": [
+            "claude_sonnet_5_5",
+            "gpt_6_1_sol",
+            "greedy_shanten",
+            "gemini_4_neon"
+          ],
+          "order": [
+            "gemini_4_neon",
+            "gpt_6_1_sol",
+            "claude_sonnet_5_5",
+            "greedy_shanten"
+          ],
+          "scores": {
+            "gemini_4_neon": 0.1146,
+            "gpt_6_1_sol": 0.1076,
+            "claude_sonnet_5_5": -0.0174,
+            "greedy_shanten": -0.2049
+          }
+        },
+        "B": {
+          "seats": [
+            "qwen_3_8_max",
+            "ds_flash",
+            "gemini_4_carbon",
+            "claude_opus_5_5"
+          ],
+          "order": [
+            "qwen_3_8_max",
+            "ds_flash",
+            "claude_opus_5_5",
+            "gemini_4_carbon"
+          ],
+          "scores": {
+            "qwen_3_8_max": 0.75,
+            "ds_flash": 0.5556,
+            "claude_opus_5_5": -0.1285,
+            "gemini_4_carbon": -1.1771
+          }
+        },
+        "C": {
+          "seats": [
+            "glm_5_3",
+            "gemini_4_hydrogen",
+            "balanced_defensive",
+            "random_valid"
+          ],
+          "order": [
+            "glm_5_3",
+            "gemini_4_hydrogen",
+            "balanced_defensive",
+            "random_valid"
+          ],
+          "scores": {
+            "glm_5_3": 2.7292,
+            "gemini_4_hydrogen": 1.6528,
+            "balanced_defensive": 0.2361,
+            "random_valid": -4.6181
+          }
+        }
+      }
+    },
+    {
+      "round": 6,
+      "tables": {
+        "S": {
+          "seats": [
+            "minimax_m3",
+            "kimi_k3",
+            "gemini_4_neon",
+            "gpt_6_1_sol"
+          ],
+          "order": [
+            "minimax_m3",
+            "gpt_6_1_sol",
+            "gemini_4_neon",
+            "kimi_k3"
+          ],
+          "scores": {
+            "minimax_m3": 0.3785,
+            "gpt_6_1_sol": 0.2708,
+            "gemini_4_neon": 0.1632,
+            "kimi_k3": -0.8125
+          }
+        },
+        "A": {
+          "seats": [
+            "ds_v4_pro",
+            "claude_fable_5_2",
+            "qwen_3_8_max",
+            "ds_flash"
+          ],
+          "order": [
+            "claude_fable_5_2",
+            "ds_v4_pro",
+            "qwen_3_8_max",
+            "ds_flash"
+          ],
+          "scores": {
+            "claude_fable_5_2": 0.8403,
+            "ds_v4_pro": 0.1215,
+            "qwen_3_8_max": -0.4722,
+            "ds_flash": -0.4896
+          }
+        },
+        "B": {
+          "seats": [
+            "claude_sonnet_5_5",
+            "greedy_shanten",
+            "glm_5_3",
+            "gemini_4_hydrogen"
+          ],
+          "order": [
+            "claude_sonnet_5_5",
+            "glm_5_3",
+            "greedy_shanten",
+            "gemini_4_hydrogen"
+          ],
+          "scores": {
+            "claude_sonnet_5_5": 0.375,
+            "glm_5_3": 0.2743,
+            "greedy_shanten": 0.1076,
+            "gemini_4_hydrogen": -0.7569
+          }
+        },
+        "C": {
+          "seats": [
+            "claude_opus_5_5",
+            "gemini_4_carbon",
+            "balanced_defensive",
+            "random_valid"
+          ],
+          "order": [
+            "gemini_4_carbon",
+            "balanced_defensive",
+            "claude_opus_5_5",
+            "random_valid"
+          ],
+          "scores": {
+            "gemini_4_carbon": 2.6319,
+            "balanced_defensive": 0.9722,
+            "claude_opus_5_5": 0.9514,
+            "random_valid": -4.5556
+          }
+        }
+      }
+    }
+  ]
+}

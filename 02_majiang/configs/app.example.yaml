@@ -1,0 +1,12 @@
+server:
+  host: "127.0.0.1"
+  port: 8000
+
+storage:
+  replays_dir: "./data/replays"
+  reports_dir: "./data/reports"
+
+defaults:
+  rule_id: "sichuan_blood"
+  slow_delay_seconds: 1.2
+  allow_cheats_in_human_mode: true

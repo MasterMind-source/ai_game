@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-12-02T10:02:55.377930+00:00",
+  "preset": "smoke",
+  "modules": [
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M7"
+  ],
+  "workers": 4,
+  "python_version": "3.13.13",
+  "cpu_count": 32,
+  "roster": [
+    "gemini_4_neon",
+    "gemini_4_hydrogen",
+    "gpt_6_2_astra",
+    "gpt_6_2_sol"
+  ],
+  "strategy_sha256": {
+    "gemini_4_neon": "f498dac0d61c9d91eabd3ed1f71317e84555d93f0dff78ee8c84ee810855aa1d",
+    "gemini_4_hydrogen": "0d2ad854bd4b51781c6eae2ba11e2c8507c33ee4b798001c68de5f7e449a56f1",
+    "gpt_6_2_astra": "889da9c56d8eb957b551f24a7c23d1e8234b9461705de3ffb47f5562c1ffc7e0",
+    "gpt_6_2_sol": "e6a5ced9f301b7fa068b37b235373a60173fbbc928abc5ddd2bd8f9c576d63d7"
+  },
+  "openings_pool_size": 60,
+  "tactics_pool_size": 30,
+  "seed_segments": {
+    "M1": [
+      100000,
+      199999
+    ],
+    "M2": [
+      200000,
+      299999
+    ],
+    "M3": [
+      300000,
+      399999
+    ],
+    "M4": [
+      400000,
+      499999
+    ],
+    "M5": [
+      500000,
+      599999
+    ],
+    "M6": [
+      600000,
+      699999
+    ],
+    "M7": [
+      700000,
+      799999
+    ]
+  },
+  "config": {
+    "roster_limit": 4,
+    "m1_openings": 1,
+    "m1_tactics": 6,
+    "m2_openings": 1,
+    "m2_finals_openings": 1,
+    "m2_finals_budget_ms": 80,
+    "m3_rounds": 2,
+    "m3_openings": 1,
+    "m4_openings": 1,
+    "m5_openings": 1,
+    "m6_boss_openings": 1,
+    "m6_mirror_games": 1,
+    "m7_budgets": [
+      50,
+      100
+    ],
+    "m7_time_openings": 1,
+    "m7_handicap_games": 1,
+    "budget_ms": 50,
+    "max_plies": 80,
+    "highlights_top_k": 4
+  }
+}

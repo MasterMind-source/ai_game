@@ -1,0 +1,7 @@
+config_version=5
+[application]
+config/name="StageCheck"
+run/main_scene="res://check.tscn"
+config/features=PackedStringArray("4.7","C#")
+[dotnet]
+project/assembly_name="StageCheck"

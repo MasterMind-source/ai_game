@@ -1,0 +1,61 @@
+{
+  "packs": {
+    "red_player": {
+      "label": "红方选手 · 清亮女声 (豆包2.0)",
+      "clips": {
+        "game_start": "/audio/voice/red_player/game_start.mp3",
+        "capture": "/audio/voice/red_player/capture.mp3",
+        "check": "/audio/voice/red_player/check.mp3",
+        "checkmate": "/audio/voice/red_player/checkmate.mp3",
+        "stalemate": "/audio/voice/red_player/stalemate.mp3",
+        "red_win": "/audio/voice/red_player/red_win.mp3",
+        "black_win": "/audio/voice/red_player/black_win.mp3",
+        "draw": "/audio/voice/red_player/draw.mp3",
+        "perpetual_check": "/audio/voice/red_player/perpetual_check.mp3",
+        "undo": "/audio/voice/red_player/undo.mp3",
+        "rook_capture": "/audio/voice/red_player/rook_capture.mp3",
+        "cannon_capture": "/audio/voice/red_player/cannon_capture.mp3",
+        "horse_capture": "/audio/voice/red_player/horse_capture.mp3"
+      },
+      "count": 13
+    },
+    "black_player": {
+      "label": "黑方选手 · 沉稳男声 (豆包2.0)",
+      "clips": {
+        "game_start": "/audio/voice/black_player/game_start.mp3",
+        "capture": "/audio/voice/black_player/capture.mp3",
+        "check": "/audio/voice/black_player/check.mp3",
+        "checkmate": "/audio/voice/black_player/checkmate.mp3",
+        "stalemate": "/audio/voice/black_player/stalemate.mp3",
+        "red_win": "/audio/voice/black_player/red_win.mp3",
+        "black_win": "/audio/voice/black_player/black_win.mp3",
+        "draw": "/audio/voice/black_player/draw.mp3",
+        "perpetual_check": "/audio/voice/black_player/perpetual_check.mp3",
+        "undo": "/audio/voice/black_player/undo.mp3",
+        "rook_capture": "/audio/voice/black_player/rook_capture.mp3",
+        "cannon_capture": "/audio/voice/black_player/cannon_capture.mp3",
+        "horse_capture": "/audio/voice/black_player/horse_capture.mp3"
+      },
+      "count": 13
+    },
+    "announcer": {
+      "label": "总汇报裁判 · 洪亮播音男声 (豆包2.0)",
+      "clips": {
+        "game_start": "/audio/voice/announcer/game_start.mp3",
+        "capture": "/audio/voice/announcer/capture.mp3",
+        "check": "/audio/voice/announcer/check.mp3",
+        "checkmate": "/audio/voice/announcer/checkmate.mp3",
+        "stalemate": "/audio/voice/announcer/stalemate.mp3",
+        "red_win": "/audio/voice/announcer/red_win.mp3",
+        "black_win": "/audio/voice/announcer/black_win.mp3",
+        "draw": "/audio/voice/announcer/draw.mp3",
+        "perpetual_check": "/audio/voice/announcer/perpetual_check.mp3",
+        "undo": "/audio/voice/announcer/undo.mp3",
+        "rook_capture": "/audio/voice/announcer/rook_capture.mp3",
+        "cannon_capture": "/audio/voice/announcer/cannon_capture.mp3",
+        "horse_capture": "/audio/voice/announcer/horse_capture.mp3"
+      },
+      "count": 13
+    }
+  }
+}

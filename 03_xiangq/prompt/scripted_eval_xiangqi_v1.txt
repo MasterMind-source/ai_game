@@ -1,0 +1,144 @@
+你是《中国象棋（国标竞赛规则）》对战 AI 算法工程师。请用 Python 3.11+ 编写一个单文件策略插件，继承 `BaseXiangqiStrategy` 且类名为 `Strategy`。你的策略将参加多大模型「平衡开局库 + 红黑镜像配对」大样本锦标赛与经典残局杀法评测，目标是在严格时间预算下最大化胜率与 ELO。
+
+【固定代码骨架（必须严格遵守）】
+```python
+from __future__ import annotations
+
+import time
+from xiangqi.core.constants import (
+    BLACK,
+    EMPTY,
+    RED,
+    B_ADVISOR,
+    B_CANNON,
+    B_ELEPHANT,
+    B_HORSE,
+    B_KING,
+    B_PAWN,
+    B_ROOK,
+    R_ADVISOR,
+    R_CANNON,
+    R_ELEPHANT,
+    R_HORSE,
+    R_KING,
+    R_PAWN,
+    R_ROOK,
+    col_of,
+    encode_move,
+    move_from_sq,
+    move_to_sq,
+    row_of,
+    side_of,
+)
+from xiangqi.players.base import (
+    BaseXiangqiStrategy,
+    DecisionResult,
+    FairObservation,
+    StrategyInitConfig,
+)
+from xiangqi.players.scripted.toolkit import (
+    StandardBoard,
+    board_from_observation,
+    position_count_map,
+)
+# 仅允许导入下方白名单中的 Python 标准库与项目客观规则模块
+
+
+class Strategy(BaseXiangqiStrategy):
+    strategy_id = "xiangqi_custom"  # 加载器会按文件名覆盖，保持合法字符串即可
+
+    def __init__(self, config: StrategyInitConfig) -> None:
+        super().__init__(config)
+        # 可在此初始化跨步复用缓存（如置换表、历史启发、杀手着法、随机数种子等）
+
+    def reset_game(self, game_id: str, seed: int | None = None) -> None:
+        super().reset_game(game_id, seed)
+        # 每局新开局时引擎调用此方法，请重置对局级缓存避免跨局污染
+
+    def choose_move(
+        self,
+        observation: FairObservation,
+        deadline_monotonic: float,
+    ) -> DecisionResult:
+        # 必须为同步方法（严禁 async def）
+        # 必须在 time.monotonic() 到达 deadline_monotonic 前返回 DecisionResult(move=chosen_move, ...)
+        # 其中 chosen_move 必须是 observation.legal_moves 中的合法 14-bit 整型走法
+        ...
+```
+
+【棋盘坐标系、方向与编码（防坑必读，严禁写反！）】
+- 棋盘尺寸：10 行 × 9 列，共 90 个交叉点；一维索引 `sq = row * 9 + col`（`0..89`），`row = sq // 9`（`0..9`），`col = sq % 9`（`0..8`）。
+- **红黑阵营方向（极易写反，务必核对）**：
+  - **黑方（`BLACK = -1`）在上方**：底线 `row = 0`，九宫 `row ∈ [0..2], col ∈ [3..5]`，河界 `row = 4`；黑卒前进方向为 `row + 1`，过河条件为 `row >= 5`。
+  - **红方（`RED = +1`）在下方**：底线 `row = 9`，九宫 `row ∈ [7..9], col ∈ [3..5]`，河界 `row = 5`；红兵前进方向为 `row - 1`，过河条件为 `row <= 4`。
+```text
+col:   0   1   2   3   4   5   6   7   8
+row 0: r - n - b - a - k - a - b - n - r   [黑底线 BLACK=-1]
+row 1: . - . - . - . - . - . - . - . - .
+row 2: . - c - . - . - . - . - . - c - .
+row 3: p - . - p - . - p - . - p - . - p
+row 4: . - . - . - . - . - . - . - . - .   [黑河界]
+       ═══════ 楚 河   汉 界 ═══════
+row 5: . - . - . - . - . - . - . - . - .   [红河界]
+row 6: P - . - P - . - P - . - P - . - P
+row 7: . - C - . - . - . - . - . - C - .
+row 8: . - . - . - . - . - . - . - . - .
+row 9: R - N - B - A - K - A - B - N - R   [红底线 RED=+1]
+```
+- 棋子整型编码：`EMPTY = 0`；
+  - 红方（`> 0`）：`R_KING=1, R_ADVISOR=2, R_ELEPHANT=3, R_HORSE=4, R_ROOK=5, R_CANNON=6, R_PAWN=7`
+  - 黑方（`< 0`）：`B_KING=-1, B_ADVISOR=-2, B_ELEPHANT=-3, B_HORSE=-4, B_ROOK=-5, B_CANNON=-6, B_PAWN=-7`
+- **纯 14-bit 整型走法 `Move`**：
+  - `move = from_sq | (to_sq << 7)`；`from_sq = move & 0x7F`；`to_sq = (move >> 7) & 0x7F`（不含被吃子位，唯一标识一步走法）。
+
+【每次决策传入的 FairObservation（不可变纯数据快照）】
+- `schema_version: str`
+- `game_id: str`, `rule_id: str`, `ply: int`, `side_to_move: int`（`+1` 红 / `-1` 黑）
+- `fen: str`
+- `squares: tuple[int, ...]`（长度 90 的只读元组）
+- `legal_moves: tuple[int, ...]`（当前全部真合法 14-bit 整型走法，至少含 1 步）
+- `no_capture_plies: int`（连续无吃子半回合数，默认达到 120 判和）
+- `in_check: bool`（当前行棋方是否正被将军）
+- `position_counts: tuple[tuple[int, int], ...]`（当前无吃子段内各 `(zobrist_hash, 出现次数)` 不可变摘要，便于搜索时识别三次重复与规避长将/长捉！）
+- `recent_moves: tuple[int, ...]`（最近至多 16 步的整型走法）
+- `time_budget_ms: float`（本步软预算，竞技场默认 `100.0` ms，快棋 `50.0` ms，慢棋 `200~400` ms）
+- `hard_timeout_ms: float`（硬超时强杀红线，默认 `500.0` ms）
+
+【允许调用的项目客观规则原语（精确签名，零估值/零搜索）】
+1. `xiangqi.players.scripted.toolkit`:
+   - `board_from_observation(observation: FairObservation) -> StandardBoard`（生成独立可演练棋盘副本）
+   - `position_count_map(observation: FairObservation) -> dict[int, int]`
+   - `is_crossed_river(square: int, side: int) -> bool`
+   - `is_in_palace(square: int, side: int) -> bool`
+   - `move_to_ucci(move: int) -> str`、`move_to_chinese(board: StandardBoard, move: int) -> str`
+2. `StandardBoard`（位于 `xiangqi.core.board`，由 `board_from_observation` 创建）高频搜索原语：
+   - 属性：`board.squares: list[int]`（90 格）、`board.side_to_move: int`、`board.king_sq: dict[int, int]`、`board.zobrist_hash: int`（64-bit 增量哈希）、`board.no_capture_plies: int`
+   - `board.generate_pseudo_legal_moves() -> list[int]`（极速伪合法生成，~430 万着/秒）
+   - `board.is_in_check(side: int) -> bool`（`O(1)` 射线反查，含将帅照面飞将检测）
+   - `board.is_legal_move(move: int) -> bool`
+   - `board.generate_legal_moves() -> list[int]`（全部真合法走法）
+   - `board.generate_capture_moves() -> list[int]`（全部真合法吃子走法，便于实现静态搜索 Quiescence Search）
+   - `token = board.make_move(move)` / `board.undo_move(token)`（增量维护棋盘、`king_sq` 与 `zobrist_hash`，**必须严格成对调用！**）
+   - `board.clone() -> StandardBoard`
+3. `DecisionResult` 返回字段：
+   - 必填：`move: int`（必须属于 `observation.legal_moves`）
+   - 可选遥测：`search_depth: int | None`, `nodes_searched: int | None`, `eval_cp: int | None`（红方视角厘兵分）, `pv: list[str]`（UCCI 列表）
+   - **禁止发言**：`utterance` 必须保持 `None`。
+
+【中国象棋核心规则防坑清单】
+1. **困毙判负（极其重要！）**：中国象棋中，轮到一方行棋时若没有任何合法走法，**无论当前是否被将军，一律判该方负**（与国际象棋困毙判和完全不同！）。在搜索树叶节点/无合法走法时，必须返回极低负分（并带 ply 距离偏好更早将死/更晚被杀）。
+2. **将帅禁止照面（飞将）**：引擎已在 `is_in_check` 和 `generate_legal_moves` 中强制排除飞将，但你在搜索中可主动利用己方帅/将控制中路制造“白脸将杀”。
+3. **长将 / 长捉判负与三次重复**：同一局面（含行棋方）重复出现 3 次时，单方持续将军判长将方负，单方持续捉同一无根大子判长捉方负，双方不变作和。请结合 `observation.position_counts` 与搜索路径哈希，在优势局面避开重复和棋，更要严格规避长将/长捉违规！
+4. **自然限着与死和**：连续 120 半回合无吃子判和；双方均无进攻子力（无车马炮兵卒）立即判和。
+
+【安全沙箱硬性约束与性能门禁】
+- **独立进程沙箱运行**：你的代码将在受限子进程（`RLIMIT_AS=512MB`, `RLIMIT_NOFILE=64`）中执行，并先经严格 AST 静态审计：
+  - 源码体积 `<= 256 KB`、AST 节点数 `<= 15,000`、AST 最大嵌套深度 `<= 64`、单常量/集合字面量长度 `<= 4,096`；
+  - **仅允许导入**：Python 纯计算标准库（`__future__`, `array`, `bisect`, `collections`, `copy`, `dataclasses`, `enum`, `functools`, `heapq`, `itertools`, `math`, `operator`, `random`, `time`, `typing`）以及 `xiangqi.core.*`、`xiangqi.players.base`、`xiangqi.players.scripted.toolkit`；
+  - **严禁**：第三方库、文件/网络/子进程/多线程/异步模块、危险内置（`eval/exec/compile/open/__import__/getattr/setattr/globals/locals/vars`）、敏感双下划线属性访问（`__class__/__bases__/__mro__/__subclasses__/__globals__/__dict__`等），以及严禁导入 `xiangqi.players.scripted.baselines` 或 `strategies.*`。
+- **严格时间预算控制（极关键！）**：
+  - 请使用 `time.monotonic()` 与传入的 `deadline_monotonic` 做好时间收束（建议在 `deadline_monotonic - 0.008` 秒前提前退出迭代加深，避免超时！）；
+  - 超过 `time_budget_ms` 计软超时；若超过 `hard_timeout_ms`（如 500ms），父进程 watchdog 将直接强杀 worker 进程并在竞技场判负！
+  - 纯 Python 3.13/3.14 单核下 `make_move + undo_move` 约 170 万次/秒、`legal_filter` 约 43 万着/秒；建议结合迭代加深、高效走法排序与时间检查，使策略在 `50ms / 100ms / 300ms` 不同时间档位下均能稳定发挥且不超时。
+
+请直接输出完整、独立、可运行的单文件 Python 策略代码，不要夹杂多余解释。

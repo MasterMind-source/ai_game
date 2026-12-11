@@ -1,0 +1,17 @@
+rule_id: handicap_xiangqi
+display_name: "让子不对称局"
+description: "红方让左马/双马/左车的不对称攻防局，检验优势转化与劣势死守韧性。"
+options:
+  stalemate_is_loss: true
+  flying_general_forbidden: true
+  repetition_limit: 3
+  enable_perpetual_check_loss: true
+  enable_perpetual_chase_loss: true
+  natural_limit_plies: 120
+  insufficient_material_draw: true
+  max_plies: 300
+  time_control_mode: per_move_budget
+  move_time_budget_ms: 100
+  hard_timeout_ms: 500
+  allow_undo: true
+  handicap_preset: left_horse

@@ -1,0 +1,17 @@
+rule_id: endgame_tactics
+display_name: "残局杀法考场"
+description: "从精选经典残局/杀法 FEN 切入，检验算杀深度与残局转换能力。"
+options:
+  stalemate_is_loss: true
+  flying_general_forbidden: true
+  repetition_limit: 3
+  enable_perpetual_check_loss: true
+  enable_perpetual_chase_loss: true
+  natural_limit_plies: 80
+  insufficient_material_draw: true
+  max_plies: 120
+  time_control_mode: per_move_budget
+  move_time_budget_ms: 200
+  hard_timeout_ms: 800
+  allow_undo: true
+  handicap_preset: none

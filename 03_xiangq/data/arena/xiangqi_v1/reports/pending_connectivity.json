@@ -1,0 +1,199 @@
+{
+  "checks": [
+    {
+      "slot": "claude_opus_5_5",
+      "model": "claude-opus-5-5",
+      "env": "zc_cc",
+      "protocol": "anthropic",
+      "checked_at": "2026-12-02T07:08:26.895330+00:00",
+      "trust_env": true,
+      "proxy_types_configured": [
+        "no"
+      ],
+      "proxy_active": false,
+      "tls_verify": true,
+      "fresh_connection_pool": true,
+      "dns": {
+        "status": "PASS",
+        "address_count": 2,
+        "ms": 4.8
+      },
+      "status": "PASS",
+      "eligible_for_generation": true,
+      "http_status": 200,
+      "ttft_ms": 33742.0,
+      "received_chars": 2,
+      "first_event_ms": 33741.8,
+      "finish_reason": "end_turn",
+      "complete_end_marker": true,
+      "transport_events": {
+        "connection.connect_tcp.started": 38.9,
+        "connection.connect_tcp.complete": 40.8,
+        "connection.start_tls.started": 40.8,
+        "connection.start_tls.complete": 12870.1
+      },
+      "timeout": 900.0,
+      "connect_timeout": 60.0,
+      "read_timeout": 300.0,
+      "headers_ms": 33741.7,
+      "terminal_marker_received": true,
+      "generation_ms": 33742.7
+    },
+    {
+      "slot": "gemini_4_carbon",
+      "model": "gemini-4-carbon",
+      "env": "seven_gemini",
+      "protocol": "openai-chat",
+      "checked_at": "2026-12-02T07:09:00.645356+00:00",
+      "trust_env": true,
+      "proxy_types_configured": [
+        "no"
+      ],
+      "proxy_active": false,
+      "tls_verify": true,
+      "fresh_connection_pool": true,
+      "dns": {
+        "status": "PASS",
+        "address_count": 2,
+        "ms": 1.5
+      },
+      "status": "PASS",
+      "eligible_for_generation": true,
+      "http_status": 200,
+      "ttft_ms": 38490.6,
+      "received_chars": 2,
+      "first_event_ms": 38490.5,
+      "finish_reason": "stop",
+      "complete_end_marker": true,
+      "transport_events": {
+        "connection.connect_tcp.started": 4.3,
+        "connection.connect_tcp.complete": 5.4,
+        "connection.start_tls.started": 5.5,
+        "connection.start_tls.complete": 15292.1
+      },
+      "timeout": 900.0,
+      "connect_timeout": 60.0,
+      "read_timeout": 300.0,
+      "headers_ms": 38490.4,
+      "terminal_marker_received": true,
+      "generation_ms": 38491.4
+    },
+    {
+      "slot": "kimi_k3",
+      "model": "kimi-k3",
+      "env": "zc_china",
+      "protocol": "openai-chat",
+      "checked_at": "2026-12-02T07:09:39.147146+00:00",
+      "trust_env": true,
+      "proxy_types_configured": [
+        "no"
+      ],
+      "proxy_active": false,
+      "tls_verify": true,
+      "fresh_connection_pool": true,
+      "dns": {
+        "status": "PASS",
+        "address_count": 2,
+        "ms": 1.1
+      },
+      "status": "PASS",
+      "eligible_for_generation": true,
+      "http_status": 200,
+      "ttft_ms": 24587.3,
+      "received_chars": 2,
+      "first_event_ms": 24490.8,
+      "finish_reason": "stop",
+      "complete_end_marker": true,
+      "transport_events": {
+        "connection.connect_tcp.started": 4.5,
+        "connection.connect_tcp.complete": 5.7,
+        "connection.start_tls.started": 5.7,
+        "connection.start_tls.complete": 11031.7
+      },
+      "timeout": 900.0,
+      "connect_timeout": 60.0,
+      "read_timeout": 300.0,
+      "headers_ms": 24490.8,
+      "terminal_marker_received": true,
+      "generation_ms": 24588.3
+    },
+    {
+      "slot": "qwen_3_8_max",
+      "model": "qwen3.8-max",
+      "env": "zc_china",
+      "protocol": "openai-chat",
+      "checked_at": "2026-12-02T07:10:03.740877+00:00",
+      "trust_env": true,
+      "proxy_types_configured": [
+        "no"
+      ],
+      "proxy_active": false,
+      "tls_verify": true,
+      "fresh_connection_pool": true,
+      "dns": {
+        "status": "PASS",
+        "address_count": 2,
+        "ms": 1.2
+      },
+      "status": "PASS",
+      "eligible_for_generation": true,
+      "http_status": 200,
+      "ttft_ms": 30906.9,
+      "received_chars": 2,
+      "first_event_ms": 30641.1,
+      "finish_reason": "stop",
+      "complete_end_marker": true,
+      "transport_events": {
+        "connection.connect_tcp.started": 5.4,
+        "connection.connect_tcp.complete": 7.2,
+        "connection.start_tls.started": 7.2,
+        "connection.start_tls.complete": 22470.5
+      },
+      "timeout": 900.0,
+      "connect_timeout": 60.0,
+      "read_timeout": 300.0,
+      "headers_ms": 30641.0,
+      "terminal_marker_received": true,
+      "generation_ms": 30907.3
+    },
+    {
+      "slot": "doubao_seed_2_1_turbo",
+      "model": "doubao-seed-2-1-turbo-260628",
+      "env": "doubao",
+      "protocol": "openai-responses",
+      "checked_at": "2026-12-02T07:10:34.652287+00:00",
+      "trust_env": true,
+      "proxy_types_configured": [
+        "no"
+      ],
+      "proxy_active": false,
+      "tls_verify": true,
+      "fresh_connection_pool": true,
+      "dns": {
+        "status": "PASS",
+        "address_count": 2,
+        "ms": 8.6
+      },
+      "status": "PASS",
+      "eligible_for_generation": true,
+      "http_status": 200,
+      "ttft_ms": null,
+      "received_chars": 0,
+      "first_event_ms": 25191.5,
+      "finish_reason": "length",
+      "complete_end_marker": false,
+      "transport_events": {
+        "connection.connect_tcp.started": 3.5,
+        "connection.connect_tcp.complete": 4.8,
+        "connection.start_tls.started": 4.8,
+        "connection.start_tls.complete": 11715.4
+      },
+      "timeout": 900.0,
+      "connect_timeout": 60.0,
+      "read_timeout": 300.0,
+      "headers_ms": 25191.4,
+      "terminal_marker_received": true,
+      "generation_ms": 26324.8
+    }
+  ]
+}

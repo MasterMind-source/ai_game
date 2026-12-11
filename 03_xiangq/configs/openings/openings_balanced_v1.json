@@ -1,0 +1,418 @@
+[
+  {
+    "id": "op_01",
+    "name": "中炮对屏风马（标准）",
+    "category": "中炮",
+    "fen": "r1bakab1r/9/1cn3nc1/p1p1p1p1p/9/9/P1P1P1P1P/1C2C1N2/9/RNBAKAB1R w - - 4 3",
+    "eval_cp": 0,
+    "moves_ucci": [
+      "h2e2",
+      "h9g7",
+      "h0g2",
+      "b9c7"
+    ],
+    "moves_chinese": [
+      "炮二平五",
+      "马8进7",
+      "马二进三",
+      "马2进3"
+    ],
+    "zobrist_hex": "0x94cfda71844bca87"
+  },
+  {
+    "id": "op_02",
+    "name": "中炮过河车对屏风马",
+    "category": "中炮",
+    "fen": "r1bakabr1/9/1cn3nc1/p1p1p1p1p/9/9/P1P1P1P1P/1C2C1N2/9/RNBAKABR1 w - - 6 4",
+    "eval_cp": 0,
+    "moves_ucci": [
+      "h2e2",
+      "h9g7",
+      "h0g2",
+      "i9h9",
+      "i0h0",
+      "b9c7"
+    ],
+    "moves_chinese": [
+      "炮二平五",
+      "马8进7",
+      "马二进三",
+      "车9平8",
+      "车一平二",
+      "马2进3"
+    ],
+    "zobrist_hex": "0x245f15c721c111fd"
+  },
+  {
+    "id": "op_03",
+    "name": "中炮对反宫马",
+    "category": "中炮",
+    "fen": "r1bakabnr/9/1cn2c3/p1p1p1p1p/9/9/P1P1P1P1P/1C2C1N2/9/RNBAKAB1R w - - 4 3",
+    "eval_cp": 6,
+    "moves_ucci": [
+      "h2e2",
+      "b9c7",
+      "h0g2",
+      "h7f7"
+    ],
+    "moves_chinese": [
+      "炮二平五",
+      "马2进3",
+      "马二进三",
+      "炮8平6"
+    ],
+    "zobrist_hex": "0x3d6085f2e1e1e08b"
+  },
+  {
+    "id": "op_04",
+    "name": "中炮对顺炮（直车对横车）",
+    "category": "顺炮",
+    "fen": "rnbakab2/8r/1c2c1n2/p1p1p1p1p/9/9/P1P1P1P1P/1C2C1N2/9/RNBAKABR1 w - - 6 4",
+    "eval_cp": 4,
+    "moves_ucci": [
+      "h2e2",
+      "h7e7",
+      "h0g2",
+      "h9g7",
+      "i0h0",
+      "i9i8"
+    ],
+    "moves_chinese": [
+      "炮二平五",
+      "炮8平5",
+      "马二进三",
+      "马8进7",
+      "车一平二",
+      "车9进1"
+    ],
+    "zobrist_hex": "0xa8facf9943eaa9f"
+  },
+  {
+    "id": "op_05",
+    "name": "中炮对列炮",
+    "category": "列炮",
+    "fen": "r1bakabnr/9/2n1c2c1/p1p1p1p1p/9/9/P1P1P1P1P/1C2C1N2/9/RNBAKAB1R w - - 4 3",
+    "eval_cp": 0,
+    "moves_ucci": [
+      "h2e2",
+      "b7e7",
+      "h0g2",
+      "b9c7"
+    ],
+    "moves_chinese": [
+      "炮二平五",
+      "炮2平5",
+      "马二进三",
+      "马2进3"
+    ],
+    "zobrist_hex": "0xf2014b8510f63eb8"
+  },
+  {
+    "id": "op_06",
+    "name": "中炮对单提马",
+    "category": "中炮",
+    "fen": "r1bakab1r/9/nc4nc1/p1p1p1p1p/9/9/P1P1P1P1P/1C2C1N2/9/RNBAKAB1R w - - 4 3",
+    "eval_cp": 16,
+    "moves_ucci": [
+      "h2e2",
+      "b9a7",
+      "h0g2",
+      "h9g7"
+    ],
+    "moves_chinese": [
+      "炮二平五",
+      "马2进1",
+      "马二进三",
+      "马8进7"
+    ],
+    "zobrist_hex": "0x4a356f8377de12e8"
+  },
+  {
+    "id": "op_07",
+    "name": "中炮对左三步虎",
+    "category": "中炮",
+    "fen": "1rbakabnr/9/1cn4c1/p1p1p1p1p/9/9/P1P1P1P1P/1C2C1N2/9/RNBAKAB1R w - - 4 3",
+    "eval_cp": 14,
+    "moves_ucci": [
+      "h2e2",
+      "b9c7",
+      "h0g2",
+      "a9b9"
+    ],
+    "moves_chinese": [
+      "炮二平五",
+      "马2进3",
+      "马二进三",
+      "车1平2"
+    ],
+    "zobrist_hex": "0x69f27516133edaea"
+  },
+  {
+    "id": "op_08",
+    "name": "中炮进三兵对屏风马",
+    "category": "中炮",
+    "fen": "r1bakab1r/9/1cn3nc1/p1p1p3p/6p2/6P2/P1P1P3P/1C2C1N2/9/RNBAKAB1R w - - 6 4",
+    "eval_cp": 0,
+    "moves_ucci": [
+      "h2e2",
+      "h9g7",
+      "h0g2",
+      "b9c7",
+      "g3g4",
+      "g6g5"
+    ],
+    "moves_chinese": [
+      "炮二平五",
+      "马8进7",
+      "马二进三",
+      "马2进3",
+      "兵三进一",
+      "卒7进1"
+    ],
+    "zobrist_hex": "0x3b2eea5d8e66ba"
+  },
+  {
+    "id": "op_09",
+    "name": "中炮进七兵对屏风马",
+    "category": "中炮",
+    "fen": "r1bakab1r/9/1cn3nc1/p3p1p1p/2p6/2P6/P3P1P1P/1C2C1N2/9/RNBAKAB1R w - - 6 4",
+    "eval_cp": 0,
+    "moves_ucci": [
+      "h2e2",
+      "h9g7",
+      "h0g2",
+      "b9c7",
+      "c3c4",
+      "c6c5"
+    ],
+    "moves_chinese": [
+      "炮二平五",
+      "马8进7",
+      "马二进三",
+      "马2进3",
+      "兵七进一",
+      "卒3进1"
+    ],
+    "zobrist_hex": "0x3cf415c97f735c72"
+  },
+  {
+    "id": "op_10",
+    "name": "飞相局对左中炮",
+    "category": "飞相",
+    "fen": "rnbakab1r/9/1c2c1n2/p1p1p1p1p/9/9/P1P1P1P1P/1CN1B2C1/9/R1BAKA1NR w - - 4 3",
+    "eval_cp": -10,
+    "moves_ucci": [
+      "g0e2",
+      "h7e7",
+      "b0c2",
+      "h9g7"
+    ],
+    "moves_chinese": [
+      "相三进五",
+      "炮8平5",
+      "马八进七",
+      "马8进7"
+    ],
+    "zobrist_hex": "0x816c3f59f53019ea"
+  },
+  {
+    "id": "op_11",
+    "name": "飞相局对过宫炮",
+    "category": "飞相",
+    "fen": "rnbakab1r/9/5cnc1/p1p1p1p1p/9/9/P1P1P1P1P/1CN1B2C1/9/R1BAKA1NR w - - 4 3",
+    "eval_cp": -4,
+    "moves_ucci": [
+      "g0e2",
+      "b7f7",
+      "b0c2",
+      "h9g7"
+    ],
+    "moves_chinese": [
+      "相三进五",
+      "炮2平6",
+      "马八进七",
+      "马8进7"
+    ],
+    "zobrist_hex": "0x4e0df12e0427c7d9"
+  },
+  {
+    "id": "op_12",
+    "name": "飞相局对挺卒",
+    "category": "飞相",
+    "fen": "rnbakab1r/9/1c4nc1/p1p1p3p/6p2/9/P1P1P1P1P/1C2B1NC1/9/RNBAKA2R w - - 4 3",
+    "eval_cp": 8,
+    "moves_ucci": [
+      "g0e2",
+      "g6g5",
+      "h0g2",
+      "h9g7"
+    ],
+    "moves_chinese": [
+      "相三进五",
+      "卒7进1",
+      "马二进三",
+      "马8进7"
+    ],
+    "zobrist_hex": "0xeb64b738c029f20e"
+  },
+  {
+    "id": "op_13",
+    "name": "飞相局对正马",
+    "category": "飞相",
+    "fen": "r1bakab1r/9/1cn3nc1/p1p1p1p1p/9/9/P1P1P1P1P/1C2B1NC1/9/RNBAKA2R w - - 4 3",
+    "eval_cp": -10,
+    "moves_ucci": [
+      "g0e2",
+      "h9g7",
+      "h0g2",
+      "b9c7"
+    ],
+    "moves_chinese": [
+      "相三进五",
+      "马8进7",
+      "马二进三",
+      "马2进3"
+    ],
+    "zobrist_hex": "0x91a144ac6253b30e"
+  },
+  {
+    "id": "op_14",
+    "name": "仙人指路对卒底炮",
+    "category": "仙人指路",
+    "fen": "rnbakab1r/9/2c3nc1/p1p1p1p1p/9/2P6/P3P1P1P/1C2C4/9/RNBAKABNR w - - 4 3",
+    "eval_cp": -6,
+    "moves_ucci": [
+      "c3c4",
+      "b7c7",
+      "h2e2",
+      "h9g7"
+    ],
+    "moves_chinese": [
+      "兵七进一",
+      "炮2平3",
+      "炮二平五",
+      "马8进7"
+    ],
+    "zobrist_hex": "0x79c4a43b3c8ee798"
+  },
+  {
+    "id": "op_15",
+    "name": "仙人指路对挺卒（对兵局）",
+    "category": "仙人指路",
+    "fen": "rnbakab1r/9/1c4nc1/p3p1p1p/2p6/2P6/P3P1P1P/1C2C4/9/RNBAKABNR w - - 4 3",
+    "eval_cp": 0,
+    "moves_ucci": [
+      "c3c4",
+      "c6c5",
+      "h2e2",
+      "h9g7"
+    ],
+    "moves_chinese": [
+      "兵七进一",
+      "卒3进1",
+      "炮二平五",
+      "马8进7"
+    ],
+    "zobrist_hex": "0x5afa933cea2aac05"
+  },
+  {
+    "id": "op_16",
+    "name": "仙人指路对飞象",
+    "category": "仙人指路",
+    "fen": "rn1akab1r/9/1c2b1nc1/p1p1p1p1p/9/2P6/P3P1P1P/1C2C4/9/RNBAKABNR w - - 4 3",
+    "eval_cp": -8,
+    "moves_ucci": [
+      "c3c4",
+      "c9e7",
+      "h2e2",
+      "h9g7"
+    ],
+    "moves_chinese": [
+      "兵七进一",
+      "象3进5",
+      "炮二平五",
+      "马8进7"
+    ],
+    "zobrist_hex": "0x5f63d1716b6115ba"
+  },
+  {
+    "id": "op_17",
+    "name": "起马局对挺卒",
+    "category": "起马",
+    "fen": "rnbakab1r/9/1c4nc1/p1p1p3p/6p2/2P6/P3P1P1P/1C4NC1/9/RNBAKAB1R w - - 4 3",
+    "eval_cp": 0,
+    "moves_ucci": [
+      "h0g2",
+      "g6g5",
+      "c3c4",
+      "h9g7"
+    ],
+    "moves_chinese": [
+      "马二进三",
+      "卒7进1",
+      "兵七进一",
+      "马8进7"
+    ],
+    "zobrist_hex": "0xaec7612a84fda980"
+  },
+  {
+    "id": "op_18",
+    "name": "起马局对进马",
+    "category": "起马",
+    "fen": "r1bakab1r/9/1cn3nc1/p1p1p1p1p/9/6P2/P1P1P3P/1CN4C1/9/R1BAKABNR w - - 4 3",
+    "eval_cp": -18,
+    "moves_ucci": [
+      "b0c2",
+      "h9g7",
+      "g3g4",
+      "b9c7"
+    ],
+    "moves_chinese": [
+      "马八进七",
+      "马8进7",
+      "兵三进一",
+      "马2进3"
+    ],
+    "zobrist_hex": "0x120904db85c1e5cb"
+  },
+  {
+    "id": "op_19",
+    "name": "过宫炮对进马",
+    "category": "过宫炮",
+    "fen": "r1bakab1r/9/1cn3nc1/p1p1p1p1p/9/9/P1P1P1P1P/1C1C2N2/9/RNBAKAB1R w - - 4 3",
+    "eval_cp": -6,
+    "moves_ucci": [
+      "h2d2",
+      "h9g7",
+      "h0g2",
+      "b9c7"
+    ],
+    "moves_chinese": [
+      "炮二平六",
+      "马8进7",
+      "马二进三",
+      "马2进3"
+    ],
+    "zobrist_hex": "0xdfe353e692be906e"
+  },
+  {
+    "id": "op_20",
+    "name": "士角炮对右中炮",
+    "category": "士角炮",
+    "fen": "rnbakab1r/9/4c1nc1/p1p1p1p1p/9/9/P1P1P1P1P/3C2NC1/9/RNBAKAB1R w - - 4 3",
+    "eval_cp": -6,
+    "moves_ucci": [
+      "b2d2",
+      "b7e7",
+      "h0g2",
+      "h9g7"
+    ],
+    "moves_chinese": [
+      "炮八平六",
+      "炮2平5",
+      "马二进三",
+      "马8进7"
+    ],
+    "zobrist_hex": "0xddac94707e0fa5d9"
+  }
+]

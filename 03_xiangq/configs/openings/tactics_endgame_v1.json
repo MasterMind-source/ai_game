@@ -1,0 +1,104 @@
+[
+  {
+    "id": "tac_01",
+    "name": "白脸将杀（铁门栓）",
+    "difficulty": "基础1步杀",
+    "fen": "3ak4/4a4/9/9/9/9/9/9/3R5/4K4 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [
+      "d1d9"
+    ],
+    "description": "红车直下底线借帅力绝杀"
+  },
+  {
+    "id": "tac_02",
+    "name": "重炮绝杀",
+    "difficulty": "基础1步杀",
+    "fen": "3ak4/9/4b4/9/9/9/9/4C4/4C4/3K5 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [],
+    "description": "炮翻双架中路重炮将死"
+  },
+  {
+    "id": "tac_03",
+    "name": "马后炮绝杀",
+    "difficulty": "基础1步杀",
+    "fen": "3k5/4a4/3N5/9/9/9/9/9/3C5/4K4 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [],
+    "description": "马控将位炮沉底线将死"
+  },
+  {
+    "id": "tac_04",
+    "name": "卧槽马绝杀",
+    "difficulty": "基础1步杀",
+    "fen": "3ak4/4a4/4b4/9/9/9/3N5/9/3R5/4K4 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [
+      "d3e5"
+    ],
+    "description": "经典马车协同攻杀"
+  },
+  {
+    "id": "tac_05",
+    "name": "双车错杀",
+    "difficulty": "基础1步杀",
+    "fen": "4k4/9/9/9/9/9/9/4R4/3R5/4K4 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [
+      "d1d9"
+    ],
+    "description": "双车交替封线绝杀"
+  },
+  {
+    "id": "tac_06",
+    "name": "闷宫杀",
+    "difficulty": "基础1步杀",
+    "fen": "3akab2/4a4/4b4/9/9/9/9/4C4/9/4K4 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [],
+    "description": "中炮借敌士象闷杀底将"
+  },
+  {
+    "id": "tac_07",
+    "name": "海底捞月",
+    "difficulty": "进阶残局",
+    "fen": "4k4/4a4/9/9/9/9/9/9/4R4/3K5 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [],
+    "description": "单车破单士经典收官"
+  },
+  {
+    "id": "tac_08",
+    "name": "单车破双象",
+    "difficulty": "进阶残局",
+    "fen": "4k4/9/2b1b4/9/9/9/9/9/4R4/4K4 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [
+      "e1e7"
+    ],
+    "description": "占中牵制破双象"
+  },
+  {
+    "id": "tac_09",
+    "name": "马兵巧胜单士",
+    "difficulty": "实用残局",
+    "fen": "4k4/4a4/9/4P4/9/9/4N4/9/9/4K4 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [
+      "e6e7"
+    ],
+    "description": "高兵控宫配合马跃"
+  },
+  {
+    "id": "tac_10",
+    "name": "炮兵残局攻杀",
+    "difficulty": "实用残局",
+    "fen": "3ak4/4a4/9/4P4/9/9/9/4C4/9/3K5 w - - 0 1",
+    "side_to_move": "RED",
+    "solution_ucci": [
+      "e6e7"
+    ],
+    "description": "中兵压境配合中炮"
+  }
+]

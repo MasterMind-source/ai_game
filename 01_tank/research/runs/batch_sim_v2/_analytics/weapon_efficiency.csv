@@ -1,0 +1,5 @@
+weapon,shots,kills,suicides,killPerShot,suicidePerShot,killToSuicideRatio
+laser,4532,3528,80,0.7785,0.0177,44.1000
+frag,3837,1802,892,0.4696,0.2325,2.0200
+homing,3990,2412,1150,0.6045,0.2882,2.1000
+shotgun,3589,1858,448,0.5177,0.1248,4.1500

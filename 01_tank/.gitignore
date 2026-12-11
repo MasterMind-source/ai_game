@@ -1,0 +1,7 @@
+/research/scripts/.font_cache/
+/research/runs/*
+!/research/runs/batch_sim_v2/
+/research/runs/batch_sim_v2/*
+!/research/runs/batch_sim_v2/_analytics/
+!/research/runs/batch_sim_v2/_charts/
+!/research/runs/batch_sim_v2/run_manifest.json

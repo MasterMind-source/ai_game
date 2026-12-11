@@ -1,0 +1,7 @@
+{
+  "name": "tank-trouble-ai-arena",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "1:1 Tank Trouble AI Benchmark & Local Arena"
+}

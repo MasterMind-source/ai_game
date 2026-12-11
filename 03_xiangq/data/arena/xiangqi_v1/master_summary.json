@@ -1,0 +1,2104 @@
+{
+  "available": true,
+  "updated_at": "2026-12-02T09:31:37.996931+00:00",
+  "leaderboard": [
+    {
+      "rank": 1,
+      "strategy_id": "gemini_4_neon",
+      "display_name": "gemini_4_neon",
+      "elo": 1760,
+      "games": 60,
+      "wins": 47,
+      "draws": 10,
+      "losses": 3,
+      "win_rate": 0.7833333333333333,
+      "avg_ms": 84.439,
+      "p99_ms": 100.977,
+      "tags": [
+        "model",
+        "alpha_beta",
+        "qsearch",
+        "killer_heuristic",
+        "history_heuristic",
+        "pst",
+        "iddfs"
+      ]
+    },
+    {
+      "rank": 2,
+      "strategy_id": "gemini_4_hydrogen",
+      "display_name": "gemini_4_hydrogen",
+      "elo": 1708,
+      "games": 60,
+      "wins": 41,
+      "draws": 12,
+      "losses": 7,
+      "win_rate": 0.6833333333333333,
+      "avg_ms": 87.468,
+      "p99_ms": 101.305,
+      "tags": [
+        "model",
+        "alpha_beta",
+        "qsearch",
+        "killer_heuristic",
+        "history_heuristic",
+        "pst",
+        "iddfs"
+      ]
+    },
+    {
+      "rank": 3,
+      "strategy_id": "glm_5_3",
+      "display_name": "glm_5_3",
+      "elo": 1694,
+      "games": 60,
+      "wins": 45,
+      "draws": 4,
+      "losses": 11,
+      "win_rate": 0.75,
+      "avg_ms": 86.918,
+      "p99_ms": 96.387,
+      "tags": [
+        "model",
+        "alpha_beta",
+        "qsearch",
+        "killer_heuristic",
+        "history_heuristic",
+        "iddfs",
+        "transposition_table"
+      ]
+    },
+    {
+      "rank": 4,
+      "strategy_id": "gpt_6_2_astra",
+      "display_name": "gpt_6_2_astra",
+      "elo": 1668,
+      "games": 60,
+      "wins": 41,
+      "draws": 10,
+      "losses": 9,
+      "win_rate": 0.6833333333333333,
+      "avg_ms": 87.56,
+      "p99_ms": 92.553,
+      "tags": [
+        "model",
+        "alpha_beta",
+        "killer_heuristic",
+        "history_heuristic",
+        "pst",
+        "iddfs"
+      ]
+    },
+    {
+      "rank": 5,
+      "strategy_id": "gpt_6_2_sol",
+      "display_name": "gpt_6_2_sol",
+      "elo": 1666,
+      "games": 60,
+      "wins": 40,
+      "draws": 7,
+      "losses": 13,
+      "win_rate": 0.6666666666666666,
+      "avg_ms": 86.646,
+      "p99_ms": 92.665,
+      "tags": [
+        "model",
+        "alpha_beta",
+        "killer_heuristic",
+        "history_heuristic",
+        "pst",
+        "iddfs",
+        "transposition_table"
+      ]
+    },
+    {
+      "rank": 6,
+      "strategy_id": "ds_flash",
+      "display_name": "ds_flash",
+      "elo": 1628,
+      "games": 60,
+      "wins": 33,
+      "draws": 10,
+      "losses": 17,
+      "win_rate": 0.55,
+      "avg_ms": 91.058,
+      "p99_ms": 105.147,
+      "tags": [
+        "model",
+        "alpha_beta",
+        "qsearch",
+        "killer_heuristic",
+        "history_heuristic",
+        "iddfs",
+        "transposition_table"
+      ]
+    },
+    {
+      "rank": 7,
+      "strategy_id": "doubao_seed_2_1_turbo",
+      "display_name": "doubao_seed_2_1_turbo",
+      "elo": 1597,
+      "games": 60,
+      "wins": 34,
+      "draws": 8,
+      "losses": 18,
+      "win_rate": 0.5666666666666667,
+      "avg_ms": 94.358,
+      "p99_ms": 109.56,
+      "tags": [
+        "model",
+        "alpha_beta",
+        "qsearch",
+        "killer_heuristic",
+        "history_heuristic",
+        "iddfs",
+        "transposition_table"
+      ]
+    },
+    {
+      "rank": 8,
+      "strategy_id": "ds_v4_pro",
+      "display_name": "ds_v4_pro",
+      "elo": 1608,
+      "games": 60,
+      "wins": 34,
+      "draws": 6,
+      "losses": 20,
+      "win_rate": 0.5666666666666667,
+      "avg_ms": 91.386,
+      "p99_ms": 98.385,
+      "tags": [
+        "model",
+        "alpha_beta",
+        "qsearch",
+        "killer_heuristic",
+        "history_heuristic",
+        "iddfs"
+      ]
+    },
+    {
+      "rank": 9,
+      "strategy_id": "claude_opus_5_5",
+      "display_name": "claude_opus_5_5",
+      "elo": 1522,
+      "games": 60,
+      "wins": 30,
+      "draws": 4,
+      "losses": 26,
+      "win_rate": 0.5,
+      "avg_ms": 81.361,
+      "p99_ms": 100.62,
+      "tags": [
+        "model",
+        "alpha_beta",
+        "qsearch",
+        "killer_heuristic",
+        "pst",
+        "iddfs"
+      ]
+    },
+    {
+      "rank": 10,
+      "strategy_id": "gpt_6_1_terra",
+      "display_name": "gpt_6_1_terra",
+      "elo": 1477,
+      "games": 60,
+      "wins": 24,
+      "draws": 13,
+      "losses": 23,
+      "win_rate": 0.4,
+      "avg_ms": 89.687,
+      "p99_ms": 92.644,
+      "tags": [
+        "model",
+        "alpha_beta",
+        "qsearch",
+        "iddfs",
+        "transposition_table"
+      ]
+    },
+    {
+      "rank": 11,
+      "strategy_id": "baseline_ab_d3",
+      "display_name": "baseline_ab_d3",
+      "elo": 1416,
+      "games": 60,
+      "wins": 21,
+      "draws": 7,
+      "losses": 32,
+      "win_rate": 0.35,
+      "avg_ms": 26.59,
+      "p99_ms": 94.814,
+      "tags": [
+        "baseline"
+      ]
+    },
+    {
+      "rank": 12,
+      "strategy_id": "qwen_3_8_max",
+      "display_name": "qwen_3_8_max",
+      "elo": 1349,
+      "games": 60,
+      "wins": 17,
+      "draws": 5,
+      "losses": 38,
+      "win_rate": 0.2833333333333333,
+      "avg_ms": 88.67,
+      "p99_ms": 92.648,
+      "tags": [
+        "model",
+        "alpha_beta",
+        "qsearch",
+        "killer_heuristic",
+        "history_heuristic",
+        "iddfs"
+      ]
+    },
+    {
+      "rank": 13,
+      "strategy_id": "doubao_seed_2_1_pro",
+      "display_name": "doubao_seed_2_1_pro",
+      "elo": 1255,
+      "games": 60,
+      "wins": 0,
+      "draws": 13,
+      "losses": 47,
+      "win_rate": 0.0,
+      "avg_ms": 13.447,
+      "p99_ms": 29.54,
+      "tags": [
+        "model",
+        "alpha_beta",
+        "qsearch",
+        "killer_heuristic",
+        "history_heuristic",
+        "iddfs",
+        "transposition_table"
+      ]
+    },
+    {
+      "rank": 14,
+      "strategy_id": "minimax_m3",
+      "display_name": "minimax_m3",
+      "elo": 1203,
+      "games": 60,
+      "wins": 0,
+      "draws": 13,
+      "losses": 47,
+      "win_rate": 0.0,
+      "avg_ms": 0.808,
+      "p99_ms": 1.848,
+      "tags": [
+        "model",
+        "alpha_beta",
+        "iddfs"
+      ]
+    },
+    {
+      "rank": 15,
+      "strategy_id": "claude_fable_5_2",
+      "display_name": "claude_fable_5_2",
+      "elo": 1217,
+      "games": 60,
+      "wins": 1,
+      "draws": 10,
+      "losses": 49,
+      "win_rate": 0.016666666666666666,
+      "avg_ms": 1.08,
+      "p99_ms": 2.591,
+      "tags": [
+        "model",
+        "alpha_beta",
+        "qsearch",
+        "killer_heuristic",
+        "history_heuristic",
+        "pst",
+        "iddfs",
+        "transposition_table"
+      ]
+    },
+    {
+      "rank": 16,
+      "strategy_id": "claude_sonnet_5_5",
+      "display_name": "claude_sonnet_5_5",
+      "elo": 1231,
+      "games": 60,
+      "wins": 1,
+      "draws": 10,
+      "losses": 49,
+      "win_rate": 0.016666666666666666,
+      "avg_ms": 2.487,
+      "p99_ms": 6.614,
+      "tags": [
+        "model",
+        "alpha_beta",
+        "qsearch",
+        "killer_heuristic",
+        "pst"
+      ]
+    }
+  ],
+  "h2h_matrix": [
+    {
+      "strategy_id": "gemini_4_neon",
+      "opponents": [
+        {
+          "strategy_id": "claude_fable_5_2",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "claude_sonnet_5_5",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "doubao_seed_2_1_pro",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "ds_flash",
+          "wins": 3,
+          "draws": 1,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "ds_v4_pro",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "gemini_4_hydrogen",
+          "wins": 2,
+          "draws": 1,
+          "losses": 1,
+          "games": 4
+        },
+        {
+          "strategy_id": "glm_5_3",
+          "wins": 2,
+          "draws": 1,
+          "losses": 1,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_1_terra",
+          "wins": 2,
+          "draws": 2,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_2_astra",
+          "wins": 1,
+          "draws": 2,
+          "losses": 1,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_2_sol",
+          "wins": 2,
+          "draws": 2,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "minimax_m3",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "baseline_ab_d3",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "claude_opus_5_5",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "doubao_seed_2_1_turbo",
+          "wins": 3,
+          "draws": 1,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "qwen_3_8_max",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        }
+      ]
+    },
+    {
+      "strategy_id": "gemini_4_hydrogen",
+      "opponents": [
+        {
+          "strategy_id": "claude_fable_5_2",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "claude_sonnet_5_5",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "doubao_seed_2_1_pro",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "ds_flash",
+          "wins": 3,
+          "draws": 1,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "ds_v4_pro",
+          "wins": 2,
+          "draws": 1,
+          "losses": 1,
+          "games": 4
+        },
+        {
+          "strategy_id": "gemini_4_neon",
+          "wins": 1,
+          "draws": 1,
+          "losses": 2,
+          "games": 4
+        },
+        {
+          "strategy_id": "glm_5_3",
+          "wins": 2,
+          "draws": 0,
+          "losses": 2,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_1_terra",
+          "wins": 3,
+          "draws": 1,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_2_astra",
+          "wins": 1,
+          "draws": 2,
+          "losses": 1,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_2_sol",
+          "wins": 0,
+          "draws": 3,
+          "losses": 1,
+          "games": 4
+        },
+        {
+          "strategy_id": "minimax_m3",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "baseline_ab_d3",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "claude_opus_5_5",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "doubao_seed_2_1_turbo",
+          "wins": 1,
+          "draws": 3,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "qwen_3_8_max",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        }
+      ]
+    },
+    {
+      "strategy_id": "glm_5_3",
+      "opponents": [
+        {
+          "strategy_id": "claude_fable_5_2",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "claude_sonnet_5_5",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "doubao_seed_2_1_pro",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "ds_flash",
+          "wins": 2,
+          "draws": 1,
+          "losses": 1,
+          "games": 4
+        },
+        {
+          "strategy_id": "ds_v4_pro",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "gemini_4_hydrogen",
+          "wins": 2,
+          "draws": 0,
+          "losses": 2,
+          "games": 4
+        },
+        {
+          "strategy_id": "gemini_4_neon",
+          "wins": 1,
+          "draws": 1,
+          "losses": 2,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_1_terra",
+          "wins": 3,
+          "draws": 0,
+          "losses": 1,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_2_astra",
+          "wins": 1,
+          "draws": 0,
+          "losses": 3,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_2_sol",
+          "wins": 2,
+          "draws": 0,
+          "losses": 2,
+          "games": 4
+        },
+        {
+          "strategy_id": "minimax_m3",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "baseline_ab_d3",
+          "wins": 3,
+          "draws": 1,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "claude_opus_5_5",
+          "wins": 3,
+          "draws": 1,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "doubao_seed_2_1_turbo",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "qwen_3_8_max",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        }
+      ]
+    },
+    {
+      "strategy_id": "gpt_6_2_astra",
+      "opponents": [
+        {
+          "strategy_id": "claude_fable_5_2",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "claude_sonnet_5_5",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "doubao_seed_2_1_pro",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "ds_flash",
+          "wins": 2,
+          "draws": 2,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "ds_v4_pro",
+          "wins": 2,
+          "draws": 1,
+          "losses": 1,
+          "games": 4
+        },
+        {
+          "strategy_id": "gemini_4_hydrogen",
+          "wins": 1,
+          "draws": 2,
+          "losses": 1,
+          "games": 4
+        },
+        {
+          "strategy_id": "gemini_4_neon",
+          "wins": 1,
+          "draws": 2,
+          "losses": 1,
+          "games": 4
+        },
+        {
+          "strategy_id": "glm_5_3",
+          "wins": 3,
+          "draws": 0,
+          "losses": 1,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_1_terra",
+          "wins": 3,
+          "draws": 1,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_2_sol",
+          "wins": 1,
+          "draws": 1,
+          "losses": 2,
+          "games": 4
+        },
+        {
+          "strategy_id": "minimax_m3",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "baseline_ab_d3",
+          "wins": 2,
+          "draws": 0,
+          "losses": 2,
+          "games": 4
+        },
+        {
+          "strategy_id": "claude_opus_5_5",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "doubao_seed_2_1_turbo",
+          "wins": 2,
+          "draws": 1,
+          "losses": 1,
+          "games": 4
+        },
+        {
+          "strategy_id": "qwen_3_8_max",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        }
+      ]
+    },
+    {
+      "strategy_id": "gpt_6_2_sol",
+      "opponents": [
+        {
+          "strategy_id": "claude_fable_5_2",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "claude_sonnet_5_5",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "doubao_seed_2_1_pro",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "ds_flash",
+          "wins": 1,
+          "draws": 0,
+          "losses": 3,
+          "games": 4
+        },
+        {
+          "strategy_id": "ds_v4_pro",
+          "wins": 1,
+          "draws": 0,
+          "losses": 3,
+          "games": 4
+        },
+        {
+          "strategy_id": "gemini_4_hydrogen",
+          "wins": 1,
+          "draws": 3,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "gemini_4_neon",
+          "wins": 0,
+          "draws": 2,
+          "losses": 2,
+          "games": 4
+        },
+        {
+          "strategy_id": "glm_5_3",
+          "wins": 2,
+          "draws": 0,
+          "losses": 2,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_1_terra",
+          "wins": 2,
+          "draws": 1,
+          "losses": 1,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_2_astra",
+          "wins": 2,
+          "draws": 1,
+          "losses": 1,
+          "games": 4
+        },
+        {
+          "strategy_id": "minimax_m3",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "baseline_ab_d3",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "claude_opus_5_5",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "doubao_seed_2_1_turbo",
+          "wins": 3,
+          "draws": 0,
+          "losses": 1,
+          "games": 4
+        },
+        {
+          "strategy_id": "qwen_3_8_max",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        }
+      ]
+    },
+    {
+      "strategy_id": "ds_flash",
+      "opponents": [
+        {
+          "strategy_id": "claude_fable_5_2",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "claude_sonnet_5_5",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "doubao_seed_2_1_pro",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "ds_v4_pro",
+          "wins": 2,
+          "draws": 0,
+          "losses": 2,
+          "games": 4
+        },
+        {
+          "strategy_id": "gemini_4_hydrogen",
+          "wins": 0,
+          "draws": 1,
+          "losses": 3,
+          "games": 4
+        },
+        {
+          "strategy_id": "gemini_4_neon",
+          "wins": 0,
+          "draws": 1,
+          "losses": 3,
+          "games": 4
+        },
+        {
+          "strategy_id": "glm_5_3",
+          "wins": 1,
+          "draws": 1,
+          "losses": 2,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_1_terra",
+          "wins": 1,
+          "draws": 3,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_2_astra",
+          "wins": 0,
+          "draws": 2,
+          "losses": 2,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_2_sol",
+          "wins": 3,
+          "draws": 0,
+          "losses": 1,
+          "games": 4
+        },
+        {
+          "strategy_id": "minimax_m3",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "baseline_ab_d3",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "claude_opus_5_5",
+          "wins": 1,
+          "draws": 1,
+          "losses": 2,
+          "games": 4
+        },
+        {
+          "strategy_id": "doubao_seed_2_1_turbo",
+          "wins": 2,
+          "draws": 0,
+          "losses": 2,
+          "games": 4
+        },
+        {
+          "strategy_id": "qwen_3_8_max",
+          "wins": 3,
+          "draws": 1,
+          "losses": 0,
+          "games": 4
+        }
+      ]
+    },
+    {
+      "strategy_id": "doubao_seed_2_1_turbo",
+      "opponents": [
+        {
+          "strategy_id": "claude_fable_5_2",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "claude_sonnet_5_5",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "doubao_seed_2_1_pro",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "ds_flash",
+          "wins": 2,
+          "draws": 0,
+          "losses": 2,
+          "games": 4
+        },
+        {
+          "strategy_id": "ds_v4_pro",
+          "wins": 1,
+          "draws": 1,
+          "losses": 2,
+          "games": 4
+        },
+        {
+          "strategy_id": "gemini_4_hydrogen",
+          "wins": 0,
+          "draws": 3,
+          "losses": 1,
+          "games": 4
+        },
+        {
+          "strategy_id": "gemini_4_neon",
+          "wins": 0,
+          "draws": 1,
+          "losses": 3,
+          "games": 4
+        },
+        {
+          "strategy_id": "glm_5_3",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_1_terra",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_2_astra",
+          "wins": 1,
+          "draws": 1,
+          "losses": 2,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_2_sol",
+          "wins": 1,
+          "draws": 0,
+          "losses": 3,
+          "games": 4
+        },
+        {
+          "strategy_id": "minimax_m3",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "baseline_ab_d3",
+          "wins": 3,
+          "draws": 1,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "claude_opus_5_5",
+          "wins": 2,
+          "draws": 1,
+          "losses": 1,
+          "games": 4
+        },
+        {
+          "strategy_id": "qwen_3_8_max",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        }
+      ]
+    },
+    {
+      "strategy_id": "ds_v4_pro",
+      "opponents": [
+        {
+          "strategy_id": "claude_fable_5_2",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "claude_sonnet_5_5",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "doubao_seed_2_1_pro",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "ds_flash",
+          "wins": 2,
+          "draws": 0,
+          "losses": 2,
+          "games": 4
+        },
+        {
+          "strategy_id": "gemini_4_hydrogen",
+          "wins": 1,
+          "draws": 1,
+          "losses": 2,
+          "games": 4
+        },
+        {
+          "strategy_id": "gemini_4_neon",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "glm_5_3",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_1_terra",
+          "wins": 2,
+          "draws": 1,
+          "losses": 1,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_2_astra",
+          "wins": 1,
+          "draws": 1,
+          "losses": 2,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_2_sol",
+          "wins": 3,
+          "draws": 0,
+          "losses": 1,
+          "games": 4
+        },
+        {
+          "strategy_id": "minimax_m3",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "baseline_ab_d3",
+          "wins": 2,
+          "draws": 2,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "claude_opus_5_5",
+          "wins": 2,
+          "draws": 0,
+          "losses": 2,
+          "games": 4
+        },
+        {
+          "strategy_id": "doubao_seed_2_1_turbo",
+          "wins": 2,
+          "draws": 1,
+          "losses": 1,
+          "games": 4
+        },
+        {
+          "strategy_id": "qwen_3_8_max",
+          "wins": 3,
+          "draws": 0,
+          "losses": 1,
+          "games": 4
+        }
+      ]
+    },
+    {
+      "strategy_id": "claude_opus_5_5",
+      "opponents": [
+        {
+          "strategy_id": "claude_fable_5_2",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "claude_sonnet_5_5",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "doubao_seed_2_1_pro",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "ds_flash",
+          "wins": 2,
+          "draws": 1,
+          "losses": 1,
+          "games": 4
+        },
+        {
+          "strategy_id": "ds_v4_pro",
+          "wins": 2,
+          "draws": 0,
+          "losses": 2,
+          "games": 4
+        },
+        {
+          "strategy_id": "gemini_4_hydrogen",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "gemini_4_neon",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "glm_5_3",
+          "wins": 0,
+          "draws": 1,
+          "losses": 3,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_1_terra",
+          "wins": 3,
+          "draws": 1,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_2_astra",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_2_sol",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "minimax_m3",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "baseline_ab_d3",
+          "wins": 2,
+          "draws": 0,
+          "losses": 2,
+          "games": 4
+        },
+        {
+          "strategy_id": "doubao_seed_2_1_turbo",
+          "wins": 1,
+          "draws": 1,
+          "losses": 2,
+          "games": 4
+        },
+        {
+          "strategy_id": "qwen_3_8_max",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        }
+      ]
+    },
+    {
+      "strategy_id": "gpt_6_1_terra",
+      "opponents": [
+        {
+          "strategy_id": "claude_fable_5_2",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "claude_sonnet_5_5",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "doubao_seed_2_1_pro",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "ds_flash",
+          "wins": 0,
+          "draws": 3,
+          "losses": 1,
+          "games": 4
+        },
+        {
+          "strategy_id": "ds_v4_pro",
+          "wins": 1,
+          "draws": 1,
+          "losses": 2,
+          "games": 4
+        },
+        {
+          "strategy_id": "gemini_4_hydrogen",
+          "wins": 0,
+          "draws": 1,
+          "losses": 3,
+          "games": 4
+        },
+        {
+          "strategy_id": "gemini_4_neon",
+          "wins": 0,
+          "draws": 2,
+          "losses": 2,
+          "games": 4
+        },
+        {
+          "strategy_id": "glm_5_3",
+          "wins": 1,
+          "draws": 0,
+          "losses": 3,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_2_astra",
+          "wins": 0,
+          "draws": 1,
+          "losses": 3,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_2_sol",
+          "wins": 1,
+          "draws": 1,
+          "losses": 2,
+          "games": 4
+        },
+        {
+          "strategy_id": "minimax_m3",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "baseline_ab_d3",
+          "wins": 2,
+          "draws": 2,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "claude_opus_5_5",
+          "wins": 0,
+          "draws": 1,
+          "losses": 3,
+          "games": 4
+        },
+        {
+          "strategy_id": "doubao_seed_2_1_turbo",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "qwen_3_8_max",
+          "wins": 3,
+          "draws": 1,
+          "losses": 0,
+          "games": 4
+        }
+      ]
+    },
+    {
+      "strategy_id": "baseline_ab_d3",
+      "opponents": [
+        {
+          "strategy_id": "claude_fable_5_2",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "claude_sonnet_5_5",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "doubao_seed_2_1_pro",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "ds_flash",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "ds_v4_pro",
+          "wins": 0,
+          "draws": 2,
+          "losses": 2,
+          "games": 4
+        },
+        {
+          "strategy_id": "gemini_4_hydrogen",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "gemini_4_neon",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "glm_5_3",
+          "wins": 0,
+          "draws": 1,
+          "losses": 3,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_1_terra",
+          "wins": 0,
+          "draws": 2,
+          "losses": 2,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_2_astra",
+          "wins": 2,
+          "draws": 0,
+          "losses": 2,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_2_sol",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "minimax_m3",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "claude_opus_5_5",
+          "wins": 2,
+          "draws": 0,
+          "losses": 2,
+          "games": 4
+        },
+        {
+          "strategy_id": "doubao_seed_2_1_turbo",
+          "wins": 0,
+          "draws": 1,
+          "losses": 3,
+          "games": 4
+        },
+        {
+          "strategy_id": "qwen_3_8_max",
+          "wins": 1,
+          "draws": 1,
+          "losses": 2,
+          "games": 4
+        }
+      ]
+    },
+    {
+      "strategy_id": "qwen_3_8_max",
+      "opponents": [
+        {
+          "strategy_id": "claude_fable_5_2",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "claude_sonnet_5_5",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "doubao_seed_2_1_pro",
+          "wins": 3,
+          "draws": 1,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "ds_flash",
+          "wins": 0,
+          "draws": 1,
+          "losses": 3,
+          "games": 4
+        },
+        {
+          "strategy_id": "ds_v4_pro",
+          "wins": 1,
+          "draws": 0,
+          "losses": 3,
+          "games": 4
+        },
+        {
+          "strategy_id": "gemini_4_hydrogen",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "gemini_4_neon",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "glm_5_3",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_1_terra",
+          "wins": 0,
+          "draws": 1,
+          "losses": 3,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_2_astra",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_2_sol",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "minimax_m3",
+          "wins": 3,
+          "draws": 1,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "baseline_ab_d3",
+          "wins": 2,
+          "draws": 1,
+          "losses": 1,
+          "games": 4
+        },
+        {
+          "strategy_id": "claude_opus_5_5",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "doubao_seed_2_1_turbo",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        }
+      ]
+    },
+    {
+      "strategy_id": "doubao_seed_2_1_pro",
+      "opponents": [
+        {
+          "strategy_id": "claude_fable_5_2",
+          "wins": 0,
+          "draws": 4,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "claude_sonnet_5_5",
+          "wins": 0,
+          "draws": 4,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "ds_flash",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "ds_v4_pro",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "gemini_4_hydrogen",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "gemini_4_neon",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "glm_5_3",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_1_terra",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_2_astra",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_2_sol",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "minimax_m3",
+          "wins": 0,
+          "draws": 4,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "baseline_ab_d3",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "claude_opus_5_5",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "doubao_seed_2_1_turbo",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "qwen_3_8_max",
+          "wins": 0,
+          "draws": 1,
+          "losses": 3,
+          "games": 4
+        }
+      ]
+    },
+    {
+      "strategy_id": "minimax_m3",
+      "opponents": [
+        {
+          "strategy_id": "claude_fable_5_2",
+          "wins": 0,
+          "draws": 4,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "claude_sonnet_5_5",
+          "wins": 0,
+          "draws": 4,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "doubao_seed_2_1_pro",
+          "wins": 0,
+          "draws": 4,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "ds_flash",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "ds_v4_pro",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "gemini_4_hydrogen",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "gemini_4_neon",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "glm_5_3",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_1_terra",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_2_astra",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_2_sol",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "baseline_ab_d3",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "claude_opus_5_5",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "doubao_seed_2_1_turbo",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "qwen_3_8_max",
+          "wins": 0,
+          "draws": 1,
+          "losses": 3,
+          "games": 4
+        }
+      ]
+    },
+    {
+      "strategy_id": "claude_fable_5_2",
+      "opponents": [
+        {
+          "strategy_id": "claude_sonnet_5_5",
+          "wins": 1,
+          "draws": 2,
+          "losses": 1,
+          "games": 4
+        },
+        {
+          "strategy_id": "doubao_seed_2_1_pro",
+          "wins": 0,
+          "draws": 4,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "ds_flash",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "ds_v4_pro",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "gemini_4_hydrogen",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "gemini_4_neon",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "glm_5_3",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_1_terra",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_2_astra",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_2_sol",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "minimax_m3",
+          "wins": 0,
+          "draws": 4,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "baseline_ab_d3",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "claude_opus_5_5",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "doubao_seed_2_1_turbo",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "qwen_3_8_max",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        }
+      ]
+    },
+    {
+      "strategy_id": "claude_sonnet_5_5",
+      "opponents": [
+        {
+          "strategy_id": "claude_fable_5_2",
+          "wins": 1,
+          "draws": 2,
+          "losses": 1,
+          "games": 4
+        },
+        {
+          "strategy_id": "doubao_seed_2_1_pro",
+          "wins": 0,
+          "draws": 4,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "ds_flash",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "ds_v4_pro",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "gemini_4_hydrogen",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "gemini_4_neon",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "glm_5_3",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_1_terra",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_2_astra",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "gpt_6_2_sol",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "minimax_m3",
+          "wins": 0,
+          "draws": 4,
+          "losses": 0,
+          "games": 4
+        },
+        {
+          "strategy_id": "baseline_ab_d3",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "claude_opus_5_5",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "doubao_seed_2_1_turbo",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        },
+        {
+          "strategy_id": "qwen_3_8_max",
+          "wins": 0,
+          "draws": 0,
+          "losses": 4,
+          "games": 4
+        }
+      ]
+    }
+  ],
+  "highlights": []
+}

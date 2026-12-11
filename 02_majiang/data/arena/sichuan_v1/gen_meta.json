@@ -1,0 +1,1181 @@
+{
+  "prompt_sha256": "93696369ffc2f9e568cfbcad2790b867d76960cccaf7e9f61375890182c616bd",
+  "slots": {
+    "gpt_6_1_sol": {
+      "slot": "gpt_6_1_sol",
+      "display_name": "GPT 6.1 Sol",
+      "model": "gpt-6.1-sol",
+      "ok": true,
+      "reused_existing": true,
+      "prompt_sha256": "93696369ffc2f9e568cfbcad2790b867d76960cccaf7e9f61375890182c616bd",
+      "smoke": {
+        "ok": true,
+        "stage": "passed",
+        "level1": {
+          "ok": true,
+          "calls": 46,
+          "errors": 0,
+          "timeouts": 0,
+          "illegal_actions": 0,
+          "chat_violations": 0,
+          "tripped_rounds": 0,
+          "error_samples": []
+        },
+        "level2": {
+          "ok": true,
+          "rounds": 20,
+          "calls": 331,
+          "errors": 0,
+          "timeouts": 0,
+          "tripped_rounds": 0,
+          "avg_ms": 0.299,
+          "p99_ms": 1.587,
+          "max_ms": 3.946,
+          "avg_score": 1.45,
+          "win_rate": 0.65,
+          "flower_pig_rate": 0.0,
+          "error_samples": []
+        }
+      },
+      "file": "strategies/sichuan_v1/gpt_6_1_sol.py"
+    },
+    "claude_fable_5_2": {
+      "slot": "claude_fable_5_2",
+      "display_name": "Claude Fable 5.2",
+      "tier": "top",
+      "stage": "pilot",
+      "model": "claude-fable-5-2",
+      "ok": true,
+      "prompt_sha256": "93696369ffc2f9e568cfbcad2790b867d76960cccaf7e9f61375890182c616bd",
+      "channel": "zc_cc",
+      "generated_at": "2026-11-30T05:21:20.742744+00:00",
+      "code_lines": 609,
+      "smoke": {
+        "ok": true,
+        "stage": "passed",
+        "level1": {
+          "ok": true,
+          "calls": 40,
+          "errors": 0,
+          "timeouts": 0,
+          "illegal_actions": 0,
+          "chat_violations": 0,
+          "tripped_rounds": 0,
+          "error_samples": []
+        },
+        "level2": {
+          "ok": true,
+          "rounds": 20,
+          "calls": 309,
+          "errors": 0,
+          "timeouts": 1,
+          "tripped_rounds": 0,
+          "avg_ms": 0.798,
+          "p99_ms": 11.224,
+          "max_ms": 91.897,
+          "avg_score": -0.1,
+          "win_rate": 0.65,
+          "flower_pig_rate": 0.0,
+          "error_samples": []
+        }
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "passed",
+          "channel": "zc_cc",
+          "elapsed_ms": 266155.9,
+          "usage": {
+            "input_tokens": 4,
+            "cache_creation_input_tokens": 6029,
+            "cache_read_input_tokens": 0,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 6029,
+              "ephemeral_1h_input_tokens": 0
+            },
+            "output_tokens": 36311,
+            "service_tier": "standard",
+            "inference_geo": "global",
+            "speed": "standard",
+            "output_tokens_details": {
+              "thinking_tokens": 28929
+            },
+            "iterations": [
+              {
+                "input_tokens": 4,
+                "output_tokens": 36311,
+                "cache_read_input_tokens": 0,
+                "cache_creation_input_tokens": 6029,
+                "cache_creation": {
+                  "ephemeral_5m_input_tokens": 6029,
+                  "ephemeral_1h_input_tokens": 0
+                },
+                "type": "message"
+              }
+            ]
+          },
+          "code_lines": 609
+        }
+      ],
+      "file": "strategies/sichuan_v1/claude_fable_5_2.py"
+    },
+    "gemini_4_carbon": {
+      "slot": "gemini_4_carbon",
+      "display_name": "Gemini 4 Carbon",
+      "tier": "top",
+      "stage": "pilot",
+      "model": "gemini-4-carbon",
+      "ok": true,
+      "prompt_sha256": "93696369ffc2f9e568cfbcad2790b867d76960cccaf7e9f61375890182c616bd",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "smoke_failed",
+          "stage": "level1",
+          "channel": "seven_gemini",
+          "elapsed_ms": 167321.1,
+          "archived_buggy": "gemini_4_carbon_attempt1_20261130T053827Z.py",
+          "smoke": {
+            "ok": false,
+            "stage": "level1",
+            "level1": {
+              "ok": false,
+              "calls": 38,
+              "errors": 0,
+              "timeouts": 2,
+              "illegal_actions": 0,
+              "chat_violations": 0,
+              "tripped_rounds": 0,
+              "error_samples": []
+            }
+          }
+        }
+      ],
+      "smoke": {
+        "ok": true,
+        "stage": "passed",
+        "level1": {
+          "ok": true,
+          "calls": 70,
+          "errors": 0,
+          "timeouts": 1,
+          "illegal_actions": 0,
+          "chat_violations": 0,
+          "tripped_rounds": 0,
+          "error_samples": []
+        },
+        "level2": {
+          "ok": true,
+          "rounds": 20,
+          "calls": 371,
+          "errors": 0,
+          "timeouts": 0,
+          "tripped_rounds": 0,
+          "avg_ms": 1.383,
+          "p99_ms": 8.715,
+          "max_ms": 37.273,
+          "avg_score": -2.4,
+          "win_rate": 0.4,
+          "flower_pig_rate": 0.0,
+          "error_samples": []
+        }
+      },
+      "file": "strategies/sichuan_v1/gemini_4_carbon.py",
+      "channel": "seven_gemini",
+      "code_lines": 1363,
+      "generated_at": "2026-11-30T05:24:41+00:00"
+    },
+    "ds_v4_pro": {
+      "slot": "ds_v4_pro",
+      "display_name": "DeepSeek V4 Pro",
+      "tier": "china",
+      "stage": "pilot",
+      "model": "deepseek-v4-pro",
+      "ok": true,
+      "prompt_sha256": "93696369ffc2f9e568cfbcad2790b867d76960cccaf7e9f61375890182c616bd",
+      "channel": "zc_china",
+      "generated_at": "2026-11-30T04:52:37.357713+00:00",
+      "code_lines": 758,
+      "smoke": {
+        "ok": true,
+        "stage": "passed",
+        "level1": {
+          "ok": true,
+          "calls": 41,
+          "errors": 0,
+          "timeouts": 0,
+          "illegal_actions": 0,
+          "chat_violations": 0,
+          "tripped_rounds": 0,
+          "error_samples": []
+        },
+        "level2": {
+          "ok": true,
+          "rounds": 20,
+          "calls": 316,
+          "errors": 0,
+          "timeouts": 0,
+          "tripped_rounds": 0,
+          "avg_ms": 0.133,
+          "p99_ms": 0.934,
+          "max_ms": 1.551,
+          "avg_score": 1.5,
+          "win_rate": 0.8,
+          "flower_pig_rate": 0.0,
+          "error_samples": []
+        }
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "api_error",
+          "error": "ConnectError: "
+        },
+        {
+          "attempt": 2,
+          "status": "api_error",
+          "error": "ConnectError: "
+        },
+        {
+          "attempt": 3,
+          "status": "passed",
+          "channel": "zc_china",
+          "elapsed_ms": 223288.9,
+          "usage": {
+            "completion_tokens": 44057,
+            "completion_tokens_details": {
+              "reasoning_tokens": 38054
+            },
+            "prompt_tokens": 4525,
+            "prompt_tokens_details": {
+              "cached_tokens": 40
+            },
+            "total_tokens": 48582
+          },
+          "code_lines": 758
+        }
+      ],
+      "file": "strategies/sichuan_v1/ds_v4_pro.py"
+    },
+    "claude_opus_5_5": {
+      "slot": "claude_opus_5_5",
+      "display_name": "Claude Opus 5.5",
+      "tier": "flagship",
+      "stage": "stage2",
+      "model": "claude-opus-5-5",
+      "ok": true,
+      "prompt_sha256": "93696369ffc2f9e568cfbcad2790b867d76960cccaf7e9f61375890182c616bd",
+      "channel": "zc_cc",
+      "generated_at": "2026-11-30T06:13:25.476600+00:00",
+      "code_lines": 771,
+      "smoke": {
+        "ok": true,
+        "stage": "passed",
+        "level1": {
+          "ok": true,
+          "calls": 70,
+          "errors": 0,
+          "timeouts": 0,
+          "illegal_actions": 0,
+          "chat_violations": 0,
+          "tripped_rounds": 0,
+          "error_samples": []
+        },
+        "level2": {
+          "ok": true,
+          "rounds": 20,
+          "calls": 355,
+          "errors": 0,
+          "timeouts": 0,
+          "tripped_rounds": 0,
+          "avg_ms": 0.215,
+          "p99_ms": 1.041,
+          "max_ms": 1.836,
+          "avg_score": 0.0,
+          "win_rate": 0.55,
+          "flower_pig_rate": 0.0,
+          "error_samples": []
+        }
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "passed",
+          "channel": "zc_cc",
+          "elapsed_ms": 356158.3,
+          "usage": {
+            "input_tokens": 4,
+            "cache_creation_input_tokens": 6029,
+            "cache_read_input_tokens": 0,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 6029,
+              "ephemeral_1h_input_tokens": 0
+            },
+            "output_tokens": 52800,
+            "service_tier": "standard",
+            "inference_geo": "global",
+            "speed": "standard",
+            "output_tokens_details": {
+              "thinking_tokens": 43417
+            },
+            "iterations": [
+              {
+                "input_tokens": 4,
+                "output_tokens": 52800,
+                "cache_read_input_tokens": 0,
+                "cache_creation_input_tokens": 6029,
+                "cache_creation": {
+                  "ephemeral_5m_input_tokens": 6029,
+                  "ephemeral_1h_input_tokens": 0
+                },
+                "type": "message"
+              }
+            ]
+          },
+          "code_lines": 771
+        }
+      ],
+      "file": "strategies/sichuan_v1/claude_opus_5_5.py"
+    },
+    "gemini_4_neon": {
+      "slot": "gemini_4_neon",
+      "display_name": "Gemini 4 Neon",
+      "tier": "flagship",
+      "stage": "stage2",
+      "model": "gemini-4-neon",
+      "ok": true,
+      "prompt_sha256": "93696369ffc2f9e568cfbcad2790b867d76960cccaf7e9f61375890182c616bd",
+      "channel": "seven_gemini",
+      "generated_at": "2026-11-30T06:04:22.959942+00:00",
+      "code_lines": 1371,
+      "smoke": {
+        "ok": true,
+        "stage": "passed",
+        "level1": {
+          "ok": true,
+          "calls": 54,
+          "errors": 0,
+          "timeouts": 0,
+          "illegal_actions": 0,
+          "chat_violations": 0,
+          "tripped_rounds": 0,
+          "error_samples": []
+        },
+        "level2": {
+          "ok": true,
+          "rounds": 20,
+          "calls": 290,
+          "errors": 0,
+          "timeouts": 0,
+          "tripped_rounds": 0,
+          "avg_ms": 0.678,
+          "p99_ms": 2.959,
+          "max_ms": 4.406,
+          "avg_score": -0.05,
+          "win_rate": 0.75,
+          "flower_pig_rate": 0.0,
+          "error_samples": []
+        }
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "passed",
+          "channel": "seven_gemini",
+          "elapsed_ms": 268301.3,
+          "usage": {
+            "promptTokenCount": 4243,
+            "candidatesTokenCount": 27610,
+            "totalTokenCount": 31853
+          },
+          "code_lines": 1371
+        }
+      ],
+      "file": "strategies/sichuan_v1/gemini_4_neon.py"
+    },
+    "claude_sonnet_5_5": {
+      "slot": "claude_sonnet_5_5",
+      "display_name": "Claude Sonnet 5.5",
+      "tier": "standard",
+      "stage": "stage2",
+      "model": "claude-sonnet-5-5",
+      "ok": true,
+      "prompt_sha256": "93696369ffc2f9e568cfbcad2790b867d76960cccaf7e9f61375890182c616bd",
+      "channel": "zc_cc",
+      "generated_at": "2026-11-30T06:06:55.293420+00:00",
+      "code_lines": 904,
+      "smoke": {
+        "ok": true,
+        "stage": "passed",
+        "level1": {
+          "ok": true,
+          "calls": 32,
+          "errors": 0,
+          "timeouts": 0,
+          "illegal_actions": 0,
+          "chat_violations": 0,
+          "tripped_rounds": 0,
+          "error_samples": []
+        },
+        "level2": {
+          "ok": true,
+          "rounds": 20,
+          "calls": 300,
+          "errors": 0,
+          "timeouts": 0,
+          "tripped_rounds": 0,
+          "avg_ms": 0.336,
+          "p99_ms": 1.325,
+          "max_ms": 17.028,
+          "avg_score": 0.45,
+          "win_rate": 0.7,
+          "flower_pig_rate": 0.0,
+          "error_samples": []
+        }
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "passed",
+          "channel": "zc_cc",
+          "elapsed_ms": 150636.3,
+          "usage": {
+            "input_tokens": 4,
+            "cache_creation_input_tokens": 6029,
+            "cache_read_input_tokens": 0,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 6029,
+              "ephemeral_1h_input_tokens": 0
+            },
+            "output_tokens": 10244,
+            "service_tier": "standard",
+            "inference_geo": "global",
+            "speed": "standard",
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "iterations": [
+              {
+                "input_tokens": 4,
+                "output_tokens": 10244,
+                "cache_read_input_tokens": 0,
+                "cache_creation_input_tokens": 6029,
+                "cache_creation": {
+                  "ephemeral_5m_input_tokens": 6029,
+                  "ephemeral_1h_input_tokens": 0
+                },
+                "type": "message"
+              }
+            ]
+          },
+          "code_lines": 904
+        }
+      ],
+      "file": "strategies/sichuan_v1/claude_sonnet_5_5.py"
+    },
+    "gemini_4_hydrogen": {
+      "slot": "gemini_4_hydrogen",
+      "display_name": "Gemini 4 Hydrogen",
+      "tier": "standard",
+      "stage": "stage2",
+      "model": "gemini-4-hydrogen",
+      "ok": true,
+      "prompt_sha256": "93696369ffc2f9e568cfbcad2790b867d76960cccaf7e9f61375890182c616bd",
+      "channel": "seven_gemini",
+      "generated_at": "2026-11-30T06:22:38.338332+00:00",
+      "code_lines": 793,
+      "smoke": {
+        "ok": true,
+        "stage": "passed",
+        "level1": {
+          "ok": true,
+          "calls": 50,
+          "errors": 0,
+          "timeouts": 0,
+          "illegal_actions": 0,
+          "chat_violations": 0,
+          "tripped_rounds": 0,
+          "error_samples": []
+        },
+        "level2": {
+          "ok": true,
+          "rounds": 20,
+          "calls": 300,
+          "errors": 0,
+          "timeouts": 0,
+          "tripped_rounds": 0,
+          "avg_ms": 1.004,
+          "p99_ms": 4.496,
+          "max_ms": 17.076,
+          "avg_score": 0.55,
+          "win_rate": 0.75,
+          "flower_pig_rate": 0.0,
+          "error_samples": []
+        }
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "smoke_failed",
+          "stage": "level1",
+          "channel": "seven_gemini",
+          "elapsed_ms": 217995.9,
+          "archived_buggy": "gemini_4_hydrogen_attempt1_20261130T061716Z.py",
+          "smoke": {
+            "ok": false,
+            "stage": "level1",
+            "level1": {
+              "ok": false,
+              "calls": 70,
+              "errors": 0,
+              "timeouts": 1,
+              "illegal_actions": 0,
+              "chat_violations": 0,
+              "tripped_rounds": 0,
+              "error_samples": []
+            }
+          }
+        },
+        {
+          "attempt": 2,
+          "status": "smoke_failed",
+          "stage": "level1",
+          "channel": "seven_gemini",
+          "elapsed_ms": 197486.8,
+          "archived_buggy": "gemini_4_hydrogen_attempt2_20261130T062034Z.py",
+          "smoke": {
+            "ok": false,
+            "stage": "level1",
+            "level1": {
+              "ok": false,
+              "calls": 70,
+              "errors": 7,
+              "timeouts": 0,
+              "illegal_actions": 0,
+              "chat_violations": 0,
+              "tripped_rounds": 1,
+              "error_samples": [
+                "TypeError: 'NoneType' object is not iterable",
+                "TypeError: 'NoneType' object is not iterable",
+                "TypeError: 'NoneType' object is not iterable",
+                "TypeError: 'NoneType' object is not iterable",
+                "TypeError: 'NoneType' object is not iterable"
+              ]
+            }
+          }
+        },
+        {
+          "attempt": 3,
+          "status": "passed",
+          "channel": "seven_gemini",
+          "elapsed_ms": 121610.2,
+          "usage": {
+            "promptTokenCount": 4240,
+            "candidatesTokenCount": 22201,
+            "totalTokenCount": 26441
+          },
+          "code_lines": 793
+        }
+      ],
+      "file": "strategies/sichuan_v1/gemini_4_hydrogen.py"
+    },
+    "ds_flash": {
+      "slot": "ds_flash",
+      "display_name": "DeepSeek Flash",
+      "tier": "china",
+      "stage": "stage2",
+      "model": "deepseek-flash",
+      "ok": true,
+      "prompt_sha256": "93696369ffc2f9e568cfbcad2790b867d76960cccaf7e9f61375890182c616bd",
+      "channel": "zc_china",
+      "generated_at": "2026-11-30T06:26:24.936596+00:00",
+      "code_lines": 699,
+      "smoke": {
+        "ok": true,
+        "stage": "passed",
+        "level1": {
+          "ok": true,
+          "calls": 48,
+          "errors": 0,
+          "timeouts": 0,
+          "illegal_actions": 0,
+          "chat_violations": 0,
+          "tripped_rounds": 0,
+          "error_samples": []
+        },
+        "level2": {
+          "ok": true,
+          "rounds": 20,
+          "calls": 334,
+          "errors": 0,
+          "timeouts": 0,
+          "tripped_rounds": 0,
+          "avg_ms": 0.124,
+          "p99_ms": 0.702,
+          "max_ms": 1.139,
+          "avg_score": 0.55,
+          "win_rate": 0.65,
+          "flower_pig_rate": 0.0,
+          "error_samples": []
+        }
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "passed",
+          "channel": "zc_china",
+          "elapsed_ms": 225112.4,
+          "usage": {
+            "completion_tokens": 43938,
+            "completion_tokens_details": {
+              "reasoning_tokens": 37863
+            },
+            "prompt_tokens": 4525,
+            "prompt_tokens_details": {
+              "cached_tokens": 40
+            },
+            "total_tokens": 48463
+          },
+          "code_lines": 699
+        }
+      ],
+      "file": "strategies/sichuan_v1/ds_flash.py"
+    },
+    "glm_5_3": {
+      "slot": "glm_5_3",
+      "display_name": "GLM 5.3",
+      "tier": "china",
+      "stage": "stage2",
+      "model": "glm-5.3",
+      "ok": true,
+      "prompt_sha256": "93696369ffc2f9e568cfbcad2790b867d76960cccaf7e9f61375890182c616bd",
+      "channel": "zc_china",
+      "generated_at": "2026-11-30T06:29:53.888222+00:00",
+      "code_lines": 814,
+      "smoke": {
+        "ok": true,
+        "stage": "passed",
+        "level1": {
+          "ok": true,
+          "calls": 62,
+          "errors": 0,
+          "timeouts": 0,
+          "illegal_actions": 0,
+          "chat_violations": 0,
+          "tripped_rounds": 0,
+          "error_samples": []
+        },
+        "level2": {
+          "ok": true,
+          "rounds": 20,
+          "calls": 322,
+          "errors": 0,
+          "timeouts": 0,
+          "tripped_rounds": 0,
+          "avg_ms": 0.176,
+          "p99_ms": 0.86,
+          "max_ms": 1.012,
+          "avg_score": 0.5,
+          "win_rate": 0.75,
+          "flower_pig_rate": 0.0,
+          "error_samples": []
+        }
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "passed",
+          "channel": "zc_china",
+          "elapsed_ms": 207087.1,
+          "usage": {
+            "completion_tokens": 40888,
+            "completion_tokens_details": {
+              "reasoning_tokens": 33635
+            },
+            "prompt_tokens": 4526,
+            "prompt_tokens_details": {
+              "cached_tokens": 40
+            },
+            "total_tokens": 45414
+          },
+          "code_lines": 814
+        }
+      ],
+      "file": "strategies/sichuan_v1/glm_5_3.py"
+    },
+    "kimi_k3": {
+      "slot": "kimi_k3",
+      "display_name": "Kimi K3",
+      "tier": "china",
+      "stage": "stage2",
+      "model": "kimi-k3",
+      "ok": true,
+      "prompt_sha256": "93696369ffc2f9e568cfbcad2790b867d76960cccaf7e9f61375890182c616bd",
+      "channel": "zc_china",
+      "generated_at": "2026-11-30T06:34:13.271813+00:00",
+      "code_lines": 705,
+      "smoke": {
+        "ok": true,
+        "stage": "passed",
+        "level1": {
+          "ok": true,
+          "calls": 46,
+          "errors": 0,
+          "timeouts": 0,
+          "illegal_actions": 0,
+          "chat_violations": 0,
+          "tripped_rounds": 0,
+          "error_samples": []
+        },
+        "level2": {
+          "ok": true,
+          "rounds": 20,
+          "calls": 305,
+          "errors": 0,
+          "timeouts": 0,
+          "tripped_rounds": 0,
+          "avg_ms": 0.133,
+          "p99_ms": 0.841,
+          "max_ms": 1.281,
+          "avg_score": 0.6,
+          "win_rate": 0.8,
+          "flower_pig_rate": 0.0,
+          "error_samples": []
+        }
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "passed",
+          "channel": "zc_china",
+          "elapsed_ms": 241183.6,
+          "usage": {
+            "completion_tokens": 43149,
+            "completion_tokens_details": {
+              "reasoning_tokens": 37630
+            },
+            "prompt_tokens": 4530,
+            "prompt_tokens_details": {
+              "cached_tokens": 40
+            },
+            "total_tokens": 47679
+          },
+          "code_lines": 705
+        }
+      ],
+      "file": "strategies/sichuan_v1/kimi_k3.py"
+    },
+    "qwen_3_8_max": {
+      "slot": "qwen_3_8_max",
+      "display_name": "Qwen 3.8 Max",
+      "tier": "china",
+      "stage": "stage2",
+      "model": "qwen3.8-max",
+      "ok": true,
+      "prompt_sha256": "93696369ffc2f9e568cfbcad2790b867d76960cccaf7e9f61375890182c616bd",
+      "channel": "zc_china",
+      "generated_at": "2026-11-30T06:54:33.520353+00:00",
+      "code_lines": 751,
+      "smoke": {
+        "ok": true,
+        "stage": "passed",
+        "level1": {
+          "ok": true,
+          "calls": 50,
+          "errors": 0,
+          "timeouts": 0,
+          "illegal_actions": 0,
+          "chat_violations": 0,
+          "tripped_rounds": 0,
+          "error_samples": []
+        },
+        "level2": {
+          "ok": true,
+          "rounds": 20,
+          "calls": 322,
+          "errors": 0,
+          "timeouts": 0,
+          "tripped_rounds": 0,
+          "avg_ms": 0.198,
+          "p99_ms": 1.113,
+          "max_ms": 1.659,
+          "avg_score": -0.3,
+          "win_rate": 0.65,
+          "flower_pig_rate": 0.0,
+          "error_samples": []
+        }
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "passed",
+          "channel": "zc_china",
+          "elapsed_ms": 134328.9,
+          "usage": {
+            "prompt_tokens": 4058,
+            "completion_tokens": 11907,
+            "total_tokens": 15965,
+            "reasoning_tokens": 4096,
+            "prompt_tokens_details": {
+              "cacheable_tokens": 4052,
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 4096
+            }
+          },
+          "code_lines": 751
+        }
+      ],
+      "file": "strategies/sichuan_v1/qwen_3_8_max.py"
+    },
+    "minimax_m3": {
+      "slot": "minimax_m3",
+      "display_name": "MiniMax M3",
+      "tier": "china",
+      "stage": "stage2",
+      "model": "minimax-m3",
+      "ok": true,
+      "prompt_sha256": "93696369ffc2f9e568cfbcad2790b867d76960cccaf7e9f61375890182c616bd",
+      "channel": "zc_china",
+      "generated_at": "2026-11-30T07:55:17.266665+00:00",
+      "code_lines": 1410,
+      "smoke": {
+        "ok": true,
+        "stage": "passed",
+        "level1": {
+          "ok": true,
+          "calls": 60,
+          "errors": 0,
+          "timeouts": 0,
+          "illegal_actions": 0,
+          "chat_violations": 0,
+          "tripped_rounds": 0,
+          "error_samples": []
+        },
+        "level2": {
+          "ok": true,
+          "rounds": 20,
+          "calls": 352,
+          "errors": 0,
+          "timeouts": 0,
+          "tripped_rounds": 0,
+          "avg_ms": 0.308,
+          "p99_ms": 1.49,
+          "max_ms": 1.636,
+          "avg_score": 0.45,
+          "win_rate": 0.7,
+          "flower_pig_rate": 0.0,
+          "error_samples": []
+        }
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "passed",
+          "channel": "zc_china",
+          "elapsed_ms": 394976.9,
+          "usage": {
+            "total_tokens": 55623,
+            "total_characters": 0,
+            "prompt_tokens": 4071,
+            "completion_tokens": 51552,
+            "completion_tokens_details": {
+              "reasoning_tokens": 40995
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 128
+            }
+          },
+          "code_lines": 1410
+        }
+      ],
+      "file": "strategies/sichuan_v1/minimax_m3.py"
+    },
+    "gpt_6_2_astra": {
+      "slot": "gpt_6_2_astra",
+      "display_name": "GPT 6.2 Astra",
+      "tier": "top",
+      "stage": "stage2",
+      "model": "gpt-6.2-astra",
+      "ok": true,
+      "prompt_sha256": "93696369ffc2f9e568cfbcad2790b867d76960cccaf7e9f61375890182c616bd",
+      "channel": "ww",
+      "generated_at": "2026-12-01T16:46:56.194269+00:00",
+      "code_lines": 354,
+      "smoke": {
+        "ok": true,
+        "stage": "passed",
+        "level1": {
+          "ok": true,
+          "calls": 46,
+          "errors": 0,
+          "timeouts": 0,
+          "illegal_actions": 0,
+          "chat_violations": 0,
+          "tripped_rounds": 0,
+          "error_samples": []
+        },
+        "level2": {
+          "ok": true,
+          "rounds": 20,
+          "calls": 297,
+          "errors": 0,
+          "timeouts": 0,
+          "tripped_rounds": 0,
+          "avg_ms": 0.176,
+          "p99_ms": 1.368,
+          "max_ms": 1.435,
+          "avg_score": 3.15,
+          "win_rate": 0.8,
+          "flower_pig_rate": 0.0,
+          "error_samples": []
+        }
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "smoke_failed",
+          "stage": "level1",
+          "channel": "ww",
+          "elapsed_ms": 69174.7,
+          "archived_buggy": "gpt_6_2_astra_attempt1_20261201T164547Z.py",
+          "smoke": {
+            "ok": false,
+            "stage": "level1",
+            "level1": {
+              "ok": false,
+              "calls": 82,
+              "errors": 12,
+              "timeouts": 0,
+              "illegal_actions": 0,
+              "chat_violations": 0,
+              "tripped_rounds": 4,
+              "error_samples": [
+                "AttributeError: 'NoneType' object has no attribute 'get'",
+                "AttributeError: 'NoneType' object has no attribute 'get'",
+                "AttributeError: 'NoneType' object has no attribute 'get'",
+                "AttributeError: 'NoneType' object has no attribute 'get'",
+                "AttributeError: 'NoneType' object has no attribute 'get'"
+              ]
+            }
+          }
+        },
+        {
+          "attempt": 2,
+          "status": "passed",
+          "channel": "ww",
+          "elapsed_ms": 66862.0,
+          "usage": {
+            "prompt_tokens": 8563,
+            "completion_tokens": 3617,
+            "total_tokens": 12180,
+            "prompt_tokens_details": {
+              "cached_tokens": 8448
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 130
+            }
+          },
+          "code_lines": 354
+        }
+      ],
+      "file": "strategies/sichuan_v1/gpt_6_2_astra.py"
+    },
+    "gpt_6_2_sol": {
+      "slot": "gpt_6_2_sol",
+      "display_name": "GPT 6.2 Sol",
+      "tier": "top",
+      "stage": "stage2",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "prompt_sha256": "93696369ffc2f9e568cfbcad2790b867d76960cccaf7e9f61375890182c616bd",
+      "channel": "ww",
+      "generated_at": "2026-12-01T16:51:21.288358+00:00",
+      "code_lines": 746,
+      "smoke": {
+        "ok": true,
+        "stage": "passed",
+        "level1": {
+          "ok": true,
+          "calls": 63,
+          "errors": 0,
+          "timeouts": 0,
+          "illegal_actions": 0,
+          "chat_violations": 0,
+          "tripped_rounds": 0,
+          "error_samples": []
+        },
+        "level2": {
+          "ok": true,
+          "rounds": 20,
+          "calls": 302,
+          "errors": 0,
+          "timeouts": 0,
+          "tripped_rounds": 0,
+          "avg_ms": 0.475,
+          "p99_ms": 2.872,
+          "max_ms": 12.58,
+          "avg_score": 0.4,
+          "win_rate": 0.75,
+          "flower_pig_rate": 0.0,
+          "error_samples": []
+        }
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "smoke_failed",
+          "stage": "level2",
+          "channel": "ww",
+          "elapsed_ms": 144673.2,
+          "archived_buggy": "gpt_6_2_sol_attempt1_20261201T164922Z.py",
+          "smoke": {
+            "ok": false,
+            "stage": "level2",
+            "level1": {
+              "ok": true,
+              "calls": 49,
+              "errors": 0,
+              "timeouts": 0,
+              "illegal_actions": 0,
+              "chat_violations": 0,
+              "tripped_rounds": 0,
+              "error_samples": []
+            },
+            "level2": {
+              "ok": false,
+              "rounds": 20,
+              "calls": 291,
+              "errors": 0,
+              "timeouts": 2,
+              "tripped_rounds": 0,
+              "avg_ms": 1.205,
+              "p99_ms": 29.715,
+              "max_ms": 85.796,
+              "avg_score": 1.25,
+              "win_rate": 0.85,
+              "flower_pig_rate": 0.0,
+              "error_samples": []
+            }
+          }
+        },
+        {
+          "attempt": 2,
+          "status": "smoke_failed",
+          "stage": "load",
+          "channel": "ww",
+          "elapsed_ms": 65695.5,
+          "archived_buggy": "gpt_6_2_sol_attempt2_20261201T165028Z.py",
+          "smoke": {
+            "ok": false,
+            "stage": "load",
+            "error": "AttributeError: 'NoneType' object has no attribute '__dict__'"
+          }
+        },
+        {
+          "attempt": 3,
+          "status": "passed",
+          "channel": "ww",
+          "elapsed_ms": 51068.5,
+          "usage": {
+            "prompt_tokens": 9244,
+            "completion_tokens": 8588,
+            "total_tokens": 17832,
+            "completion_tokens_details": {
+              "reasoning_tokens": 1234
+            }
+          },
+          "code_lines": 746
+        }
+      ],
+      "file": "strategies/sichuan_v1/gpt_6_2_sol.py"
+    },
+    "gpt_6_1_terra": {
+      "slot": "gpt_6_1_terra",
+      "display_name": "GPT 6.1 Terra",
+      "tier": "flagship",
+      "stage": "stage2",
+      "model": "gpt-6.1-terra",
+      "ok": true,
+      "prompt_sha256": "93696369ffc2f9e568cfbcad2790b867d76960cccaf7e9f61375890182c616bd",
+      "channel": "ww",
+      "generated_at": "2026-12-01T16:52:15.223318+00:00",
+      "code_lines": 277,
+      "smoke": {
+        "ok": true,
+        "stage": "passed",
+        "level1": {
+          "ok": true,
+          "calls": 35,
+          "errors": 0,
+          "timeouts": 0,
+          "illegal_actions": 0,
+          "chat_violations": 0,
+          "tripped_rounds": 0,
+          "error_samples": []
+        },
+        "level2": {
+          "ok": true,
+          "rounds": 20,
+          "calls": 275,
+          "errors": 0,
+          "timeouts": 0,
+          "tripped_rounds": 0,
+          "avg_ms": 0.25,
+          "p99_ms": 1.586,
+          "max_ms": 1.999,
+          "avg_score": -0.1,
+          "win_rate": 0.8,
+          "flower_pig_rate": 0.0,
+          "error_samples": []
+        }
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "passed",
+          "channel": "ww",
+          "elapsed_ms": 51886.8,
+          "usage": {
+            "prompt_tokens": 7637,
+            "completion_tokens": 2700,
+            "total_tokens": 10337,
+            "completion_tokens_details": {
+              "reasoning_tokens": 146
+            }
+          },
+          "code_lines": 277
+        }
+      ],
+      "file": "strategies/sichuan_v1/gpt_6_1_terra.py"
+    },
+    "gpt_6_luna": {
+      "slot": "gpt_6_luna",
+      "display_name": "GPT 6 Luna",
+      "tier": "standard",
+      "stage": "stage2",
+      "model": "gpt-6-luna",
+      "ok": false,
+      "prompt_sha256": "93696369ffc2f9e568cfbcad2790b867d76960cccaf7e9f61375890182c616bd",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "api_error",
+          "error": "RuntimeError: HTTP 404: {\"error\":{\"code\":\"model_not_found\",\"message\":\"Model \\\"gpt-6-luna\\\" is not available for this group\",\"type\":\"invalid_request_error\"}}"
+        },
+        {
+          "attempt": 2,
+          "status": "api_error",
+          "error": "RuntimeError: HTTP 404: {\"error\":{\"code\":\"model_not_found\",\"message\":\"Model \\\"gpt-6-luna\\\" is not available for this group\",\"type\":\"invalid_request_error\"}}"
+        },
+        {
+          "attempt": 3,
+          "status": "api_error",
+          "error": "RuntimeError: HTTP 404: {\"error\":{\"code\":\"model_not_found\",\"message\":\"Model \\\"gpt-6-luna\\\" is not available for this group\",\"type\":\"invalid_request_error\"}}"
+        }
+      ]
+    }
+  },
+  "prompt_file": "prompt/scripted_eval_sichuan_v1.txt"
+}

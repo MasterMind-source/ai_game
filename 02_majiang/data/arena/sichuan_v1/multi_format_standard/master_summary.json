@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-12-01T07:13:17.860133+00:00",
+  "preset": "standard",
+  "total_rounds": 71432,
+  "elapsed_seconds": 824.4,
+  "global_health": {
+    "errors": 0,
+    "timeouts": 658,
+    "tripped_rounds": 4
+  },
+  "champions": {
+    "01_baseline": "claude_sonnet_5_5",
+    "02A_pg23_league": "claude_sonnet_5_5",
+    "02B_grand_finals": "claude_sonnet_5_5",
+    "03_tier_ladder": "minimax_m3",
+    "04_survival_royale": "claude_sonnet_5_5",
+    "05_overseas": "claude_sonnet_5_5",
+    "05_domestic": "ds_v4_pro",
+    "05_2v2_faction": "overseas",
+    "05_claude_family": "claude_sonnet_5_5",
+    "05_gemini_family": "gemini_4_neon",
+    "06A_boss_top_slayer": "minimax_m3",
+    "07A_uncapped_top4": "ds_v4_pro",
+    "07A_uncapped_challenger": "claude_sonnet_5_5",
+    "07B_single_win": "claude_fable_5_2",
+    "07C_bankroll_hanchan": "ds_v4_pro"
+  },
+  "modules": [
+    "baseline",
+    "pg23",
+    "ladder",
+    "survival",
+    "derby",
+    "stress",
+    "variants"
+  ]
+}

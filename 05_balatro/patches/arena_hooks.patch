@@ -1,0 +1,1009 @@
+--- a/conf.lua
++++ b/conf.lua
+@@ -6,6 +6,20 @@
+ 	t.title = 'Balatro'
+ 	t.window.width = 0
+     t.window.height = 0
++	local identity = os.getenv('BALATRO_ARENA_IDENTITY')
++	if identity and identity ~= '' then t.identity = identity; t.appendidentity = true end
++	local headless = os.getenv('BALATRO_ARENA_HEADLESS') == '1'
++	if os.getenv('BALATRO_ARENA_ENABLED') == '1' then
++		t.window.width = headless and 640 or 1920
++		t.window.height = headless and 360 or 1080
++		t.window.fullscreen = false
++		t.window.highdpi = true
++		if headless then t.window.vsync = 0 end
++	end
++	if headless then
++		t.modules.audio = false
++		t.modules.sound = false
++	end
+ 	t.window.minwidth = 100
+ 	t.window.minheight = 100
+ end 
+--- a/main.lua
++++ b/main.lua
+@@ -30,6 +30,43 @@
+ 
+ math.randomseed( G.SEED )
+ 
++local arena = os.getenv('BALATRO_ARENA_ENABLED') == '1' and require('balatro_arena.init')
++local fixed_dt = arena and 1/60
++G.ARENA_VISUAL_RANDOM = math.random
++if arena then
++    local visual_rng = love.math.newRandomGenerator(1)
++    G.ARENA_VISUAL_RANDOM = function(...) return visual_rng:random(...) end
++    -- Track the native rule stream without sampling or changing its values.
++    local random, seed_random = math.random, math.randomseed
++    local stream = {seed = G.SEED, draws = 0}
++    G.ARENA_RULE_RNG = stream
++    math.randomseed = function(seed)
++        seed_random(seed)
++        stream.seed, stream.draws = seed, 0
++    end
++    math.random = function(...)
++        stream.draws = stream.draws + 1
++        return random(...)
++    end
++end
++
++-- Probe the stock PRNG in a separate Lua state to preserve the game's stream.
++local function arena_prng_probe()
++	local channel = love.thread.newChannel()
++	local source = [[
++		local channel = ...
++		math.randomseed(1)
++		local vector = {}
++		for i = 1, 8 do vector[i] = math.random(0, 2147483647) end
++		channel:push(vector)
++	]]
++	local thread = love.thread.newThread(source)
++	thread:start(channel)
++	thread:wait()
++	assert(not thread:getError(), thread:getError())
++	return assert(channel:pop())
++end
++
+ function love.run()
+ 	if love.load then love.load(love.arg.parseGameArguments(arg), arg) end
+ 
+@@ -44,7 +81,7 @@
+ 	return function()
+ 		run_time = love.timer.getTime()
+ 		-- Process events.
+-		if love.event and G and G.CONTROLLER then
++		if love.event and G and (G.CONTROLLER or arena and arena.lobby) then
+ 			love.event.pump()
+ 			local _n,_a,_b,_c,_d,_e,_f,touched
+ 			for name, a,b,c,d,e,f in love.event.poll() do
+@@ -55,6 +92,8 @@
+ 				end
+ 				if name == 'touchpressed' then
+ 					touched = true
++				elseif arena and name == 'mousepressed' then
++					love.handlers[name](a,b,c,d or touched,e,f)
+ 				elseif name == 'mousepressed' then 
+ 					_n,_a,_b,_c,_d,_e,_f = name,a,b,c,d,e,f
+ 				else
+@@ -70,7 +109,7 @@
+ 		if love.timer then dt = love.timer.step() end
+ 		dt_smooth = math.min(0.8*dt_smooth + 0.2*dt, 0.1)
+ 		-- Call update and draw
+-		if love.update then love.update(dt_smooth) end -- will pass 0 if love.timer is disabled
++		if love.update then love.update(fixed_dt or dt_smooth) end -- will pass 0 if love.timer is disabled
+ 
+ 		if love.graphics and love.graphics.isActive() then
+ 			if love.draw then love.draw() end
+@@ -79,18 +118,29 @@
+ 
+ 		run_time = math.min(love.timer.getTime() - run_time, 0.1)
+ 		G.FPS_CAP = G.FPS_CAP or 500
+-		if run_time < 1./G.FPS_CAP then love.timer.sleep(1./G.FPS_CAP - run_time) end
+-	end
+-end
+-
+-function love.load() 
++		if not G.ARENA_NO_SLEEP and run_time < 1./G.FPS_CAP then
++			love.timer.sleep(1./G.FPS_CAP - run_time)
++		end
++	end
++end
++
++function love.load()
++	if arena then arena.configure() end
++	if not love.audio then
++		G.F_MUTE = true
++		G.F_SOUND_THREAD = false
++	end
++	if arena and arena.lobby then
++        arena.load(os.getenv('BALATRO_ARENA_READY_FILE'), {})
++        return
++    end
+ 	G:start_up()
+ 	--Steam integration
+-	local os = love.system.getOS()
+-	if os == 'OS X' or os == 'Windows' then 
++	local platform = love.system.getOS()
++	if os.getenv('BALATRO_ARENA_NO_STEAM') ~= '1' and (platform == 'OS X' or platform == 'Windows') then 
+ 		local st = nil
+ 		--To control when steam communication happens, make sure to send updates to steam as little as possible
+-		if os == 'OS X' then
++		if platform == 'OS X' then
+ 			local dir = love.filesystem.getSourceBaseDirectory()
+ 			local old_cpath = package.cpath
+ 			package.cpath = package.cpath .. ';' .. dir .. '/?.so'
+@@ -115,9 +165,12 @@
+ 
+ 	--Set the mouse to invisible immediately, this visibility is handled in the G.CONTROLLER
+ 	love.mouse.setVisible(false)
++	local ready_file = arena and os.getenv('BALATRO_ARENA_READY_FILE')
++	if arena then arena.load(ready_file, arena_prng_probe()) end
+ end
+ 
+ function love.quit()
++	if arena then arena.quit() end
+ 	--Steam integration
+ 	if G.SOUND_MANAGER then G.SOUND_MANAGER.channel:push({type = 'stop'}) end
+ 	if G.STEAM then G.STEAM:shutdown() end
+@@ -126,16 +179,18 @@
+ function love.update( dt )
+ 	--Perf monitoring checkpoint
+     timer_checkpoint(nil, 'update', true)
+-    G:update(dt)
++    if arena then arena.update(dt) else G:update(dt) end
+ end
+ 
+ function love.draw()
+ 	--Perf monitoring checkpoint
+     timer_checkpoint(nil, 'draw', true)
++	if arena then return arena.draw() end
+ 	G:draw()
+ end
+ 
+ function love.keypressed(key)
++	if arena and arena.input('keypressed', key) then return end
+ 	if not _RELEASE_MODE and G.keybind_mapping[key] then love.gamepadpressed(G.CONTROLLER.keyboard_controller, G.keybind_mapping[key])
+ 	else
+ 		G.CONTROLLER:set_HID_flags('mouse')
+@@ -144,6 +199,7 @@
+ end
+ 
+ function love.keyreleased(key)
++	if arena and arena.input('keyreleased', key) then return end
+ 	if not _RELEASE_MODE and G.keybind_mapping[key] then love.gamepadreleased(G.CONTROLLER.keyboard_controller, G.keybind_mapping[key])
+ 	else
+ 		G.CONTROLLER:set_HID_flags('mouse')
+@@ -152,6 +208,7 @@
+ end
+ 
+ function love.gamepadpressed(joystick, button)
++	if arena and arena.input('gamepadpressed', joystick, button) then return end
+ 	button = G.button_mapping[button] or button
+ 	G.CONTROLLER:set_gamepad(joystick)
+     G.CONTROLLER:set_HID_flags('button', button)
+@@ -159,6 +216,7 @@
+ end
+ 
+ function love.gamepadreleased(joystick, button)
++	if arena and arena.input('gamepadreleased', joystick, button) then return end
+ 	button = G.button_mapping[button] or button
+     G.CONTROLLER:set_gamepad(joystick)
+     G.CONTROLLER:set_HID_flags('button', button)
+@@ -166,6 +224,8 @@
+ end
+ 
+ function love.mousepressed(x, y, button, touch)
++	if arena and arena.input('mousepressed', x, y, button, touch) then return end
++    if arena then x, y = arena.viewport.window_to_canvas(x, y) end
+     G.CONTROLLER:set_HID_flags(touch and 'touch' or 'mouse')
+     if button == 1 then 
+ 		G.CONTROLLER:queue_L_cursor_press(x, y)
+@@ -177,10 +237,13 @@
+ 
+ 
+ function love.mousereleased(x, y, button)
++	if arena and arena.input('mousereleased', x, y, button) then return end
++    if arena then x, y = arena.viewport.window_to_canvas(x, y) end
+     if button == 1 then G.CONTROLLER:L_cursor_release(x, y) end
+ end
+ 
+ function love.mousemoved(x, y, dx, dy, istouch)
++	if arena and arena.input('mousemoved', x, y, dx, dy, istouch) then return end
+ 	G.CONTROLLER.last_touch_time = G.CONTROLLER.last_touch_time or -1
+ 	if next(love.touch.getTouches()) ~= nil then
+ 		G.CONTROLLER.last_touch_time = G.TIMERS.UPTIME
+@@ -188,7 +251,20 @@
+     G.CONTROLLER:set_HID_flags(G.CONTROLLER.last_touch_time > G.TIMERS.UPTIME - 0.2 and 'touch' or 'mouse')
+ end
+ 
++function love.focus(focused)
++    if arena then arena.input('focus', focused) end
++end
++
++function love.textinput(text)
++    if arena then arena.input('textinput', text) end
++end
++
++function love.wheelmoved(x, y)
++    if arena and arena.input('wheelmoved', x, y) then return end
++end
++
+ function love.joystickaxis( joystick, axis, value )
++	if arena and arena.input('joystickaxis', joystick, axis, value) then return end
+     if math.abs(value) > 0.2 and joystick:isGamepad() then
+ 		G.CONTROLLER:set_gamepad(joystick)
+         G.CONTROLLER:set_HID_flags('axis')
+@@ -196,6 +272,10 @@
+ end
+ 
+ function love.errhand(msg)
++	if os.getenv('BALATRO_ARENA_HEADLESS') == '1' then
++		io.stderr:write(debug.traceback(tostring(msg), 2), '\n')
++		return function() return 1 end
++	end
+ 	if G.F_NO_ERROR_HAND then return end
+ 	msg = tostring(msg)
+ 
+@@ -322,6 +402,7 @@
+ end
+ 
+ function love.resize(w, h)
++	if arena and (G.CANVAS or arena.lobby) then return arena.resize(w, h) end
+ 	if w/h < 1 then --Dont allow the screen to be too square, since pop in occurs above and below screen
+ 		h = w/1
+ 	end
+@@ -385,4 +466,5 @@
+ 
+ 	G.CANVAS = love.graphics.newCanvas(w*G.CANV_SCALE, h*G.CANV_SCALE, {type = '2d', readable = true})
+ 	G.CANVAS:setFilter('linear', 'linear')
++    if arena then arena.resize(love.graphics.getDimensions()) end
+ end 
+--- a/game.lua
++++ b/game.lua
+@@ -1136,6 +1136,13 @@
+     G.SETTINGS.QUEUED_CHANGE = G.SETTINGS.QUEUED_CHANGE or {}
+     G.SETTINGS.QUEUED_CHANGE.screenmode = G.SETTINGS.WINDOW.screenmode
+     
++    if os.getenv('BALATRO_ARENA_ENABLED') == '1' then
++        self.SETTINGS.WINDOW.screenmode = 'Windowed'
++        self.SETTINGS.WINDOW.selected_display = 1
++        self.SETTINGS.screen_res = nil
++        self.SETTINGS.QUEUED_CHANGE = {}
++        if os.getenv('BALATRO_ARENA_HEADLESS') == '1' then self.SETTINGS.WINDOW.vsync = 0 end
++    end
+     G.FUNCS.apply_window_changes(true)
+ end
+ 
+@@ -1323,7 +1330,7 @@
+             if G.SANDBOX.joker then G.SANDBOX.joker:set_edition({[args.to_val] = true}, true, true) end
+           end
+           G.FUNCS.pulseme = function(e)
+-            if math.random() > 0.998 then e.config.object:pulse(1) end
++            if G.ARENA_VISUAL_RANDOM() > 0.998 then e.config.object:pulse(1) end
+           end
+         G.FUNCS.spawn_joker = function(e) G.FUNCS.rem_joker(); G.SANDBOX.joker = add_joker(G.SANDBOX.joker_text, G.SANDBOX.edition) end
+         G.FUNCS.rem_joker = function(e) if G.SANDBOX.joker then G.SANDBOX.joker:remove(); G.SANDBOX.joker = nil end end 
+@@ -1372,7 +1379,7 @@
+ 
+ function Game:splash_screen()
+     --If the skip splash screen option is set, immediately go to the main menu here
+-    if G.SETTINGS.skip_splash == 'Yes' then 
++    if G.ARENA_FIXED_STEP or G.SETTINGS.skip_splash == 'Yes' then
+         G:main_menu()
+         return 
+     end
+@@ -1446,16 +1453,16 @@
+             --create all the cards and suck them in
+             function make_splash_card(args)
+                 args = args or {}
+-                local angle = math.random()*2*3.14
+-                local card_size = (args.scale or 1.5)*(math.random() + 1)
++                local angle = G.ARENA_VISUAL_RANDOM()*2*3.14
++                local card_size = (args.scale or 1.5)*(G.ARENA_VISUAL_RANDOM() + 1)
+                 local card_pos = args.card_pos or {
+                     x = (18 + card_size)*math.sin(angle),
+                     y = (18 + card_size)*math.cos(angle)
+                 }
+                 local card = Card(  card_pos.x + G.ROOM.T.w/2 - G.CARD_W*card_size/2,
+                                     card_pos.y + G.ROOM.T.h/2 - G.CARD_H*card_size/2,
+-                                    card_size*G.CARD_W, card_size*G.CARD_H, pseudorandom_element(G.P_CARDS), G.P_CENTERS.c_base)
+-                if math.random() > 0.8 then card.sprite_facing = 'back'; card.facing = 'back' end
++                                    card_size*G.CARD_W, card_size*G.CARD_H, pseudorandom_element(G.P_CARDS, nil, G.ARENA_VISUAL_RANDOM), G.P_CENTERS.c_base)
++                if G.ARENA_VISUAL_RANDOM() > 0.8 then card.sprite_facing = 'back'; card.facing = 'back' end
+                 card.no_shadow = true
+                 card.states.hover.can = false
+                 card.states.drag.can = false
+@@ -1486,7 +1493,7 @@
+                         func = (function()
+                             if card.T.scale <= 0 then
+                                 if temp_i < 30 then 
+-                                    play_sound('whoosh1', temp_pitch + math.random()*0.05, 0.25*(1 - temp_i/50))
++                                    play_sound('whoosh1', temp_pitch + G.ARENA_VISUAL_RANDOM()*0.05, 0.25*(1 - temp_i/50))
+                                 end
+ 
+                                 if temp_i == 15 then
+@@ -1612,8 +1619,8 @@
+             if change_context == 'splash' then 
+                 replace_card.states.visible = true
+                 replace_card:start_materialize({G.C.WHITE,G.C.WHITE}, true, 2.5)
+-                play_sound('whoosh1', math.random()*0.1 + 0.3,0.3)
+-                play_sound('crumple'..math.random(1,5), math.random()*0.2 + 0.6,0.65)
++                play_sound('whoosh1', G.ARENA_VISUAL_RANDOM()*0.1 + 0.3,0.3)
++                play_sound('crumple'..G.ARENA_VISUAL_RANDOM(1,5), G.ARENA_VISUAL_RANDOM()*0.2 + 0.6,0.65)
+             else
+                 replace_card.states.visible = true
+                 replace_card:start_materialize({G.C.WHITE,G.C.WHITE}, nil, 1.2)
+@@ -1650,7 +1657,7 @@
+                 trigger = 'after',
+                 delay = 4.04,
+                 func = (function()
+-                    card = Card(self.title_top.T.x, self.title_top.T.y, 1.2*G.CARD_W*SC_scale, 1.2*G.CARD_H*SC_scale, nil, pseudorandom_element(viable_unlockables) or self.P_CENTERS.j_joker)
++                    card = Card(self.title_top.T.x, self.title_top.T.y, 1.2*G.CARD_W*SC_scale, 1.2*G.CARD_H*SC_scale, nil, pseudorandom_element(viable_unlockables, nil, G.ARENA_VISUAL_RANDOM) or self.P_CENTERS.j_joker)
+                     card.no_ui = #viable_unlockables == 0
+                     card.states.visible = false
+                     replace_card.parent = nil
+@@ -1792,8 +1799,8 @@
+         func = (function()
+             replace_card.states.visible = true
+             replace_card:start_materialize({G.C.WHITE,G.C.WHITE}, true, 2.5)
+-            play_sound('whoosh1', math.random()*0.1 + 0.3,0.3)
+-            play_sound('crumple'..math.random(1,5), math.random()*0.2 + 0.6,0.65)
++            play_sound('whoosh1', G.ARENA_VISUAL_RANDOM()*0.1 + 0.3,0.3)
++            play_sound('crumple'..G.ARENA_VISUAL_RANDOM(1,5), G.ARENA_VISUAL_RANDOM()*0.2 + 0.6,0.65)
+             return true
+     end)}))
+ 
+@@ -2017,6 +2024,7 @@
+ 
+ function Game:start_run(args)
+     args = args or {}
++    if G.ARENA_RULE_RNG and args.seed then math.randomseed(pseudohash(args.seed)) end
+ 
+     local saveTable = args.savetext or nil
+     G.SAVED_GAME = nil
+@@ -2530,7 +2538,7 @@
+                   self.boss_warning_text.attention_text = true
+                   self.boss_warning_text.states.collide.can = false
+                   G.GAME.blind.children.animatedSprite:juice_up(0.05, 0.02)
+-                  play_sound('chips1', math.random()*0.1 + 0.55, 0.12)
++                  play_sound('chips1', G.ARENA_VISUAL_RANDOM()*0.1 + 0.55, 0.12)
+             end
+         else
+             G.boss_throw_hand = nil
+@@ -2920,16 +2928,20 @@
+         love.graphics.pop()
+     end
+ 
++    if not (G.ARENA_VIEWPORT and (G.CONTROLLER.HID.mouse or G.CONTROLLER.HID.touch)
++        and G.ARENA_VIEWPORT.pointer_outside()) then
+     love.graphics.push()
+         self.CURSOR:translate_container()
+         love.graphics.translate(-self.CURSOR.T.w*G.TILESCALE*G.TILESIZE*0.5, -self.CURSOR.T.h*G.TILESCALE*G.TILESIZE*0.5)
+         self.CURSOR:draw()
+     love.graphics.pop()
++    end
+     timer_checkpoint('rest', 'draw')
+     end
+ end
+ love.graphics.pop()
+     
++    if G.ARENA_DRAW_OVERLAY then G.ARENA_DRAW_OVERLAY() end
+     love.graphics.setCanvas(G.AA_CANVAS)
+     love.graphics.push()
+         love.graphics.setColor(G.C.WHITE)
+@@ -2945,15 +2957,16 @@
+         G.SHADERS['CRT']:send('noise_fac',0.001*G.SETTINGS.GRAPHICS.crt/100)
+         G.SHADERS['CRT']:send('crt_intensity', 0.16*G.SETTINGS.GRAPHICS.crt/100)
+         G.SHADERS['CRT']:send('glitch_intensity', 0)--0.1*G.SETTINGS.GRAPHICS.crt/100 + (G.screenwipe_amt) + 1)
+-        G.SHADERS['CRT']:send('scanlines', G.CANVAS:getPixelHeight()*0.75/G.CANV_SCALE)
+-        G.SHADERS['CRT']:send('mouse_screen_pos', G.video_control and {love.graphics.getWidth( )/2, love.graphics.getHeight( )/2} or {G.ARGS.eased_cursor_pos.sx, G.ARGS.eased_cursor_pos.sy})
++        G.SHADERS['CRT']:send('scanlines', G.CANVAS:getPixelHeight()*0.75/(G.ARENA_VIEWPORT and 1 or G.CANV_SCALE))
++        G.SHADERS['CRT']:send('mouse_screen_pos', G.ARENA_VIEWPORT and G.ARENA_VIEWPORT.shader_cursor() or (G.video_control and {love.graphics.getWidth()/2, love.graphics.getHeight()/2} or {G.ARGS.eased_cursor_pos.sx, G.ARGS.eased_cursor_pos.sy}))
+         G.SHADERS['CRT']:send('screen_scale', G.TILESCALE*G.TILESIZE)
+         G.SHADERS['CRT']:send('hovering', 1)
+         love.graphics.setShader( G.SHADERS['CRT'])
+         G.SETTINGS.GRAPHICS.crt = G.SETTINGS.GRAPHICS.crt/0.3
+     end
+ 
+-        love.graphics.draw(self.CANVAS, 0, 0)
++        if G.ARENA_VIEWPORT then G.ARENA_VIEWPORT.blit(self.CANVAS)
++        else love.graphics.draw(self.CANVAS, 0, 0) end
+     love.graphics.pop()
+ 
+     love.graphics.setCanvas()
+@@ -3167,6 +3180,7 @@
+                                     end
+                                 end
+ 
++                                G.ARENA_READY_SHOP = G.shop
+                                 G.CONTROLLER:snap_to({node = G.shop:get_UIE_by_ID('next_round_button')})
+                                 if not nosave_shop then G.E_MANAGER:add_event(Event({ func = function() save_run(); return true end})) end
+                                 return true
+@@ -3613,7 +3627,7 @@
+                         spot.config.object:remove()
+                         spot.config.object = Jimbo
+                         Jimbo.ui_object_updated = true
+-                        Jimbo:add_speech_bubble('lq_'..math.random(1,10), nil, {quip = true})
++                        Jimbo:add_speech_bubble('lq_'..G.ARENA_VISUAL_RANDOM(1,10), nil, {quip = true})
+                         Jimbo:say_stuff(5)
+                         end
+                     return true
+--- a/functions/misc_functions.lua
++++ b/functions/misc_functions.lua
+@@ -250,7 +250,7 @@
+   return _t.key
+ end
+ 
+-function pseudorandom_element(_t, seed)
++function pseudorandom_element(_t, seed, random)
+   if seed then math.randomseed(seed) end
+   local keys = {}
+   for k, v in pairs(_t) do
+@@ -263,7 +263,7 @@
+     table.sort(keys, function (a, b) return a.k < b.k end)
+   end
+ 
+-  local key = keys[math.random(#keys)].k
++  local key = keys[(random or math.random)(#keys)].k
+   return _t[key], key 
+ end
+ 
+@@ -772,6 +772,7 @@
+   G.ARGS.push.overlay_menu = not (not G.OVERLAY_MENU)
+   G.ARGS.push.ambient_control = G.SETTINGS.ambient_control
+ 
++  if not love.audio then return end
+   if G.F_SOUND_THREAD then
+     G.SOUND_MANAGER.channel:push(G.ARGS.push)
+   else
+@@ -1411,6 +1412,7 @@
+   G.E_MANAGER:add_event(Event({
+     blocking = false,
+     no_delete = true,
++    pause_force = G.ARENA_RULE_RNG ~= nil,
+     func = (function()
+     dec_stop_use(_depth - 1)
+   return true end)}))
+@@ -1418,6 +1420,7 @@
+     G.E_MANAGER:add_event(Event({
+       blocking = false,
+       no_delete = true,
++    pause_force = G.ARENA_RULE_RNG ~= nil,
+       func = (function()
+       G.GAME.STOP_USE = math.max(G.GAME.STOP_USE - 1, 0)
+     return true end)}))
+--- a/functions/state_events.lua
++++ b/functions/state_events.lua
+@@ -37,6 +37,7 @@
+                 definition = create_UIBox_win(),
+                 config = {no_esc = true}
+             }
++            if G.GAME.win_notified then G.ARENA_WIN_OVERLAY = G.OVERLAY_MENU end
+             local Jimbo = nil
+ 
+             G.E_MANAGER:add_event(Event({
+@@ -50,7 +51,7 @@
+                         spot.config.object:remove()
+                         spot.config.object = Jimbo
+                         Jimbo.ui_object_updated = true
+-                        Jimbo:add_speech_bubble('wq_'..math.random(1,7), nil, {quip = true})
++                        Jimbo:add_speech_bubble('wq_'..G.ARENA_VISUAL_RANDOM(1,7), nil, {quip = true})
+                         Jimbo:say_stuff(5)
+                         if G.F_JAN_CTA then 
+                             G.E_MANAGER:add_event(Event({
+--- a/functions/common_events.lua
++++ b/functions/common_events.lua
+@@ -777,7 +777,7 @@
+ end
+ 
+ function card_eval_status_text(card, eval_type, amt, percent, dir, extra)
+-    percent = percent or (0.9 + 0.2*math.random())
++    percent = percent or (0.9 + 0.2*G.ARENA_VISUAL_RANDOM())
+     if dir == 'down' then 
+         percent = 1-percent
+     end
+@@ -1030,7 +1030,7 @@
+                             }},
+                             G.round_eval:get_UIE_by_ID('dollar_'..config.name))
+ 
+-                    play_sound('coin3', 0.9+0.2*math.random(), 0.7)
++                    play_sound('coin3', 0.9+0.2*G.ARENA_VISUAL_RANDOM(), 0.7)
+                     play_sound('coin6', 1.3, 0.8)
+                     return true
+                 end
+@@ -1048,7 +1048,7 @@
+                         end
+ 
+                         local r = {n=G.UIT.T, config={text = localize('$'), colour = G.C.MONEY, scale = ((num_dollars > 20 and 0.28) or (num_dollars > 9 and 0.43) or 0.58), shadow = true, hover = true, can_collide = false, juice = true}}
+-                        play_sound('coin3', 0.9+0.2*math.random(), 0.7 - (num_dollars > 20 and 0.2 or 0))
++                        play_sound('coin3', 0.9+0.2*G.ARENA_VISUAL_RANDOM(), 0.7 - (num_dollars > 20 and 0.2 or 0))
+                         
+                         if config.name == 'blind1' then 
+                             G.GAME.current_round.dollars_to_be_earned = G.GAME.current_round.dollars_to_be_earned:sub(2)
+@@ -1066,7 +1066,7 @@
+         G.E_MANAGER:add_event(Event({
+             trigger = 'before',delay = 0.5,
+             func = function()
+-                UIBox{
++                G.ARENA_CASH_OUT = UIBox{
+                     definition = {n=G.UIT.ROOT, config={align = 'cm', colour = G.C.CLEAR}, nodes={
+                         {n=G.UIT.R, config={id = 'cash_out_button', align = "cm", padding = 0.1, minw = 7, r = 0.15, colour = G.C.ORANGE, shadow = true, hover = true, one_press = true, button = 'cash_out', focus_args = {snap_to = true}}, nodes={
+                             {n=G.UIT.T, config={text = localize('b_cash_out')..": ", scale = 1, colour = G.C.UI.TEXT_LIGHT, shadow = true}},
+--- a/functions/UI_definitions.lua
++++ b/functions/UI_definitions.lua
+@@ -487,8 +487,13 @@
+   local flip_col = G.C.WHITE
+   local rank_counts = {}
+   local deck_tables = {}
+-  remove_nils(G.playing_cards)
+-  table.sort(G.playing_cards, function (a, b) return a:get_nominal('suit') > b:get_nominal('suit') end )
++  local playing_cards = G.playing_cards
++  if G.ARENA_RULE_RNG then
++    playing_cards = {}
++    for i, card in pairs(G.playing_cards) do playing_cards[i] = card end
++  end
++  remove_nils(playing_cards)
++  table.sort(playing_cards, function (a, b) return a:get_nominal('suit') > b:get_nominal('suit') end )
+   local SUITS = {
+     Spades = {},
+     Hearts = {},
+@@ -506,7 +511,7 @@
+   local stones = nil
+   local rank_name_mapping = {'A','K','Q','J','10',9,8,7,6,5,4,3,2}
+ 
+-  for k, v in ipairs(G.playing_cards) do
++  for k, v in ipairs(playing_cards) do
+     if v.ability.effect == 'Stone Card' then
+       stones = stones or 0
+     end
+@@ -1512,6 +1517,7 @@
+         if v.visible then _poker_hands[#_poker_hands+1] = k end
+     end
+ 
++    if G.ARENA_RULE_RNG then table.sort(_poker_hands) end
+     G.GAME.orbital_choices[G.GAME.round_resets.ante][type] = pseudorandom_element(_poker_hands, pseudoseed('orbital'))
+   end
+ 
+@@ -3027,7 +3033,7 @@
+   for k, v in ipairs(G.GAME.hands[handname].example) do
+       local card = Card(0,0, 0.5*G.CARD_W, 0.5*G.CARD_H, G.P_CARDS[v[1]], G.P_CENTERS.c_base)
+       if v[2] then card:juice_up(0.3, 0.2) end
+-      if k == 1 then play_sound('paper1',0.95 + math.random()*0.1, 0.3) end
++      if k == 1 then play_sound('paper1',0.95 + G.ARENA_VISUAL_RANDOM()*0.1, 0.3) end
+       ease_value(card.T, 'scale',v[2] and 0.25 or -0.15,nil,'REAL',true,0.2)
+       cardarea:emplace(card)
+   end
+@@ -3232,9 +3238,14 @@
+ 
+ function G.UIDEF.view_deck(unplayed_only)
+   local deck_tables = {}
+-  remove_nils(G.playing_cards)
++  local playing_cards = G.playing_cards
++  if G.ARENA_RULE_RNG then
++    playing_cards = {}
++    for i, card in pairs(G.playing_cards) do playing_cards[i] = card end
++  end
++  remove_nils(playing_cards)
+   G.VIEWING_DECK = true
+-  table.sort(G.playing_cards, function (a, b) return a:get_nominal('suit') > b:get_nominal('suit') end )
++  table.sort(playing_cards, function (a, b) return a:get_nominal('suit') > b:get_nominal('suit') end )
+   local SUITS = {
+     Spades = {},
+     Hearts = {},
+@@ -3242,7 +3253,7 @@
+     Diamonds = {},
+   }
+   local suit_map = {'Spades', 'Hearts', 'Clubs', 'Diamonds'}
+-  for k, v in ipairs(G.playing_cards) do
++  for k, v in ipairs(playing_cards) do
+     table.insert(SUITS[v.base.suit], v)
+   end
+   for j = 1, 4 do
+@@ -3291,7 +3302,7 @@
+   local mod_ace_tally = 0
+   local wheel_flipped = 0
+ 
+-  for k, v in ipairs(G.playing_cards) do
++  for k, v in ipairs(playing_cards) do
+     if v.ability.name ~= 'Stone Card' and (not unplayed_only or ((v.area and v.area == G.deck) or v.ability.wheel_flipped)) then 
+       if v.ability.wheel_flipped and unplayed_only then wheel_flipped = wheel_flipped + 1 end
+       --For the suits
+@@ -3876,7 +3887,7 @@
+     {card_limit = 52, type = 'deck', highlight_limit = 0})
+ 
+   for i = 1, 52 do
+-    local card = Card(G.ROOM.T.x + 0.2*G.ROOM.T.w/2,G.ROOM.T.h, G.CARD_W*1.2, G.CARD_H*1.2, pseudorandom_element(G.P_CARDS), G.P_CENTERS.c_base, {playing_card = i, viewed_back = true})
++    local card = Card(G.ROOM.T.x + 0.2*G.ROOM.T.w/2,G.ROOM.T.h, G.CARD_W*1.2, G.CARD_H*1.2, pseudorandom_element(G.P_CARDS, nil, G.ARENA_VISUAL_RANDOM), G.P_CENTERS.c_base, {playing_card = i, viewed_back = true})
+     card.sprite_facing = 'back'
+     card.facing = 'back'
+     area:emplace(card)
+@@ -4006,7 +4017,7 @@
+             temp_blind.hovering = true
+             temp_blind.hover_tilt = 3
+             temp_blind:juice_up(0.05, 0.02)
+-            play_sound('chips1', math.random()*0.1 + 0.55, 0.12)
++            play_sound('chips1', G.ARENA_VISUAL_RANDOM()*0.1 + 0.55, 0.12)
+             temp_blind.config.h_popup = create_UIBox_blind_popup(v, discovered)
+             temp_blind.config.h_popup_config ={align = 'cl', offset = {x=-0.1,y=0},parent = temp_blind}
+             Node.hover(temp_blind)
+@@ -4230,7 +4241,7 @@
+     {card_limit = 52, type = 'deck', highlight_limit = 0})
+ 
+   for i = 1, 52 do
+-    local card = Card(G.ROOM.T.x + 0.2*G.ROOM.T.w/2,G.ROOM.T.h, G.CARD_W*1.2, G.CARD_H*1.2, pseudorandom_element(G.P_CARDS), G.P_CENTERS.c_base, {bypass_back = deck_center.pos, playing_card = i, viewed_back = true})
++    local card = Card(G.ROOM.T.x + 0.2*G.ROOM.T.w/2,G.ROOM.T.h, G.CARD_W*1.2, G.CARD_H*1.2, pseudorandom_element(G.P_CARDS, nil, G.ARENA_VISUAL_RANDOM), G.P_CENTERS.c_base, {bypass_back = deck_center.pos, playing_card = i, viewed_back = true})
+     area:emplace(card)
+     card[deck_center.key] = true
+     card.sprite_facing = 'back'
+@@ -5288,7 +5299,7 @@
+   local score_hist, max_score_hist = {}, 0
+   for k, v in ipairs(daily_results.score.hist) do if max_score_hist < v then max_score_hist = v end end
+   for k, v in ipairs(daily_results.score.hist) do 
+-    score_hist[#score_hist+1] =  {n=G.UIT.C, config={align = 'bm'}, nodes ={{n=G.UIT.C, config={colour = G.C.BLUE, minw = hist_width/#daily_results.score.hist, minh = (v + 0.05*math.random())/max_score_hist*hist_height}}}}
++    score_hist[#score_hist+1] =  {n=G.UIT.C, config={align = 'bm'}, nodes ={{n=G.UIT.C, config={colour = G.C.BLUE, minw = hist_width/#daily_results.score.hist, minh = (v + 0.05*G.ARENA_VISUAL_RANDOM())/max_score_hist*hist_height}}}}
+   end
+ 
+   return {n=G.UIT.R, config={align = "cm"}, nodes=score_hist}
+@@ -5837,7 +5848,7 @@
+                   temp_blind.hovering = true
+                   temp_blind.hover_tilt = 3
+                   temp_blind:juice_up(0.05, 0.02)
+-                  play_sound('chips1', math.random()*0.1 + 0.55, 0.12)
++                  play_sound('chips1', G.ARENA_VISUAL_RANDOM()*0.1 + 0.55, 0.12)
+                   temp_blind.config.h_popup = create_UIBox_blind_popup(v, true)
+                   temp_blind.config.h_popup_config ={align = 'cl', offset = {x=-0.1,y=0},parent = temp_blind}
+                   Node.hover(temp_blind)
+@@ -6005,7 +6016,7 @@
+     {card_limit = 5, type = 'deck', highlight_limit = 0, deck_height = 0.75, thin_draw = 1})
+ 
+   for i = 1, 10 do
+-    local card = Card(G.ROOM.T.x + 0.2*G.ROOM.T.w/2,G.ROOM.T.h, G.CARD_W, G.CARD_H, pseudorandom_element(G.P_CARDS), G.P_CENTERS.c_base, {playing_card = i, viewed_back = true})
++    local card = Card(G.ROOM.T.x + 0.2*G.ROOM.T.w/2,G.ROOM.T.h, G.CARD_W, G.CARD_H, pseudorandom_element(G.P_CARDS, nil, G.ARENA_VISUAL_RANDOM), G.P_CENTERS.c_base, {playing_card = i, viewed_back = true})
+     card.sprite_facing = 'back'
+     card.facing = 'back'
+     area:emplace(card)
+--- a/functions/button_callbacks.lua
++++ b/functions/button_callbacks.lua
+@@ -1179,7 +1179,7 @@
+     vsync = G.SETTINGS.WINDOW.vsync,
+     resizable = true,
+     display = G.SETTINGS.WINDOW.selected_display,
+-    highdpi = (love.system.getOS() == 'OS X')
++    highdpi = G.ARENA_VIEWPORT ~= nil or love.system.getOS() == 'OS X'
+     })
+   G.SETTINGS.QUEUED_CHANGE = {}
+   if _initial ~= true then
+@@ -1358,6 +1358,7 @@
+ --Removes the overlay menu if one exists, unpauses the game, and saves the settings to file
+ G.FUNCS.exit_overlay_menu = function()
+   if not G.OVERLAY_MENU then return end
++  if G.ARENA_CONTINUE_FROM_MENU then G.ARENA_CONTINUE_FROM_MENU() end
+   G.CONTROLLER.locks.frame_set = true
+   G.CONTROLLER.locks.frame = true
+   G.CONTROLLER:mod_cursor_context_layer(-1000)
+@@ -1587,6 +1588,7 @@
+ end
+ 
+ G.FUNCS.notify_then_setup_run = function(e)
++  if G.ARENA_END_FROM_MENU and G.ARENA_END_FROM_MENU() then return end
+   G.OVERLAY_MENU:remove()
+   G.OVERLAY_MENU = nil
+ 
+@@ -2727,8 +2729,8 @@
+           instance_type = 'POPUP'},
+       }
+       _sprite:juice_up(0.05, 0.02)
+-      play_sound('paper1', math.random()*0.1 + 0.55, 0.42)
+-      play_sound('tarot2', math.random()*0.1 + 0.55, 0.09)
++      play_sound('paper1', G.ARENA_VISUAL_RANDOM()*0.1 + 0.55, 0.42)
++      play_sound('tarot2', G.ARENA_VISUAL_RANDOM()*0.1 + 0.55, 0.09)
+       e.parent.children.alert.states.collide.can = false
+     elseif e.parent.children.alert and
+     ((not e.states.collide.is and not e.parent.states.collide.is) or (e.created_on_pause ~= G.SETTINGS.paused)) then
+@@ -2979,6 +2981,7 @@
+ end
+ 
+ G.FUNCS.go_to_menu = function(e)
++  if G.ARENA_END_FROM_MENU and G.ARENA_END_FROM_MENU() then return end
+   G.SETTINGS.paused = true
+   G.E_MANAGER:clear_queue()
+   G.FUNCS.wipe_on()
+@@ -3068,7 +3071,7 @@
+     white = {1, 1, 1, 1}
+   }
+   if not no_card then 
+-    G.screenwipecard = Card(1, 1, G.CARD_W, G.CARD_H, pseudorandom_element(G.P_CARDS), G.P_CENTERS.c_base)
++    G.screenwipecard = Card(1, 1, G.CARD_W, G.CARD_H, pseudorandom_element(G.P_CARDS, nil, G.ARENA_VISUAL_RANDOM), G.P_CENTERS.c_base)
+     G.screenwipecard.sprite_facing = 'back'
+     G.screenwipecard.facing = 'back'
+     G.screenwipecard.states.hover.can = false
+--- a/engine/particles.lua
++++ b/engine/particles.lua
+@@ -66,8 +66,8 @@
+     while G.TIMERS[self.timer_type]  > self.last_real_time + self.timer and (#self.particles < self.max or self.pulsed < self.pulse_max) and added_this_frame < 20 do
+         self.last_real_time = self.last_real_time + self.timer
+         local new_offset = { 
+-            x=self.fill and (0.5-math.random())*self.T.w or 0,
+-            y=self.fill and (0.5-math.random())*self.T.h or 0
++            x=self.fill and (0.5-G.ARENA_VISUAL_RANDOM())*self.T.w or 0,
++            y=self.fill and (0.5-G.ARENA_VISUAL_RANDOM())*self.T.h or 0
+         }
+         if self.fill and self.T.r < 0.1 and self.T.r > -0.1 then 
+             local newer_offset = {
+@@ -78,18 +78,18 @@
+         end
+         table.insert(self.particles, {
+             draw = false,
+-            dir = math.random()*2*math.pi,
+-            facing = math.random()*2*math.pi,
+-            size = math.random()*0.5+0.1,
++            dir = G.ARENA_VISUAL_RANDOM()*2*math.pi,
++            facing = G.ARENA_VISUAL_RANDOM()*2*math.pi,
++            size = G.ARENA_VISUAL_RANDOM()*0.5+0.1,
+             age = 0,
+-            velocity = self.speed*(self.vel_variation*math.random() + (1-self.vel_variation))*0.7,
+-            r_vel = 0.2*(0.5 - math.random()),
++            velocity = self.speed*(self.vel_variation*G.ARENA_VISUAL_RANDOM() + (1-self.vel_variation))*0.7,
++            r_vel = 0.2*(0.5 - G.ARENA_VISUAL_RANDOM()),
+             e_prev = 0,
+             e_curr = 0,
+             scale = 0,
+             visible_scale = 0,
+             time = G.TIMERS[self.timer_type],
+-            colour = pseudorandom_element(self.colours),
++            colour = pseudorandom_element(self.colours, nil, G.ARENA_VISUAL_RANDOM),
+             offset = new_offset
+         })
+         added_this_frame = added_this_frame + 1
+--- a/engine/sprite.lua
++++ b/engine/sprite.lua
+@@ -24,7 +24,7 @@
+ 
+ function Sprite:set_sprite_pos(sprite_pos)
+     if sprite_pos and sprite_pos.v then 
+-        self.sprite_pos = {x = (math.random(sprite_pos.v)-1), y = sprite_pos.y}
++        self.sprite_pos = {x = (G.ARENA_VISUAL_RANDOM(sprite_pos.v)-1), y = sprite_pos.y}
+     else
+         self.sprite_pos = sprite_pos or {x=0,y=0}
+     end
+--- a/engine/text.lua
++++ b/engine/text.lua
+@@ -173,7 +173,7 @@
+ 
+ function DynaText:align_letters()
+     if self.pop_cycle then
+-        self.focused_string = (self.config.random_element and math.random(1, #self.strings)) or self.focused_string ==  #self.strings and 1 or self.focused_string+1
++        self.focused_string = (self.config.random_element and G.ARENA_VISUAL_RANDOM(1, #self.strings)) or self.focused_string ==  #self.strings and 1 or self.focused_string+1
+         self.pop_cycle = false
+         for k, letter in ipairs(self.strings[self.focused_string].letters) do
+             letter.pop_in = 0
+@@ -198,7 +198,7 @@
+                 self.T.y > G.ROOM.T.h+2 or
+                 self.T.x <-2 or
+                 self.T.y <-2 then else
+-                    play_sound('paper1', 0.45+0.05*math.random()+(0.3/#self.string)*k + (self.config.pitch_shift or 0))
++                    play_sound('paper1', 0.45+0.05*G.ARENA_VISUAL_RANDOM()+(0.3/#self.string)*k + (self.config.pitch_shift or 0))
+                 end
+             end
+             if k == #self.strings[self.focused_string].letters and letter.pop_in >= 1 then
+--- a/back.lua
++++ b/back.lua
+@@ -112,8 +112,8 @@
+         G.E_MANAGER:add_event(Event({
+             func = (function()
+                 add_tag(Tag('tag_double'))
+-                play_sound('generic1', 0.9 + math.random()*0.1, 0.8)
+-                play_sound('holo1', 1.2 + math.random()*0.1, 0.4)
++                play_sound('generic1', 0.9 + G.ARENA_VISUAL_RANDOM()*0.1, 0.8)
++                play_sound('holo1', 1.2 + G.ARENA_VISUAL_RANDOM()*0.1, 0.4)
+                 return true
+             end)
+         }))
+--- a/blind.lua
++++ b/blind.lua
+@@ -139,7 +139,7 @@
+                             G.ROOM.jiggle = G.ROOM.jiggle + 3
+                             if not reset and not silent then
+                                 self:juice_up()
+-                                if blind then play_sound('chips1', math.random()*0.1 + 0.55, 0.42);play_sound('gold_seal', math.random()*0.1 + 1.85, 0.26)--play_sound('cancel')
++                                if blind then play_sound('chips1', G.ARENA_VISUAL_RANDOM()*0.1 + 0.55, 0.42);play_sound('gold_seal', G.ARENA_VISUAL_RANDOM()*0.1 + 1.85, 0.26)--play_sound('cancel')
+                                 end
+                             end
+                             return true
+@@ -431,7 +431,7 @@
+             self.hovering = true
+             self.hover_tilt = 2
+             self.children.animatedSprite:juice_up(0.05, 0.02)
+-            play_sound('chips1', math.random()*0.1 + 0.55, 0.12)
++            play_sound('chips1', G.ARENA_VISUAL_RANDOM()*0.1 + 0.55, 0.12)
+             Node.hover(self)
+         end
+     end
+--- a/card.lua
++++ b/card.lua
+@@ -44,9 +44,9 @@
+     self:set_base(card, true)
+ 
+     self.discard_pos = {
+-        r = 3.6*(math.random()-0.5),
+-        x = math.random(),
+-        y = math.random()
++        r = 3.6*(G.ARENA_VISUAL_RANDOM()-0.5),
++        x = G.ARENA_VISUAL_RANDOM(),
++        y = G.ARENA_VISUAL_RANDOM()
+     }
+  
+     self.facing = 'front'
+@@ -313,6 +313,7 @@
+         for k, v in pairs(G.GAME.hands) do
+             if v.visible then _poker_hands[#_poker_hands+1] = k end
+         end
++        if G.ARENA_RULE_RNG then table.sort(_poker_hands) end
+         local old_hand = self.ability.to_do_poker_hand
+         self.ability.to_do_poker_hand = nil
+ 
+@@ -956,6 +957,8 @@
+ 
+ function Card:get_id()
+     if self.ability.effect == 'Stone Card' and not self.vampired then
++        -- Arena uses a distinct rankless ID without sampling during UI updates.
++        if G.ARENA_RULE_RNG then return -self.sort_id end
+         return -math.random(100, 1000000)
+     end
+     return self.base.id
+@@ -2101,8 +2104,8 @@
+     G.E_MANAGER:add_event(Event({
+         blockable = false,
+         func = (function()
+-                play_sound('glass'..math.random(1, 6), math.random()*0.2 + 0.9,0.5)
+-                play_sound('generic1', math.random()*0.2 + 0.9,0.5)
++                play_sound('glass'..G.ARENA_VISUAL_RANDOM(1, 6), G.ARENA_VISUAL_RANDOM()*0.2 + 0.9,0.5)
++                play_sound('generic1', G.ARENA_VISUAL_RANDOM()*0.2 + 0.9,0.5)
+             return true end)
+     }))
+     G.E_MANAGER:add_event(Event({
+@@ -2153,8 +2156,8 @@
+         G.E_MANAGER:add_event(Event({
+             blockable = false,
+             func = (function()
+-                    play_sound('whoosh2', math.random()*0.2 + 0.9,0.5)
+-                    play_sound('crumple'..math.random(1, 5), math.random()*0.2 + 0.9,0.5)
++                    play_sound('whoosh2', G.ARENA_VISUAL_RANDOM()*0.2 + 0.9,0.5)
++                    play_sound('crumple'..G.ARENA_VISUAL_RANDOM(1, 5), G.ARENA_VISUAL_RANDOM()*0.2 + 0.9,0.5)
+                 return true end)
+         }))
+     end
+@@ -2210,8 +2213,8 @@
+             G.E_MANAGER:add_event(Event({
+                 blockable = false,
+                 func = (function()
+-                        play_sound('whoosh1', math.random()*0.1 + 0.6,0.3)
+-                        play_sound('crumple'..math.random(1,5), math.random()*0.2 + 1.2,0.8)
++                        play_sound('whoosh1', G.ARENA_VISUAL_RANDOM()*0.1 + 0.6,0.3)
++                        play_sound('crumple'..G.ARENA_VISUAL_RANDOM(1,5), G.ARENA_VISUAL_RANDOM()*0.2 + 1.2,0.8)
+                     return true end)
+             }))
+         end
+@@ -2362,8 +2365,8 @@
+                 G.E_MANAGER:add_event(Event({
+                     func = (function()
+                         add_tag(Tag('tag_double'))
+-                        play_sound('generic1', 0.9 + math.random()*0.1, 0.8)
+-                        play_sound('holo1', 1.2 + math.random()*0.1, 0.4)
++                        play_sound('generic1', 0.9 + G.ARENA_VISUAL_RANDOM()*0.1, 0.8)
++                        play_sound('holo1', 1.2 + G.ARENA_VISUAL_RANDOM()*0.1, 0.4)
+                         return true
+                     end)
+                 }))
+@@ -2572,7 +2575,7 @@
+                         self.ability.mult = self.ability.mult + sliced_card.sell_cost*2
+                         self:juice_up(0.8, 0.8)
+                         sliced_card:start_dissolve({HEX("57ecab")}, nil, 1.6)
+-                        play_sound('slice1', 0.96+math.random()*0.08)
++                        play_sound('slice1', 0.96+G.ARENA_VISUAL_RANDOM()*0.08)
+                     return true end }))
+                     card_eval_status_text(self, 'extra', nil, nil, nil, {message = localize{type = 'variable', key = 'a_mult', vars = {self.ability.mult+2*sliced_card.sell_cost}}, colour = G.C.RED, no_juice = true})
+                 end
+@@ -2977,6 +2980,7 @@
+                     for k, v in pairs(G.GAME.hands) do
+                         if v.visible and k ~= self.ability.to_do_poker_hand then _poker_hands[#_poker_hands+1] = k end
+                     end
++                    if G.ARENA_RULE_RNG then table.sort(_poker_hands) end
+                     self.ability.to_do_poker_hand = pseudorandom_element(_poker_hands, pseudoseed('to_do'))
+                     return {
+                         message = localize('k_reset')
+@@ -4305,7 +4309,7 @@
+ 
+ function Card:hover()
+     self:juice_up(0.05, 0.03)
+-    play_sound('paper1', math.random()*0.2 + 0.9, 0.35)
++    play_sound('paper1', G.ARENA_VISUAL_RANDOM()*0.2 + 0.9, 0.35)
+ 
+     --if this is the focused card
+     if self.states.focus.is and not self.children.focused_ui then
+@@ -4332,7 +4336,7 @@
+ 
+ function Card:juice_up(scale, rot_amount)
+     --G.VIBRATION = G.VIBRATION + 0.4
+-    local rot_amt = rot_amount and 0.4*(math.random()>0.5 and 1 or -1)*rot_amount or (math.random()>0.5 and 1 or -1)*0.16
++    local rot_amt = rot_amount and 0.4*(G.ARENA_VISUAL_RANDOM()>0.5 and 1 or -1)*rot_amount or (G.ARENA_VISUAL_RANDOM()>0.5 and 1 or -1)*0.16
+     scale = scale and scale*0.4 or 0.11
+     Moveable.juice_up(self, scale, rot_amt)
+ end
+--- a/card_character.lua
++++ b/card_character.lua
+@@ -111,12 +111,12 @@
+         }))
+     else
+         if n <= 0 then self.talking = false; return end
+-        local new_said = math.random(1, 11)
++        local new_said = G.ARENA_VISUAL_RANDOM(1, 11)
+         while new_said == self.last_said do 
+-            new_said = math.random(1, 11)
++            new_said = G.ARENA_VISUAL_RANDOM(1, 11)
+         end
+         self.last_said = new_said
+-        play_sound('voice'..math.random(1, 11), G.SPEEDFACTOR*(math.random()*0.2+1), 0.5)
++        play_sound('voice'..G.ARENA_VISUAL_RANDOM(1, 11), G.SPEEDFACTOR*(G.ARENA_VISUAL_RANDOM()*0.2+1), 0.5)
+         self.children.card:juice_up()
+         G.E_MANAGER:add_event(Event({
+             trigger = 'after',
+--- a/tag.lua
++++ b/tag.lua
+@@ -75,8 +75,8 @@
+                 cover_colour = _colour or G.C.GREEN,
+                 align = 'cm',
+                 })
+-            play_sound('generic1', 0.9 + math.random()*0.1, 0.8)
+-            play_sound('holo1', 1.2 + math.random()*0.1, 0.4)
++            play_sound('generic1', 0.9 + G.ARENA_VISUAL_RANDOM()*0.1, 0.8)
++            play_sound('holo1', 1.2 + G.ARENA_VISUAL_RANDOM()*0.1, 0.4)
+             return true
+         end)
+     }))
+@@ -517,8 +517,8 @@
+                 if _self == tag_sprite then
+                     _self.hover_tilt = 3
+                     _self:juice_up(0.05, 0.02)
+-                    play_sound('paper1', math.random()*0.1 + 0.55, 0.42)
+-                    play_sound('tarot2', math.random()*0.1 + 0.55, 0.09)
++                    play_sound('paper1', G.ARENA_VISUAL_RANDOM()*0.1 + 0.55, 0.42)
++                    play_sound('tarot2', G.ARENA_VISUAL_RANDOM()*0.1 + 0.55, 0.09)
+                 end
+ 
+                 self:get_uibox_table(tag_sprite)
+--- a/engine/moveable.lua
++++ b/engine/moveable.lua
+@@ -257,7 +257,7 @@
+         scale = 0,
+         scale_amt = amount,
+         r = 0,
+-        r_amt = ((rot_amt or pseudorandom_element({0.6*amount, -0.6*amount})) or 0),
++        r_amt = ((rot_amt or pseudorandom_element({0.6*amount, -0.6*amount}, nil, G.ARENA_VISUAL_RANDOM)) or 0),
+         start_time = start_time, 
+         end_time = end_time
+     }
+--- a/engine/controller.lua
++++ b/engine/controller.lua
+@@ -174,7 +174,11 @@
+         end
+ 
+         --Set the position of the cursor to the love position of the mouse, derive cursor transform from that
+-        self.cursor_position.x, self.cursor_position.y = love.mouse.getPosition()
++        if G.ARENA_VIEWPORT then
++            self.cursor_position.x, self.cursor_position.y = G.ARENA_VIEWPORT.poll_cursor()
++        else
++            self.cursor_position.x, self.cursor_position.y = love.mouse.getPosition()
++        end
+         G.CURSOR.T.x = self.cursor_position.x/(G.TILESCALE*G.TILESIZE)
+         G.CURSOR.T.y = self.cursor_position.y/(G.TILESCALE*G.TILESIZE)
+         G.CURSOR.VT.x = G.CURSOR.T.x
+@@ -954,6 +958,8 @@
+ function Controller:get_cursor_collision(cursor_trans)
+     self.collision_list = EMPTY(self.collision_list)
+     self.nodes_at_cursor = EMPTY(self.nodes_at_cursor)
++    if G.ARENA_VIEWPORT and (self.HID.mouse or self.HID.touch)
++        and G.ARENA_VIEWPORT.pointer_outside() then return end
+     
+     if self.COYOTE_FOCUS then return end 
+     if self.dragging.target then 

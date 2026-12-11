@@ -1,0 +1,14 @@
+{
+  "module": "M5_faction_derby",
+  "overseas_lineup": [
+    "gemini_4_neon",
+    "gpt_6_2_astra",
+    "gemini_4_hydrogen",
+    "gpt_6_2_sol"
+  ],
+  "domestic_lineup": [],
+  "games_count": 0,
+  "overseas_points": 0.0,
+  "domestic_points": 0.0,
+  "games": []
+}

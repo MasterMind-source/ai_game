@@ -1,0 +1,1 @@
+{"classic_benchmark_5": {"id": "classic_benchmark_5", "name": "经典基准 · 5 种子", "seeds": ["FLOWTEST", "ANCHOR", "IRONWALL", "SKYLINE", "CROSSROAD"], "read_only": true}, "sprint_3": {"id": "sprint_3", "name": "短程基准 · 3 种子", "seeds": ["FLOWTEST", "SPRINT", "EMBER"], "read_only": true}}
